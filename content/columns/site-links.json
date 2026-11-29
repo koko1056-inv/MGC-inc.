@@ -2,16 +2,16 @@
   "glossary": {
     "generative-ai": [
       {
+        "slug": "construction-risk-compliance-ai",
+        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
+      },
+      {
         "slug": "public-ai-efficiency-governance",
         "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
       },
       {
         "slug": "ai-training-selection-checklist",
         "title": "法人向けAI研修の選び方チェックリスト — 「受けて終わり」にしないための確認項目"
-      },
-      {
-        "slug": "hospitality-quality-standardization-and-waste-reduction",
-        "title": "飲食・ホテルの「品質のバラツキ」と「廃棄」をAIで解決する — 現場の勘をデータに変える具体策"
       }
     ],
     "llm": [
@@ -30,6 +30,10 @@
     ],
     "ai-agent": [
       {
+        "slug": "construction-risk-compliance-ai",
+        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
+      },
+      {
         "slug": "hr-internal-mobility-ai-skills",
         "title": "内部登用を活性化するAIスキルマップの作り方 — 社内人材の最適配置を実現する"
       },
@@ -40,16 +44,16 @@
     ],
     "rag": [
       {
+        "slug": "construction-risk-compliance-ai",
+        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
+      },
+      {
         "slug": "professional-strategic-ai-partner",
         "title": "士業のAI活用は「作業」から「伴走」へ — 専門知を拡張する実務の再設計"
       },
       {
         "slug": "hr-job-description-scout-ai",
         "title": "求人票とスカウトをAIで改善する — 候補者の心に刺さる「言語化」の自動化"
-      },
-      {
-        "slug": "finance-knowledge-management-compliance-ai",
-        "title": "金融実務の「内部知見」をAIで活用する — 膨大な規定やマニュアルを現場の武器に"
       }
     ],
     "hallucination": [
@@ -116,16 +120,16 @@
     ],
     "reskilling": [
       {
+        "slug": "construction-risk-compliance-ai",
+        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
+      },
+      {
         "slug": "public-ai-efficiency-governance",
         "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
       },
       {
         "slug": "hr-internal-mobility-ai-skills",
         "title": "内部登用を活性化するAIスキルマップの作り方 — 社内人材の最適配置を実現する"
-      },
-      {
-        "slug": "ai-cost-breakdown-initial-monthly-usage",
-        "title": "AI導入費用の内訳の考え方 — 初期費用・月額費用・実費をどう見るか"
       }
     ],
     "dx": [
@@ -270,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "construction-risk-compliance-ai",
+        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
+      },
+      {
         "slug": "manufacturing-logistics-shipping-ai",
         "title": "製造業の物流・出荷管理へのAI活用 — 配送効率の向上とコストの最適化"
       },
       {
         "slug": "healthcare-monitoring-sensing-ai",
         "title": "医療・介護の「見守りAI」活用 — センサーとAIで現場の負担を減らす方法"
-      },
-      {
-        "slug": "logistics-document-automation-ai",
-        "title": "物流現場の「書類業務」をAIで効率化する — 請求書や送り状の入力を自動化する現実解"
       }
     ],
     "small-start": [
@@ -329,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "construction-risk-compliance-ai",
+      "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する",
+      "industry": "建設業",
+      "date": "2026-11-29",
+      "image": "/assets/column/construction-risk-compliance-ai.webp",
+      "imageAlt": "建設現場でタブレットを見ながらリスクチェックを行う現場監督とAIのイメージ"
+    },
+    {
       "slug": "manufacturing-logistics-shipping-ai",
       "title": "製造業の物流・出荷管理へのAI活用 — 配送効率の向上とコストの最適化",
       "industry": "製造業",
@@ -343,14 +355,6 @@
       "date": "2026-11-06",
       "image": "/assets/column/public-continuity-knowledge-management-ai.webp",
       "imageAlt": "自治体職員が過去の資料をAIで整理し、知見を共有しているイメージ"
-    },
-    {
-      "slug": "hr-internal-mobility-ai-skills",
-      "title": "内部登用を活性化するAIスキルマップの作り方 — 社内人材の最適配置を実現する",
-      "industry": "人材・採用",
-      "date": "2026-11-05",
-      "image": "/assets/column/hr-internal-mobility-ai-skills.webp",
-      "imageAlt": "社内人材のスキルデータを分析し、最適な部署とマッチングさせるAIのイメージ"
     }
   ]
 }
