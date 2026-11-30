@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化</title>
+      <link>https://mgc-global01.com/column/real-estate-explanation-important-matters-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/real-estate-explanation-important-matters-ai</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>不動産</category>
+      <description>不動産取引の要である重要事項説明（重説）のAI活用について解説します。膨大な調査資料からの項目抽出や、法令改正・特約のチェックなど、AIに任せるべき範囲と、宅地建物取引士が判断すべき境界線を整理。実務目線での導入ステップを紹介します。</description>
+    </item>
     <item>
       <title>建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する</title>
       <link>https://mgc-global01.com/column/construction-risk-compliance-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
       <category>自治体・公共</category>
       <description>自治体がAIを導入する際の現実的な進め方を解説。議事録作成や政策立案の補助など、リスクの低い内部事務から始めるステップ、個人情報保護のガイドライン策定、職員の「判断」を損なわない運用ルールまで、実務目線で具体的に紹介します。</description>
-    </item>
-    <item>
-      <title>人材・採用業界のEXをAIで変える — 社内ナレッジの民主化と個別最適化の進め方</title>
-      <link>https://mgc-global01.com/column/hr-employee-experience-knowledge-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/hr-employee-experience-knowledge-ai</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <category>人材・採用</category>
-      <description>人材・採用業界における従業員体験（EX）向上のためのAI活用法を解説。属人化しがちな営業ノウハウや労務知識をAIで共有・活用し、現場の負担を軽減しながらエンゲージメントを高める、現実的な導入ステップと注意点を実務目線で紹介します。</description>
     </item>
   </channel>
 </rss>
