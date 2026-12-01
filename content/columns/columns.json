@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 2,
+    "lastIndex": 3,
     "industries": [
       {
         "key": "manufacturing",
@@ -119,7 +119,8 @@
       "retail-customer-support-hybrid-ai",
       "retail-omo-customer-journey-ai",
       "retail-dynamic-pricing-markdown-optimization",
-      "retail-ai-md-merchandising-trends"
+      "retail-ai-md-merchandising-trends",
+      "retail-vmd-shelf-optimization-ai"
     ],
     "logistics": [
       "logistics-dispatch-planning-ai",
@@ -816,6 +817,12 @@
       "industry": "real-estate",
       "date": "2026-11-30",
       "file": "real-estate-explanation-important-matters-ai.json"
+    },
+    {
+      "slug": "retail-vmd-shelf-optimization-ai",
+      "industry": "retail",
+      "date": "2026-12-01",
+      "file": "retail-vmd-shelf-optimization-ai.json"
     }
   ]
 }

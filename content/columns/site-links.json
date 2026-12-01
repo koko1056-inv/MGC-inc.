@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "retail-vmd-shelf-optimization-ai",
+        "title": "小売店のVMD・棚割AI活用 — 売れる売り場を「経験」に頼らず作る方法"
+      },
+      {
         "slug": "real-estate-explanation-important-matters-ai",
         "title": "不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化"
       },
       {
         "slug": "construction-risk-compliance-ai",
         "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
-      },
-      {
-        "slug": "manufacturing-logistics-shipping-ai",
-        "title": "製造業の物流・出荷管理へのAI活用 — 配送効率の向上とコストの最適化"
       }
     ],
     "small-start": [
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "retail-vmd-shelf-optimization-ai",
+      "title": "小売店のVMD・棚割AI活用 — 売れる売り場を「経験」に頼らず作る方法",
+      "industry": "小売・EC",
+      "date": "2026-12-01",
+      "image": "/assets/column/retail-vmd-shelf-optimization-ai.webp",
+      "imageAlt": "店舗内の棚割と顧客の動きをAIで解析し最適化するイメージ"
+    },
+    {
       "slug": "real-estate-explanation-important-matters-ai",
       "title": "不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化",
       "industry": "不動産",
@@ -347,14 +355,6 @@
       "date": "2026-11-29",
       "image": "/assets/column/construction-risk-compliance-ai.webp",
       "imageAlt": "建設現場でタブレットを見ながらリスクチェックを行う現場監督とAIのイメージ"
-    },
-    {
-      "slug": "manufacturing-logistics-shipping-ai",
-      "title": "製造業の物流・出荷管理へのAI活用 — 配送効率の向上とコストの最適化",
-      "industry": "製造業",
-      "date": "2026-11-28",
-      "image": "/assets/column/manufacturing-logistics-shipping-ai.webp",
-      "imageAlt": "製造業の倉庫からトラックへ荷物を積み込み、ルートを最適化するイメージ"
     }
   ]
 }

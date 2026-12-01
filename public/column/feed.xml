@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>小売店のVMD・棚割AI活用 — 売れる売り場を「経験」に頼らず作る方法</title>
+      <link>https://mgc-global01.com/column/retail-vmd-shelf-optimization-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/retail-vmd-shelf-optimization-ai</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>小売・EC</category>
+      <description>小売業の売上を左右するVMD（ビジュアルマーチャンダイジング）や棚割にAIを導入する際のポイントを解説。経験則に頼らない売場作り、陳列の自動解析、欠品検知など、現場での活用手順と確認すべき項目を実務目線でまとめました。</description>
+    </item>
     <item>
       <title>不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化</title>
       <link>https://mgc-global01.com/column/real-estate-explanation-important-matters-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
       <category>製造業</category>
       <description>製造現場の「過去資料探し」を生成AI（RAG）で解決。熟練者の知恵をデジタル資産化し、図面や不具合記録を即座に引き出す実務的な導入手順、データの整理術、つまずきポイントをMGCが徹底解説します。</description>
-    </item>
-    <item>
-      <title>自治体のAI導入、何から手をつける？ — 内部事務の効率化と「職員の判断」を両立する</title>
-      <link>https://mgc-global01.com/column/public-ai-internal-document-optimization</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/public-ai-internal-document-optimization</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
-      <category>自治体・公共</category>
-      <description>自治体がAIを導入する際の現実的な進め方を解説。議事録作成や政策立案の補助など、リスクの低い内部事務から始めるステップ、個人情報保護のガイドライン策定、職員の「判断」を損なわない運用ルールまで、実務目線で具体的に紹介します。</description>
     </item>
   </channel>
 </rss>
