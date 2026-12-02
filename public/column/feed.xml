@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する</title>
+      <link>https://mgc-global01.com/column/logistics-back-office-automation-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/logistics-back-office-automation-ai</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>物流</category>
+      <description>物流業界の課題である請求・支払照合や配送状況の問い合わせ対応。これらをAIで自動化・効率化する際の確認ポイントを解説します。現場の負担を減らし、ミスを防ぐための現実的なステップを紹介。</description>
+    </item>
     <item>
       <title>小売店のVMD・棚割AI活用 — 売れる売り場を「経験」に頼らず作る方法</title>
       <link>https://mgc-global01.com/column/retail-vmd-shelf-optimization-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
       <category>建設業</category>
       <description>建設業の施工管理において負担の大きい進捗確認と写真整理をAIで効率化する手法を解説。現場写真から「できかた」を自動判定し、工期遅延を早期検知。リモート施工管理の実現に向けた、現場に無理のない導入ステップとデータの活用法を紹介します。</description>
-    </item>
-    <item>
-      <title>製造現場の「技術資料探し」をAIで効率化する — 熟練者の知恵と過去図面を資産に変える完全ガイド</title>
-      <link>https://mgc-global01.com/column/manufacturing-knowledge-management-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/manufacturing-knowledge-management-ai</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <category>製造業</category>
-      <description>製造現場の「過去資料探し」を生成AI（RAG）で解決。熟練者の知恵をデジタル資産化し、図面や不具合記録を即座に引き出す実務的な導入手順、データの整理術、つまずきポイントをMGCが徹底解説します。</description>
     </item>
   </channel>
 </rss>
