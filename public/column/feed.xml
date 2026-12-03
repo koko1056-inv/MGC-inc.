@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>医療・介護の備品管理・物流AI活用 — 現場の「在庫切れ」と「過剰在庫」をなくす</title>
+      <link>https://mgc-global01.com/column/healthcare-inventory-logistics-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/healthcare-inventory-logistics-ai</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医療・介護</category>
+      <description>医療・介護現場の負担となっている備品管理や消耗品発注をAIで効率化する方法を解説。在庫切れリスクの低減と発注作業の自動化に向けた、現実的な導入ステップと確認すべきポイントをまとめました。</description>
+    </item>
     <item>
       <title>物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する</title>
       <link>https://mgc-global01.com/column/logistics-back-office-automation-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
       <category>不動産</category>
       <description>不動産仲介・管理業務で負担の大きい「物件広告作成」にAIを導入する現実的な進め方。写真の不要物消去や画質補正、魅力的な紹介文の自動生成など、現場の工数を削減しつつ反響率を高める具体的な手法を解説します。</description>
-    </item>
-    <item>
-      <title>建設現場の進捗管理をAIで半自動化する — 写真から「できかた」を判定する実務</title>
-      <link>https://mgc-global01.com/column/construction-progress-management-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/construction-progress-management-ai</guid>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
-      <category>建設業</category>
-      <description>建設業の施工管理において負担の大きい進捗確認と写真整理をAIで効率化する手法を解説。現場写真から「できかた」を自動判定し、工期遅延を早期検知。リモート施工管理の実現に向けた、現場に無理のない導入ステップとデータの活用法を紹介します。</description>
     </item>
   </channel>
 </rss>
