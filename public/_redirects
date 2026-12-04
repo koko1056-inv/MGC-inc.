@@ -1,0 +1,4 @@
+# /column is the canonical URL (no trailing slash) in vercel.json's rewrites.
+# Cloudflare's default html_handling would otherwise 307-redirect /column -> /column/
+# because /column/index.html is a folder-index file. Rewrite (200, no redirect) instead.
+/column /column/index.html 200
