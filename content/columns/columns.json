@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 5,
+    "lastIndex": 6,
     "industries": [
       {
         "key": "manufacturing",
@@ -152,7 +152,8 @@
       "hospitality-customer-feedback-analysis",
       "hospitality-personalized-guest-service-ai",
       "hospitality-shift-optimization-and-labor-management",
-      "hospitality-quality-standardization-and-waste-reduction"
+      "hospitality-quality-standardization-and-waste-reduction",
+      "hospitality-inventory-and-procurement-optimization"
     ],
     "professional": [
       "professional-accounting-ai",
@@ -837,6 +838,12 @@
       "industry": "healthcare",
       "date": "2026-12-04",
       "file": "healthcare-inventory-logistics-ai.json"
+    },
+    {
+      "slug": "hospitality-inventory-and-procurement-optimization",
+      "industry": "hospitality",
+      "date": "2026-12-05",
+      "file": "hospitality-inventory-and-procurement-optimization.json"
     }
   ]
 }

@@ -3,7 +3,7 @@
 > 京都の会社。企業のAI活用を、業務の棚卸し・要件整理から、AIの開発・導入・定着、そして同業他社へ届ける事業化まで一貫して支援する。事業はAIソリューション、AI事業立ち上げ支援、研修（AI活用リスキリング研修）、クロスボーダー（海外企業の日本参入・日本企業の海外進出）の4つ。自社プロダクトとして、中小企業・店舗向けのAI電話受付「MOSHITEL（モシテル）」（https://moshitel.mgc-global01.com）を提供している。ビジョンは「AIとテクノロジーで、日本と世界をつなぐ」。
 
 サイト全文（サービス・事業・研修・事例・ガイド・用語集の本文）: https://mgc-global01.com/llms-full.txt
-最終更新: 2026-12-04
+最終更新: 2026-12-05
 
 English version: https://mgc-global01.com/en （本体サイトの英語版。各ページは /en/... に同じ構成で用意。コラムは日本語のみ）
 
@@ -76,6 +76,7 @@ Full text in English: https://mgc-global01.com/llms-full-en.txt
 業界別に「どの業務にどうAIを使い、どこは人が判断するか」を実務目線で解説する記事。執筆は代表取締役 松尾 心夢。
 新着のRSSフィード: https://mgc-global01.com/column/feed.xml
 業界別の一覧: [製造業](https://mgc-global01.com/column/industry/manufacturing) ／ [建設業](https://mgc-global01.com/column/industry/construction) ／ [不動産](https://mgc-global01.com/column/industry/real-estate) ／ [小売・EC](https://mgc-global01.com/column/industry/retail) ／ [物流](https://mgc-global01.com/column/industry/logistics) ／ [医療・介護](https://mgc-global01.com/column/industry/healthcare) ／ [飲食・ホテル](https://mgc-global01.com/column/industry/hospitality) ／ [士業（会計・法務）](https://mgc-global01.com/column/industry/professional) ／ [金融・保険](https://mgc-global01.com/column/industry/finance) ／ [教育](https://mgc-global01.com/column/industry/education) ／ [人材・採用](https://mgc-global01.com/column/industry/hr) ／ [自治体・公共](https://mgc-global01.com/column/industry/public) ／ [業種共通](https://mgc-global01.com/column/industry/general)
+- [飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方](https://mgc-global01.com/column/hospitality-inventory-and-procurement-optimization): ［飲食・ホテル］飲食・ホテル業界における在庫管理と発注業務へのAI活用について解説。属人化しやすい発注精度の向上や廃棄ロスの削減、現場の負担軽減をどう実現するか。導入前に決めるべきことや、具体的な確認項目をまとめた実務ガイドです。
 - [医療・介護の備品管理・物流AI活用 — 現場の「在庫切れ」と「過剰在庫」をなくす](https://mgc-global01.com/column/healthcare-inventory-logistics-ai): ［医療・介護］医療・介護現場の負担となっている備品管理や消耗品発注をAIで効率化する方法を解説。在庫切れリスクの低減と発注作業の自動化に向けた、現実的な導入ステップと確認すべきポイントをまとめました。
 - [物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する](https://mgc-global01.com/column/logistics-back-office-automation-ai): ［物流］物流業界の課題である請求・支払照合や配送状況の問い合わせ対応。これらをAIで自動化・効率化する際の確認ポイントを解説します。現場の負担を減らし、ミスを防ぐための現実的なステップを紹介。
 - [小売店のVMD・棚割AI活用 — 売れる売り場を「経験」に頼らず作る方法](https://mgc-global01.com/column/retail-vmd-shelf-optimization-ai): ［小売・EC］小売業の売上を左右するVMD（ビジュアルマーチャンダイジング）や棚割にAIを導入する際のポイントを解説。経験則に頼らない売場作り、陳列の自動解析、欠品検知など、現場での活用手順と確認すべき項目を実務目線でまとめました。

@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方</title>
+      <link>https://mgc-global01.com/column/hospitality-inventory-and-procurement-optimization</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/hospitality-inventory-and-procurement-optimization</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>飲食・ホテル</category>
+      <description>飲食・ホテル業界における在庫管理と発注業務へのAI活用について解説。属人化しやすい発注精度の向上や廃棄ロスの削減、現場の負担軽減をどう実現するか。導入前に決めるべきことや、具体的な確認項目をまとめた実務ガイドです。</description>
+    </item>
     <item>
       <title>医療・介護の備品管理・物流AI活用 — 現場の「在庫切れ」と「過剰在庫」をなくす</title>
       <link>https://mgc-global01.com/column/healthcare-inventory-logistics-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
       <category>小売・EC</category>
       <description>小売・EC業界で利益率を改善するAI価格最適化（ダイナミックプライシング・マークダウン最適化）の導入ガイド。勘に頼らない価格設定、在庫処分の自動化、現場での運用ルールまで、実務目線で具体的に解説します。</description>
-    </item>
-    <item>
-      <title>不動産広告の質をAIで高める — 物件写真の加工と紹介文作成を自動化する</title>
-      <link>https://mgc-global01.com/column/real-estate-listing-content-creation-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/real-estate-listing-content-creation-ai</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <category>不動産</category>
-      <description>不動産仲介・管理業務で負担の大きい「物件広告作成」にAIを導入する現実的な進め方。写真の不要物消去や画質補正、魅力的な紹介文の自動生成など、現場の工数を削減しつつ反響率を高める具体的な手法を解説します。</description>
     </item>
   </channel>
 </rss>
