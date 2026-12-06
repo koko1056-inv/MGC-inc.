@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方</title>
+      <link>https://mgc-global01.com/column/professional-knowledge-standardization-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/professional-knowledge-standardization-ai</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>士業（会計・法務）</category>
+      <description>士業の専門知識をAIで標準化し、事務所全体の資産にするための具体的な進め方を解説。過去の回答データの整理から、リスク管理、現場への定着まで、実務目線でのチェックリストを公開します。</description>
+    </item>
     <item>
       <title>飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方</title>
       <link>https://mgc-global01.com/column/hospitality-inventory-and-procurement-optimization</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
       <category>物流</category>
       <description>物流現場の積載率向上にAIを活用する現実的な進め方。熟練者の勘に頼っていた積み付け（配車・積み込み）をAIでどうデジタル化し、実務に落とし込むか。データ整備から現場への定着、配送順序を考慮した最適化まで解説します。</description>
-    </item>
-    <item>
-      <title>小売・ECの利益率を最大化する「AI価格最適化」の現実的な導入ステップ</title>
-      <link>https://mgc-global01.com/column/retail-dynamic-pricing-markdown-optimization</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/retail-dynamic-pricing-markdown-optimization</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
-      <category>小売・EC</category>
-      <description>小売・EC業界で利益率を改善するAI価格最適化（ダイナミックプライシング・マークダウン最適化）の導入ガイド。勘に頼らない価格設定、在庫処分の自動化、現場での運用ルールまで、実務目線で具体的に解説します。</description>
     </item>
   </channel>
 </rss>

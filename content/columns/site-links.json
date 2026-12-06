@@ -44,12 +44,12 @@
     ],
     "rag": [
       {
-        "slug": "construction-risk-compliance-ai",
-        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
+        "slug": "professional-knowledge-standardization-ai",
+        "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
       },
       {
-        "slug": "professional-strategic-ai-partner",
-        "title": "士業のAI活用は「作業」から「伴走」へ — 専門知を拡張する実務の再設計"
+        "slug": "construction-risk-compliance-ai",
+        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
       },
       {
         "slug": "hr-job-description-scout-ai",
@@ -120,16 +120,16 @@
     ],
     "reskilling": [
       {
+        "slug": "professional-knowledge-standardization-ai",
+        "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
+      },
+      {
         "slug": "logistics-back-office-automation-ai",
         "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する"
       },
       {
         "slug": "real-estate-explanation-important-matters-ai",
         "title": "不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化"
-      },
-      {
-        "slug": "construction-risk-compliance-ai",
-        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
       }
     ],
     "dx": [
@@ -246,16 +246,16 @@
     ],
     "siloed-expertise": [
       {
+        "slug": "professional-knowledge-standardization-ai",
+        "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
+      },
+      {
         "slug": "hospitality-inventory-and-procurement-optimization",
         "title": "飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方"
       },
       {
         "slug": "public-ai-efficiency-governance",
         "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
-      },
-      {
-        "slug": "construction-cost-estimation-ai",
-        "title": "建設業の見積・積算にAIをどう使うか — 勘と経験を利益に変える仕組み"
       }
     ],
     "anonymization": [
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "professional-knowledge-standardization-ai",
+        "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
+      },
+      {
         "slug": "hospitality-inventory-and-procurement-optimization",
         "title": "飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方"
       },
       {
         "slug": "healthcare-inventory-logistics-ai",
         "title": "医療・介護の備品管理・物流AI活用 — 現場の「在庫切れ」と「過剰在庫」をなくす"
-      },
-      {
-        "slug": "logistics-back-office-automation-ai",
-        "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する"
       }
     ],
     "small-start": [
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "professional-knowledge-standardization-ai",
+      "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方",
+      "industry": "士業（会計・法務）",
+      "date": "2026-12-06",
+      "image": "/assets/column/professional-knowledge-standardization-ai.webp",
+      "imageAlt": "専門的な書類を整理しながらAIを活用する士業のイメージ"
+    },
+    {
       "slug": "hospitality-inventory-and-procurement-optimization",
       "title": "飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方",
       "industry": "飲食・ホテル",
@@ -347,14 +355,6 @@
       "date": "2026-12-04",
       "image": "/assets/column/healthcare-inventory-logistics-ai.webp",
       "imageAlt": "医療現場でタブレットを使って備品在庫を確認するスタッフの様子"
-    },
-    {
-      "slug": "logistics-back-office-automation-ai",
-      "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する",
-      "industry": "物流",
-      "date": "2026-12-03",
-      "image": "/assets/column/logistics-back-office-automation-ai.webp",
-      "imageAlt": "物流センターの事務所でパソコンと伝票を確認しながらAIを活用するスタッフのイメージ"
     }
   ]
 }

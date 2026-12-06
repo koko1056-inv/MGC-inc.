@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 6,
+    "lastIndex": 7,
     "industries": [
       {
         "key": "manufacturing",
@@ -164,7 +164,8 @@
       "professional-high-value-advisory-ai",
       "professional-logic-standardization-response-efficiency",
       "professional-risk-management-knowledge-digitization",
-      "professional-strategic-ai-partner"
+      "professional-strategic-ai-partner",
+      "professional-knowledge-standardization-ai"
     ],
     "finance": [
       "finance-ai-implementation-guide",
@@ -844,6 +845,12 @@
       "industry": "hospitality",
       "date": "2026-12-05",
       "file": "hospitality-inventory-and-procurement-optimization.json"
+    },
+    {
+      "slug": "professional-knowledge-standardization-ai",
+      "industry": "professional",
+      "date": "2026-12-06",
+      "file": "professional-knowledge-standardization-ai.json"
     }
   ]
 }
