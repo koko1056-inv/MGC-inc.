@@ -44,19 +44,23 @@
     ],
     "rag": [
       {
+        "slug": "finance-security-data-governance-ai",
+        "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
+      },
+      {
         "slug": "professional-knowledge-standardization-ai",
         "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
       },
       {
         "slug": "construction-risk-compliance-ai",
         "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
-      },
-      {
-        "slug": "hr-job-description-scout-ai",
-        "title": "求人票とスカウトをAIで改善する — 候補者の心に刺さる「言語化」の自動化"
       }
     ],
     "hallucination": [
+      {
+        "slug": "finance-security-data-governance-ai",
+        "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
+      },
       {
         "slug": "public-ai-efficiency-governance",
         "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
@@ -64,10 +68,6 @@
       {
         "slug": "education-learning-content-automation-checklist",
         "title": "AIによる教材作成・更新の効率化 — 質の高い学習コンテンツを継続的に届けるための確認項目"
-      },
-      {
-        "slug": "professional-strategic-ai-partner",
-        "title": "士業のAI活用は「作業」から「伴走」へ — 専門知を拡張する実務の再設計"
       }
     ],
     "crm": [
@@ -120,16 +120,16 @@
     ],
     "reskilling": [
       {
+        "slug": "finance-security-data-governance-ai",
+        "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
+      },
+      {
         "slug": "professional-knowledge-standardization-ai",
         "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
       },
       {
         "slug": "logistics-back-office-automation-ai",
         "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する"
-      },
-      {
-        "slug": "real-estate-explanation-important-matters-ai",
-        "title": "不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化"
       }
     ],
     "dx": [
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "finance-security-data-governance-ai",
+        "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
+      },
+      {
         "slug": "professional-knowledge-standardization-ai",
         "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
       },
       {
         "slug": "hospitality-inventory-and-procurement-optimization",
         "title": "飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方"
-      },
-      {
-        "slug": "healthcare-inventory-logistics-ai",
-        "title": "医療・介護の備品管理・物流AI活用 — 現場の「在庫切れ」と「過剰在庫」をなくす"
       }
     ],
     "small-start": [
@@ -312,12 +312,12 @@
     ],
     "ai-governance": [
       {
-        "slug": "public-ai-efficiency-governance",
-        "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
+        "slug": "finance-security-data-governance-ai",
+        "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
       },
       {
-        "slug": "finance-fraud-detection-operational-resilience",
-        "title": "金融不正検知にAIをどう組み込むか — 誤検知の山を減らし「真のリスク」に注力する"
+        "slug": "public-ai-efficiency-governance",
+        "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
       }
     ],
     "knowledge-management": [
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "finance-security-data-governance-ai",
+      "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準",
+      "industry": "金融・保険",
+      "date": "2026-12-07",
+      "image": "/assets/column/finance-security-data-governance-ai.webp",
+      "imageAlt": "厳重なセキュリティと最新のAI技術が融合する金融機関のイメージ"
+    },
+    {
       "slug": "professional-knowledge-standardization-ai",
       "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方",
       "industry": "士業（会計・法務）",
@@ -347,14 +355,6 @@
       "date": "2026-12-05",
       "image": "/assets/column/hospitality-inventory-and-procurement-optimization.webp",
       "imageAlt": "厨房での食材管理とデジタルタブレットを操作するスタッフのイメージ"
-    },
-    {
-      "slug": "healthcare-inventory-logistics-ai",
-      "title": "医療・介護の備品管理・物流AI活用 — 現場の「在庫切れ」と「過剰在庫」をなくす",
-      "industry": "医療・介護",
-      "date": "2026-12-04",
-      "image": "/assets/column/healthcare-inventory-logistics-ai.webp",
-      "imageAlt": "医療現場でタブレットを使って備品在庫を確認するスタッフの様子"
     }
   ]
 }

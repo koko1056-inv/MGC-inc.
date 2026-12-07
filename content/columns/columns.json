@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 7,
+    "lastIndex": 8,
     "industries": [
       {
         "key": "manufacturing",
@@ -175,7 +175,8 @@
       "finance-personalized-proposal-governance",
       "finance-ai-reliability-governance-strategy",
       "finance-knowledge-management-compliance-ai",
-      "finance-fraud-detection-operational-resilience"
+      "finance-fraud-detection-operational-resilience",
+      "finance-security-data-governance-ai"
     ],
     "education": [
       "education-personalized-learning-support",
@@ -851,6 +852,12 @@
       "industry": "professional",
       "date": "2026-12-06",
       "file": "professional-knowledge-standardization-ai.json"
+    },
+    {
+      "slug": "finance-security-data-governance-ai",
+      "industry": "finance",
+      "date": "2026-12-07",
+      "file": "finance-security-data-governance-ai.json"
     }
   ]
 }
