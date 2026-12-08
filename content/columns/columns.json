@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 8,
+    "lastIndex": 9,
     "industries": [
       {
         "key": "manufacturing",
@@ -186,7 +186,8 @@
       "education-data-driven-management-support",
       "education-teacher-skill-upgrading-ai",
       "education-student-wellbeing-ai-monitoring",
-      "education-learning-content-automation-checklist"
+      "education-learning-content-automation-checklist",
+      "education-school-affairs-dx-ai"
     ],
     "hr": [
       "hr-reskilling-ai",
@@ -858,6 +859,12 @@
       "industry": "finance",
       "date": "2026-12-07",
       "file": "finance-security-data-governance-ai.json"
+    },
+    {
+      "slug": "education-school-affairs-dx-ai",
+      "industry": "education",
+      "date": "2026-12-08",
+      "file": "education-school-affairs-dx-ai.json"
     }
   ]
 }

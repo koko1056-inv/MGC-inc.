@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>教育現場のAI活用 — 先生が「教えること」に専念するための環境作り</title>
+      <link>https://mgc-global01.com/column/education-school-affairs-dx-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/education-school-affairs-dx-ai</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>教育</category>
+      <description>教育現場でのAI導入は、事務負担の軽減から始めるのが現実的です。通知表や指導案の作成補助、校務DXの進め方、セキュリティ対策など、先生が子どもと向き合う時間を増やすためのAI活用法を実務目線で解説します。</description>
+    </item>
     <item>
       <title>金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準</title>
       <link>https://mgc-global01.com/column/finance-security-data-governance-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
       <category>飲食・ホテル</category>
       <description>飲食・ホテル業界の大きな悩みであるシフト作成。店長やマネージャーの経験に頼っていた人員配置をAIで最適化し、過不足のない運営を実現する方法を解説。労務遵守と現場の満足度を両立させる現実的な進め方を紹介します。</description>
-    </item>
-    <item>
-      <title>医療・介護の「退院支援」をAIで効率化 — 調整業務の属人化を防ぎ、連携を加速する</title>
-      <link>https://mgc-global01.com/column/healthcare-discharge-planning-coordination-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/healthcare-discharge-planning-coordination-ai</guid>
-      <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
-      <category>医療・介護</category>
-      <description>医療・介護現場における「退院支援・地域連携」へのAI導入。MSWやケアマネジャーの調整業務をどう効率化し、最適な転院・入所先選びを支援するか。属人化の解消とスピーディな連携を実現する現実的な進め方を解説します。</description>
     </item>
   </channel>
 </rss>

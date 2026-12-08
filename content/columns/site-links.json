@@ -2,16 +2,16 @@
   "glossary": {
     "generative-ai": [
       {
+        "slug": "education-school-affairs-dx-ai",
+        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
+      },
+      {
         "slug": "real-estate-explanation-important-matters-ai",
         "title": "不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化"
       },
       {
         "slug": "construction-risk-compliance-ai",
         "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
-      },
-      {
-        "slug": "public-ai-efficiency-governance",
-        "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
       }
     ],
     "llm": [
@@ -58,16 +58,16 @@
     ],
     "hallucination": [
       {
+        "slug": "education-school-affairs-dx-ai",
+        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
+      },
+      {
         "slug": "finance-security-data-governance-ai",
         "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
       },
       {
         "slug": "public-ai-efficiency-governance",
         "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
-      },
-      {
-        "slug": "education-learning-content-automation-checklist",
-        "title": "AIによる教材作成・更新の効率化 — 質の高い学習コンテンツを継続的に届けるための確認項目"
       }
     ],
     "crm": [
@@ -120,19 +120,23 @@
     ],
     "reskilling": [
       {
+        "slug": "education-school-affairs-dx-ai",
+        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
+      },
+      {
         "slug": "finance-security-data-governance-ai",
         "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
       },
       {
         "slug": "professional-knowledge-standardization-ai",
         "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
-      },
-      {
-        "slug": "logistics-back-office-automation-ai",
-        "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する"
       }
     ],
     "dx": [
+      {
+        "slug": "education-school-affairs-dx-ai",
+        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
+      },
       {
         "slug": "healthcare-inventory-logistics-ai",
         "title": "医療・介護の備品管理・物流AI活用 — 現場の「在庫切れ」と「過剰在庫」をなくす"
@@ -140,10 +144,6 @@
       {
         "slug": "logistics-back-office-automation-ai",
         "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する"
-      },
-      {
-        "slug": "ai-training-selection-checklist",
-        "title": "法人向けAI研修の選び方チェックリスト — 「受けて終わり」にしないための確認項目"
       }
     ],
     "machine-learning": [
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "education-school-affairs-dx-ai",
+        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
+      },
+      {
         "slug": "finance-security-data-governance-ai",
         "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
       },
       {
         "slug": "professional-knowledge-standardization-ai",
         "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
-      },
-      {
-        "slug": "hospitality-inventory-and-procurement-optimization",
-        "title": "飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方"
       }
     ],
     "small-start": [
@@ -298,8 +298,8 @@
     ],
     "transcription": [
       {
-        "slug": "education-learning-content-automation-checklist",
-        "title": "AIによる教材作成・更新の効率化 — 質の高い学習コンテンツを継続的に届けるための確認項目"
+        "slug": "education-school-affairs-dx-ai",
+        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
       },
       {
         "slug": "public-ai-internal-document-optimization",
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "education-school-affairs-dx-ai",
+      "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り",
+      "industry": "教育",
+      "date": "2026-12-08",
+      "image": "/assets/column/education-school-affairs-dx-ai.webp",
+      "imageAlt": "教室でAIを活用して校務を効率化する教員のイメージ"
+    },
+    {
       "slug": "finance-security-data-governance-ai",
       "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準",
       "industry": "金融・保険",
@@ -347,14 +355,6 @@
       "date": "2026-12-06",
       "image": "/assets/column/professional-knowledge-standardization-ai.webp",
       "imageAlt": "専門的な書類を整理しながらAIを活用する士業のイメージ"
-    },
-    {
-      "slug": "hospitality-inventory-and-procurement-optimization",
-      "title": "飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方",
-      "industry": "飲食・ホテル",
-      "date": "2026-12-05",
-      "image": "/assets/column/hospitality-inventory-and-procurement-optimization.webp",
-      "imageAlt": "厨房での食材管理とデジタルタブレットを操作するスタッフのイメージ"
     }
   ]
 }
