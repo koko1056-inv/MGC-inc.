@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計</title>
+      <link>https://mgc-global01.com/column/hr-candidate-experience-communication-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/hr-candidate-experience-communication-ai</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>人材・採用</category>
+      <description>採用競争が激化する中、AIを活用して候補者一人ひとりに最適化されたコミュニケーションを実現する方法を解説します。スカウトの高度化から面接後のフォローまで、現場で取り組むべきチェックリストを実務目線でまとめました。</description>
+    </item>
     <item>
       <title>教育現場のAI活用 — 先生が「教えること」に専念するための環境作り</title>
       <link>https://mgc-global01.com/column/education-school-affairs-dx-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
       <category>士業（会計・法務）</category>
       <description>会計・法務等の士業がAIを導入する際の現実的な進め方を解説。ハルシネーション対策から、属人化した専門知識を組織の資産に変える方法、セキュリティの担保まで。実務目線で「AIと人の役割分担」の最適解を提示します。</description>
-    </item>
-    <item>
-      <title>飲食・ホテルのシフト作成をAIで変える — 属人化を排し「働きやすさ」と「売上」を両立する</title>
-      <link>https://mgc-global01.com/column/hospitality-shift-optimization-and-labor-management</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/hospitality-shift-optimization-and-labor-management</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
-      <category>飲食・ホテル</category>
-      <description>飲食・ホテル業界の大きな悩みであるシフト作成。店長やマネージャーの経験に頼っていた人員配置をAIで最適化し、過不足のない運営を実現する方法を解説。労務遵守と現場の満足度を両立させる現実的な進め方を紹介します。</description>
     </item>
   </channel>
 </rss>
