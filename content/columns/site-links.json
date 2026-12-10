@@ -120,19 +120,23 @@
     ],
     "reskilling": [
       {
+        "slug": "public-disaster-response-ai-system",
+        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
+      },
+      {
         "slug": "hr-candidate-experience-communication-ai",
         "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
       },
       {
         "slug": "education-school-affairs-dx-ai",
         "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
-      },
-      {
-        "slug": "finance-security-data-governance-ai",
-        "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
       }
     ],
     "dx": [
+      {
+        "slug": "public-disaster-response-ai-system",
+        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
+      },
       {
         "slug": "education-school-affairs-dx-ai",
         "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
@@ -140,10 +144,6 @@
       {
         "slug": "healthcare-inventory-logistics-ai",
         "title": "医療・介護の備品管理・物流AI活用 — 現場の「在庫切れ」と「過剰在庫」をなくす"
-      },
-      {
-        "slug": "logistics-back-office-automation-ai",
-        "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する"
       }
     ],
     "machine-learning": [
@@ -162,12 +162,12 @@
     ],
     "chatbot": [
       {
-        "slug": "hr-candidate-experience-communication-ai",
-        "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
+        "slug": "public-disaster-response-ai-system",
+        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
       },
       {
-        "slug": "public-ai-efficiency-governance",
-        "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
+        "slug": "hr-candidate-experience-communication-ai",
+        "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
       },
       {
         "slug": "healthcare-family-communication-ai",
@@ -176,16 +176,16 @@
     ],
     "ocr": [
       {
+        "slug": "public-disaster-response-ai-system",
+        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
+      },
+      {
         "slug": "logistics-back-office-automation-ai",
         "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する"
       },
       {
         "slug": "real-estate-explanation-important-matters-ai",
         "title": "不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化"
-      },
-      {
-        "slug": "public-continuity-knowledge-management-ai",
-        "title": "自治体の業務継続とAI — 属人化を防ぎ、知見を次世代につなぐ活用術"
       }
     ],
     "image-recognition": [
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "public-disaster-response-ai-system",
+        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
+      },
+      {
         "slug": "hr-candidate-experience-communication-ai",
         "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
       },
       {
         "slug": "education-school-affairs-dx-ai",
         "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
-      },
-      {
-        "slug": "finance-security-data-governance-ai",
-        "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
       }
     ],
     "small-start": [
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "public-disaster-response-ai-system",
+      "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立",
+      "industry": "自治体・公共",
+      "date": "2026-12-10",
+      "image": "/assets/column/public-disaster-response-ai-system.webp",
+      "imageAlt": "災害対策本部でデジタルマップとAIを活用して情報を整理する自治体職員のイメージ"
+    },
+    {
       "slug": "hr-candidate-experience-communication-ai",
       "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計",
       "industry": "人材・採用",
@@ -347,14 +355,6 @@
       "date": "2026-12-08",
       "image": "/assets/column/education-school-affairs-dx-ai.webp",
       "imageAlt": "教室でAIを活用して校務を効率化する教員のイメージ"
-    },
-    {
-      "slug": "finance-security-data-governance-ai",
-      "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準",
-      "industry": "金融・保険",
-      "date": "2026-12-07",
-      "image": "/assets/column/finance-security-data-governance-ai.webp",
-      "imageAlt": "厳重なセキュリティと最新のAI技術が融合する金融機関のイメージ"
     }
   ]
 }
