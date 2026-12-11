@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目</title>
+      <link>https://mgc-global01.com/column/manufacturing-sop-automation-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/manufacturing-sop-automation-ai</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>製造業</category>
+      <description>製造現場の標準作業書（SOP）をAIで作成・更新する際のポイントを解説。動画や写真から手順書を自動生成する際の注意点や、現場に浸透させるための基準作り、管理の進め方を実務目線でまとめました。</description>
+    </item>
     <item>
       <title>自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立</title>
       <link>https://mgc-global01.com/column/public-disaster-response-ai-system</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
       <category>教育</category>
       <description>教育現場で生徒のメンタルヘルスや不登校の予兆をAIで早期発見する具体的な方法を解説。AIを監視ではなく「気づき」のツールとして活用し、教師の経験を補完する運用フロー、プライバシー保護の考え方まで、実務目線で詳しく紹介します。</description>
-    </item>
-    <item>
-      <title>金融実務の「内部知見」をAIで活用する — 膨大な規定やマニュアルを現場の武器に</title>
-      <link>https://mgc-global01.com/column/finance-knowledge-management-compliance-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/finance-knowledge-management-compliance-ai</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <category>金融・保険</category>
-      <description>金融・保険業界の膨大な社内規定や商品マニュアルをAIで効率的に活用する方法を解説。RAG（検索拡張生成）を用いた情報検索の高度化や、コンプライアンスチェックの自動化など、現場の負担を減らしつつ品質を維持する導入の急所を実務目線でまとめます。</description>
     </item>
   </channel>
 </rss>

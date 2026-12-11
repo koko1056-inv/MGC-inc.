@@ -120,16 +120,16 @@
     ],
     "reskilling": [
       {
+        "slug": "manufacturing-sop-automation-ai",
+        "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
+      },
+      {
         "slug": "public-disaster-response-ai-system",
         "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
       },
       {
         "slug": "hr-candidate-experience-communication-ai",
         "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
-      },
-      {
-        "slug": "education-school-affairs-dx-ai",
-        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
       }
     ],
     "dx": [
@@ -232,8 +232,8 @@
     ],
     "tacit-knowledge": [
       {
-        "slug": "manufacturing-logistics-shipping-ai",
-        "title": "製造業の物流・出荷管理へのAI活用 — 配送効率の向上とコストの最適化"
+        "slug": "manufacturing-sop-automation-ai",
+        "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
       },
       {
         "slug": "public-continuity-knowledge-management-ai",
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "manufacturing-sop-automation-ai",
+        "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
+      },
+      {
         "slug": "public-disaster-response-ai-system",
         "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
       },
       {
         "slug": "hr-candidate-experience-communication-ai",
         "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
-      },
-      {
-        "slug": "education-school-affairs-dx-ai",
-        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
       }
     ],
     "small-start": [
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "manufacturing-sop-automation-ai",
+      "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目",
+      "industry": "製造業",
+      "date": "2026-12-11",
+      "image": "/assets/column/manufacturing-sop-automation-ai.webp",
+      "imageAlt": "製造現場でタブレットを使いながら標準作業書を確認する作業員"
+    },
+    {
       "slug": "public-disaster-response-ai-system",
       "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立",
       "industry": "自治体・公共",
@@ -347,14 +355,6 @@
       "date": "2026-12-09",
       "image": "/assets/column/hr-candidate-experience-communication-ai.webp",
       "imageAlt": "候補者と企業の対話をAIがサポートし、円滑なコミュニケーションを実現するイメージ"
-    },
-    {
-      "slug": "education-school-affairs-dx-ai",
-      "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り",
-      "industry": "教育",
-      "date": "2026-12-08",
-      "image": "/assets/column/education-school-affairs-dx-ai.webp",
-      "imageAlt": "教室でAIを活用して校務を効率化する教員のイメージ"
     }
   ]
 }
