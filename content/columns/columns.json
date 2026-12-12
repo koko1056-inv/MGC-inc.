@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 0,
+    "lastIndex": 1,
     "industries": [
       {
         "key": "manufacturing",
@@ -99,7 +99,8 @@
       "construction-logistics-material-ai",
       "construction-progress-management-ai",
       "construction-cost-estimation-ai",
-      "construction-risk-compliance-ai"
+      "construction-risk-compliance-ai",
+      "construction-maintenance-inspection-ai"
     ],
     "real-estate": [
       "real-estate-inquiry-response-ai",
@@ -886,6 +887,12 @@
       "industry": "manufacturing",
       "date": "2026-12-11",
       "file": "manufacturing-sop-automation-ai.json"
+    },
+    {
+      "slug": "construction-maintenance-inspection-ai",
+      "industry": "construction",
+      "date": "2026-12-12",
+      "file": "construction-maintenance-inspection-ai.json"
     }
   ]
 }

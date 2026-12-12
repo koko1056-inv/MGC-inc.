@@ -232,16 +232,16 @@
     ],
     "tacit-knowledge": [
       {
+        "slug": "construction-maintenance-inspection-ai",
+        "title": "建設業の維持管理・点検AI活用 — 熟練工の視点をデータで残す"
+      },
+      {
         "slug": "manufacturing-sop-automation-ai",
         "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
       },
       {
         "slug": "public-continuity-knowledge-management-ai",
         "title": "自治体の業務継続とAI — 属人化を防ぎ、知見を次世代につなぐ活用術"
-      },
-      {
-        "slug": "professional-strategic-ai-partner",
-        "title": "士業のAI活用は「作業」から「伴走」へ — 専門知を拡張する実務の再設計"
       }
     ],
     "siloed-expertise": [
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "construction-maintenance-inspection-ai",
+        "title": "建設業の維持管理・点検AI活用 — 熟練工の視点をデータで残す"
+      },
+      {
         "slug": "manufacturing-sop-automation-ai",
         "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
       },
       {
         "slug": "public-disaster-response-ai-system",
         "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
-      },
-      {
-        "slug": "hr-candidate-experience-communication-ai",
-        "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
       }
     ],
     "small-start": [
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "construction-maintenance-inspection-ai",
+      "title": "建設業の維持管理・点検AI活用 — 熟練工の視点をデータで残す",
+      "industry": "建設業",
+      "date": "2026-12-12",
+      "image": "/assets/column/construction-maintenance-inspection-ai.webp",
+      "imageAlt": "橋梁の点検現場でタブレット端末を使いAI解析の結果を確認する作業員"
+    },
+    {
       "slug": "manufacturing-sop-automation-ai",
       "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目",
       "industry": "製造業",
@@ -347,14 +355,6 @@
       "date": "2026-12-10",
       "image": "/assets/column/public-disaster-response-ai-system.webp",
       "imageAlt": "災害対策本部でデジタルマップとAIを活用して情報を整理する自治体職員のイメージ"
-    },
-    {
-      "slug": "hr-candidate-experience-communication-ai",
-      "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計",
-      "industry": "人材・採用",
-      "date": "2026-12-09",
-      "image": "/assets/column/hr-candidate-experience-communication-ai.webp",
-      "imageAlt": "候補者と企業の対話をAIがサポートし、円滑なコミュニケーションを実現するイメージ"
     }
   ]
 }
