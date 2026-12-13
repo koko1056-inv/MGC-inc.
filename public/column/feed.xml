@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>不動産仲介の営業力強化 — 顧客対応のAI解析で成約率を底上げする</title>
+      <link>https://mgc-global01.com/column/real-estate-sales-talk-analysis-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/real-estate-sales-talk-analysis-ai</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>不動産</category>
+      <description>不動産仲介における営業電話や商談のAI解析の進め方を解説。ベテランのノウハウを形式知化し、新人教育の早期化や成約率向上につなげるポイントをチェックリスト形式で整理。ITに詳しくない方でも始められるステップを紹介します。</description>
+    </item>
     <item>
       <title>建設業の維持管理・点検AI活用 — 熟練工の視点をデータで残す</title>
       <link>https://mgc-global01.com/column/construction-maintenance-inspection-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <category>自治体・公共</category>
       <description>自治体が地域課題を解決し、活性化を推進するためにAIをどう活用すべきか。事務効率化の先にある、データに基づいた政策立案（EBPM）の実現、地域経済の支援、住民理解の得方まで、実務的なステップを解説します。</description>
-    </item>
-    <item>
-      <title>求人票とスカウトをAIで改善する — 候補者の心に刺さる「言語化」の自動化</title>
-      <link>https://mgc-global01.com/column/hr-job-description-scout-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/hr-job-description-scout-ai</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <category>人材・採用</category>
-      <description>採用難を突破するためのAI活用術。求人票の作成やスカウト文面のパーソナライズをAIで効率化し、候補者の反応率を高める具体的な手順を解説します。現場の負担軽減と採用精度の向上を両立させる、実務目線の導入ガイドです。</description>
     </item>
   </channel>
 </rss>

@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "real-estate-sales-talk-analysis-ai",
+        "title": "不動産仲介の営業力強化 — 顧客対応のAI解析で成約率を底上げする"
+      },
+      {
         "slug": "construction-maintenance-inspection-ai",
         "title": "建設業の維持管理・点検AI活用 — 熟練工の視点をデータで残す"
       },
       {
         "slug": "manufacturing-sop-automation-ai",
         "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
-      },
-      {
-        "slug": "public-disaster-response-ai-system",
-        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
       }
     ],
     "small-start": [
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "real-estate-sales-talk-analysis-ai",
+      "title": "不動産仲介の営業力強化 — 顧客対応のAI解析で成約率を底上げする",
+      "industry": "不動産",
+      "date": "2026-12-13",
+      "image": "/assets/column/real-estate-sales-talk-analysis-ai.webp",
+      "imageAlt": "不動産の商談風景と、背後で音声データが解析されているイメージ"
+    },
+    {
       "slug": "construction-maintenance-inspection-ai",
       "title": "建設業の維持管理・点検AI活用 — 熟練工の視点をデータで残す",
       "industry": "建設業",
@@ -347,14 +355,6 @@
       "date": "2026-12-11",
       "image": "/assets/column/manufacturing-sop-automation-ai.webp",
       "imageAlt": "製造現場でタブレットを使いながら標準作業書を確認する作業員"
-    },
-    {
-      "slug": "public-disaster-response-ai-system",
-      "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立",
-      "industry": "自治体・公共",
-      "date": "2026-12-10",
-      "image": "/assets/column/public-disaster-response-ai-system.webp",
-      "imageAlt": "災害対策本部でデジタルマップとAIを活用して情報を整理する自治体職員のイメージ"
     }
   ]
 }
