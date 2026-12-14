@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り</title>
+      <link>https://mgc-global01.com/column/retail-ec-ai-content-management</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/retail-ec-ai-content-management</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>小売・EC</category>
+      <description>ECサイトの商品登録や説明文作成に追われていませんか？AIを活用して、ブランドイメージを守りながら魅力的な商品紹介文やメタデータを自動生成し、業務負荷を軽減する方法を解説します。現場で使えるチェックリスト付き。</description>
+    </item>
     <item>
       <title>不動産仲介の営業力強化 — 顧客対応のAI解析で成約率を底上げする</title>
       <link>https://mgc-global01.com/column/real-estate-sales-talk-analysis-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <category>製造業</category>
       <description>製造現場の在庫管理にAIを導入し、過剰在庫と欠品を同時に防ぐ現実的な進め方。経験則に頼った発注から、需要予測と連動したデータ主導の管理へ。ステップ、データの整え方、運用の注意点を実務目線で解説します。</description>
-    </item>
-    <item>
-      <title>自治体がAIで描く地域の未来 — 政策立案と活性化をデータで支える</title>
-      <link>https://mgc-global01.com/column/public-regional-revitalization-ai-strategy</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/public-regional-revitalization-ai-strategy</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <category>自治体・公共</category>
-      <description>自治体が地域課題を解決し、活性化を推進するためにAIをどう活用すべきか。事務効率化の先にある、データに基づいた政策立案（EBPM）の実現、地域経済の支援、住民理解の得方まで、実務的なステップを解説します。</description>
     </item>
   </channel>
 </rss>
