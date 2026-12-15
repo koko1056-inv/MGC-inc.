@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減</title>
+      <link>https://mgc-global01.com/column/logistics-delivery-tracking-inquiry-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/logistics-delivery-tracking-inquiry-ai</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>物流</category>
+      <description>物流現場で負担となる「荷物はどこ？」という配送状況の問い合わせ対応をAIで自動化する手法を解説。動態管理データとの連携や現場の記録方法の整備など、実務的な導入ステップをまとめました。</description>
+    </item>
     <item>
       <title>ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り</title>
       <link>https://mgc-global01.com/column/retail-ec-ai-content-management</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <category>建設業</category>
       <description>建設業の経営を左右する見積・積算業務へのAI導入方法。過去の膨大なデータからリスクを予兆し、熟練者のノウハウを標準化する方法、資材価格の変動対応など、実務目線の導入ステップを解説します。</description>
-    </item>
-    <item>
-      <title>製造業の在庫最適化にAIをどう活かすか — 「適正在庫」をデータで導き出す</title>
-      <link>https://mgc-global01.com/column/manufacturing-inventory-optimization-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/manufacturing-inventory-optimization-ai</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <category>製造業</category>
-      <description>製造現場の在庫管理にAIを導入し、過剰在庫と欠品を同時に防ぐ現実的な進め方。経験則に頼った発注から、需要予測と連動したデータ主導の管理へ。ステップ、データの整え方、運用の注意点を実務目線で解説します。</description>
     </item>
   </channel>
 </rss>

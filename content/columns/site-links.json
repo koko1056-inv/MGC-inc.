@@ -92,8 +92,8 @@
     ],
     "api": [
       {
-        "slug": "logistics-document-automation-ai",
-        "title": "物流現場の「書類業務」をAIで効率化する — 請求書や送り状の入力を自動化する現実解"
+        "slug": "logistics-delivery-tracking-inquiry-ai",
+        "title": "物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減"
       },
       {
         "slug": "professional-risk-management-knowledge-digitization",
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "logistics-delivery-tracking-inquiry-ai",
+        "title": "物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減"
+      },
+      {
         "slug": "retail-ec-ai-content-management",
         "title": "ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り"
       },
       {
         "slug": "real-estate-sales-talk-analysis-ai",
         "title": "不動産仲介の営業力強化 — 顧客対応のAI解析で成約率を底上げする"
-      },
-      {
-        "slug": "construction-maintenance-inspection-ai",
-        "title": "建設業の維持管理・点検AI活用 — 熟練工の視点をデータで残す"
       }
     ],
     "small-start": [
@@ -333,6 +333,14 @@
   },
   "latest": [
     {
+      "slug": "logistics-delivery-tracking-inquiry-ai",
+      "title": "物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減",
+      "industry": "物流",
+      "date": "2026-12-16",
+      "image": "/assets/column/logistics-delivery-tracking-inquiry-ai.webp",
+      "imageAlt": "物流センターの配車デスクで、PCとAIチャット画面を確認しながら配送状況を管理する担当者のイメージ"
+    },
+    {
       "slug": "retail-ec-ai-content-management",
       "title": "ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り",
       "industry": "小売・EC",
@@ -347,14 +355,6 @@
       "date": "2026-12-13",
       "image": "/assets/column/real-estate-sales-talk-analysis-ai.webp",
       "imageAlt": "不動産の商談風景と、背後で音声データが解析されているイメージ"
-    },
-    {
-      "slug": "construction-maintenance-inspection-ai",
-      "title": "建設業の維持管理・点検AI活用 — 熟練工の視点をデータで残す",
-      "industry": "建設業",
-      "date": "2026-12-12",
-      "image": "/assets/column/construction-maintenance-inspection-ai.webp",
-      "imageAlt": "橋梁の点検現場でタブレット端末を使いAI解析の結果を確認する作業員"
     }
   ]
 }

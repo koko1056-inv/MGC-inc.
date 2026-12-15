@@ -21,14 +21,14 @@
       "industry": "飲食・ホテル"
     },
     {
+      "slug": "logistics-delivery-tracking-inquiry-ai",
+      "title": "物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減",
+      "industry": "物流"
+    },
+    {
       "slug": "ai-cost-breakdown-initial-monthly-usage",
       "title": "AI導入費用の内訳の考え方 — 初期費用・月額費用・実費をどう見るか",
       "industry": "業種共通"
-    },
-    {
-      "slug": "logistics-back-office-automation-ai",
-      "title": "物流事務のAI活用 — 照合業務と問い合わせ対応を効率化する",
-      "industry": "物流"
     }
   ],
   "ai-sales-vs-telemarketing": [
