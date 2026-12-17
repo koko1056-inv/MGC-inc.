@@ -2,16 +2,16 @@
   "glossary": {
     "generative-ai": [
       {
+        "slug": "healthcare-implementation-roadmap-steps",
+        "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備"
+      },
+      {
         "slug": "retail-ec-ai-content-management",
         "title": "ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り"
       },
       {
         "slug": "hr-candidate-experience-communication-ai",
         "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
-      },
-      {
-        "slug": "education-school-affairs-dx-ai",
-        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
       }
     ],
     "llm": [
@@ -120,16 +120,16 @@
     ],
     "reskilling": [
       {
+        "slug": "healthcare-implementation-roadmap-steps",
+        "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備"
+      },
+      {
         "slug": "manufacturing-sop-automation-ai",
         "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
       },
       {
         "slug": "public-disaster-response-ai-system",
         "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
-      },
-      {
-        "slug": "hr-candidate-experience-communication-ai",
-        "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
       }
     ],
     "dx": [
@@ -274,19 +274,23 @@
     ],
     "poc": [
       {
+        "slug": "healthcare-implementation-roadmap-steps",
+        "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備"
+      },
+      {
         "slug": "logistics-delivery-tracking-inquiry-ai",
         "title": "物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減"
       },
       {
         "slug": "retail-ec-ai-content-management",
         "title": "ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り"
-      },
-      {
-        "slug": "real-estate-sales-talk-analysis-ai",
-        "title": "不動産仲介の営業力強化 — 顧客対応のAI解析で成約率を底上げする"
       }
     ],
     "small-start": [
+      {
+        "slug": "healthcare-implementation-roadmap-steps",
+        "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備"
+      },
       {
         "slug": "ai-cost-breakdown-initial-monthly-usage",
         "title": "AI導入費用の内訳の考え方 — 初期費用・月額費用・実費をどう見るか"
@@ -333,6 +337,14 @@
   },
   "latest": [
     {
+      "slug": "healthcare-implementation-roadmap-steps",
+      "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備",
+      "industry": "医療・介護",
+      "date": "2026-12-17",
+      "image": "/assets/column/healthcare-implementation-roadmap-steps.webp",
+      "imageAlt": "医療・介護スタッフがタブレット端末を見ながらAI活用について話し合っている様子"
+    },
+    {
       "slug": "logistics-delivery-tracking-inquiry-ai",
       "title": "物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減",
       "industry": "物流",
@@ -347,14 +359,6 @@
       "date": "2026-12-14",
       "image": "/assets/column/retail-ec-ai-content-management.webp",
       "imageAlt": "ECサイトの商品情報を管理画面でAIが整理しているイメージ"
-    },
-    {
-      "slug": "real-estate-sales-talk-analysis-ai",
-      "title": "不動産仲介の営業力強化 — 顧客対応のAI解析で成約率を底上げする",
-      "industry": "不動産",
-      "date": "2026-12-13",
-      "image": "/assets/column/real-estate-sales-talk-analysis-ai.webp",
-      "imageAlt": "不動産の商談風景と、背後で音声データが解析されているイメージ"
     }
   ]
 }

@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 4,
+    "lastIndex": 5,
     "industries": [
       {
         "key": "manufacturing",
@@ -147,7 +147,8 @@
       "healthcare-multilingual-staff-training-ai",
       "healthcare-discharge-planning-coordination-ai",
       "healthcare-family-communication-ai",
-      "healthcare-inventory-logistics-ai"
+      "healthcare-inventory-logistics-ai",
+      "healthcare-implementation-roadmap-steps"
     ],
     "hospitality": [
       "hospitality-service-automation",
@@ -914,6 +915,12 @@
       "industry": "logistics",
       "date": "2026-12-16",
       "file": "logistics-delivery-tracking-inquiry-ai.json"
+    },
+    {
+      "slug": "healthcare-implementation-roadmap-steps",
+      "industry": "healthcare",
+      "date": "2026-12-17",
+      "file": "healthcare-implementation-roadmap-steps.json"
     }
   ]
 }

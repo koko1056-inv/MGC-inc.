@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備</title>
+      <link>https://mgc-global01.com/column/healthcare-implementation-roadmap-steps</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/healthcare-implementation-roadmap-steps</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>医療・介護</category>
+      <description>医療・介護現場でAI導入を成功させるための現実的な手順を解説します。ITに詳しくない現場でも取り組めるよう、役割分担の整理、データのデジタル化、権限設計、段階的な試行といった実務目線の確認項目をロードマップ形式でまとめました。</description>
+    </item>
     <item>
       <title>物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減</title>
       <link>https://mgc-global01.com/column/logistics-delivery-tracking-inquiry-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
       <category>不動産</category>
       <description>不動産仲介や管理業務において、AIを活用してリフォーム提案や概算見積を効率化する方法を解説。現場で即答できる概算シミュレーションや、AIによるビジュアル提案で、成約率向上と業務負荷軽減を両立する現実的な進め方を紹介します。</description>
-    </item>
-    <item>
-      <title>建設業の見積・積算にAIをどう使うか — 勘と経験を利益に変える仕組み</title>
-      <link>https://mgc-global01.com/column/construction-cost-estimation-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/construction-cost-estimation-ai</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
-      <category>建設業</category>
-      <description>建設業の経営を左右する見積・積算業務へのAI導入方法。過去の膨大なデータからリスクを予兆し、熟練者のノウハウを標準化する方法、資材価格の変動対応など、実務目線の導入ステップを解説します。</description>
     </item>
   </channel>
 </rss>
