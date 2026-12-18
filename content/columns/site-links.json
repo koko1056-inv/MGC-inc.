@@ -2,16 +2,16 @@
   "glossary": {
     "generative-ai": [
       {
+        "slug": "hospitality-knowledge-sharing-ai-manual",
+        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
+      },
+      {
         "slug": "healthcare-implementation-roadmap-steps",
         "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備"
       },
       {
         "slug": "retail-ec-ai-content-management",
         "title": "ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り"
-      },
-      {
-        "slug": "hr-candidate-experience-communication-ai",
-        "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
       }
     ],
     "llm": [
@@ -58,16 +58,16 @@
     ],
     "hallucination": [
       {
+        "slug": "hospitality-knowledge-sharing-ai-manual",
+        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
+      },
+      {
         "slug": "retail-ec-ai-content-management",
         "title": "ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り"
       },
       {
         "slug": "education-school-affairs-dx-ai",
         "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
-      },
-      {
-        "slug": "finance-security-data-governance-ai",
-        "title": "金融・保険業界のAI活用とセキュリティ対策 — 信頼と利便性を両立する導入基準"
       }
     ],
     "crm": [
@@ -120,16 +120,16 @@
     ],
     "reskilling": [
       {
+        "slug": "hospitality-knowledge-sharing-ai-manual",
+        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
+      },
+      {
         "slug": "healthcare-implementation-roadmap-steps",
         "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備"
       },
       {
         "slug": "manufacturing-sop-automation-ai",
         "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
-      },
-      {
-        "slug": "public-disaster-response-ai-system",
-        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
       }
     ],
     "dx": [
@@ -246,12 +246,12 @@
     ],
     "siloed-expertise": [
       {
-        "slug": "professional-knowledge-standardization-ai",
-        "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
+        "slug": "hospitality-knowledge-sharing-ai-manual",
+        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
       },
       {
-        "slug": "hospitality-inventory-and-procurement-optimization",
-        "title": "飲食・ホテルの在庫管理と発注のAI活用 — 廃棄ロスを減らし利益を最大化する進め方"
+        "slug": "professional-knowledge-standardization-ai",
+        "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
       },
       {
         "slug": "public-ai-efficiency-governance",
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "hospitality-knowledge-sharing-ai-manual",
+        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
+      },
+      {
         "slug": "healthcare-implementation-roadmap-steps",
         "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備"
       },
       {
         "slug": "logistics-delivery-tracking-inquiry-ai",
         "title": "物流の問い合わせ対応をAIで自動化する — 配送状況の可視化と現場負担の軽減"
-      },
-      {
-        "slug": "retail-ec-ai-content-management",
-        "title": "ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り"
       }
     ],
     "small-start": [
@@ -326,6 +326,10 @@
     ],
     "knowledge-management": [
       {
+        "slug": "hospitality-knowledge-sharing-ai-manual",
+        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
+      },
+      {
         "slug": "hr-employee-experience-knowledge-ai",
         "title": "人材・採用業界のEXをAIで変える — 社内ナレッジの民主化と個別最適化の進め方"
       },
@@ -336,6 +340,14 @@
     ]
   },
   "latest": [
+    {
+      "slug": "hospitality-knowledge-sharing-ai-manual",
+      "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方",
+      "industry": "飲食・ホテル",
+      "date": "2026-12-18",
+      "image": "/assets/column/hospitality-knowledge-sharing-ai-manual.webp",
+      "imageAlt": "スタッフがタブレットでAIマニュアルを確認し、スムーズな接客を行う様子"
+    },
     {
       "slug": "healthcare-implementation-roadmap-steps",
       "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備",
@@ -351,14 +363,6 @@
       "date": "2026-12-16",
       "image": "/assets/column/logistics-delivery-tracking-inquiry-ai.webp",
       "imageAlt": "物流センターの配車デスクで、PCとAIチャット画面を確認しながら配送状況を管理する担当者のイメージ"
-    },
-    {
-      "slug": "retail-ec-ai-content-management",
-      "title": "ECサイトの商品管理をAIで効率化する — 魅力的な説明文と検索性を両立させる仕組み作り",
-      "industry": "小売・EC",
-      "date": "2026-12-14",
-      "image": "/assets/column/retail-ec-ai-content-management.webp",
-      "imageAlt": "ECサイトの商品情報を管理画面でAIが整理しているイメージ"
     }
   ]
 }

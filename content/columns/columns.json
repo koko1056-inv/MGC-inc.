@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 5,
+    "lastIndex": 6,
     "industries": [
       {
         "key": "manufacturing",
@@ -159,7 +159,8 @@
       "hospitality-personalized-guest-service-ai",
       "hospitality-shift-optimization-and-labor-management",
       "hospitality-quality-standardization-and-waste-reduction",
-      "hospitality-inventory-and-procurement-optimization"
+      "hospitality-inventory-and-procurement-optimization",
+      "hospitality-knowledge-sharing-ai-manual"
     ],
     "professional": [
       "professional-accounting-ai",
@@ -921,6 +922,12 @@
       "industry": "healthcare",
       "date": "2026-12-17",
       "file": "healthcare-implementation-roadmap-steps.json"
+    },
+    {
+      "slug": "hospitality-knowledge-sharing-ai-manual",
+      "industry": "hospitality",
+      "date": "2026-12-18",
+      "file": "hospitality-knowledge-sharing-ai-manual.json"
     }
   ]
 }
