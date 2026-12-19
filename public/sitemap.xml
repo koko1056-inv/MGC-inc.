@@ -214,7 +214,7 @@
     <image:image><image:loc>https://mgc-global01.com/assets/blog_methodology.webp</image:loc></image:image>
   </url>
   <!-- COLUMNS:START -->
-  <url><loc>https://mgc-global01.com/column</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgc-global01.com/column</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/manufacturing</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/construction</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/real-estate</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -222,12 +222,13 @@
   <url><loc>https://mgc-global01.com/column/industry/logistics</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/healthcare</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/hospitality</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mgc-global01.com/column/industry/professional</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mgc-global01.com/column/industry/professional</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/finance</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/education</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/hr</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/public</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/general</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mgc-global01.com/column/professional-implementation-step-quality-control</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/professional-implementation-step-quality-control.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/hospitality-knowledge-sharing-ai-manual</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/hospitality-knowledge-sharing-ai-manual.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/healthcare-implementation-roadmap-steps</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/healthcare-implementation-roadmap-steps.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/logistics-delivery-tracking-inquiry-ai</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/logistics-delivery-tracking-inquiry-ai.webp</image:loc></image:image></url>

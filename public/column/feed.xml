@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目</title>
+      <link>https://mgc-global01.com/column/professional-implementation-step-quality-control</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/professional-implementation-step-quality-control</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>士業（会計・法務）</category>
+      <description>会計事務所や法律事務所がAIを導入する際、専門性を損なわずに品質を維持するための5つの確認項目を解説。データの扱いやリスク管理、報酬設計の見直しまで実務目線で整理します。</description>
+    </item>
     <item>
       <title>飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方</title>
       <link>https://mgc-global01.com/column/hospitality-knowledge-sharing-ai-manual</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <category>物流</category>
       <description>物流業界の安全管理にAIを導入し、交通事故や倉庫内事故を未然に防ぐ現実的な手法。AIドラレコや監視カメラによるリスク検知、ドライバーの心理的抵抗の解消法、データに基づく安全教育の進め方まで、実務目線で詳しく解説します。</description>
-    </item>
-    <item>
-      <title>小売・ECのMDをAIで変革する — 勘と経験に「市場の予兆」を掛け合わせる</title>
-      <link>https://mgc-global01.com/column/retail-ai-md-merchandising-trends</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/retail-ai-md-merchandising-trends</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <category>小売・EC</category>
-      <description>小売業やECのMD（商品計画）にAIを導入し、トレンド予測や仕入れ判断の精度を高める方法を解説。ベテランの勘や経験をデータで裏付け、欠品や過剰在庫を防ぎつつ、消費者の「今欲しい」を捉えるための実務的なステップを詳しく紹介します。</description>
     </item>
   </channel>
 </rss>

@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 6,
+    "lastIndex": 7,
     "industries": [
       {
         "key": "manufacturing",
@@ -172,7 +172,8 @@
       "professional-logic-standardization-response-efficiency",
       "professional-risk-management-knowledge-digitization",
       "professional-strategic-ai-partner",
-      "professional-knowledge-standardization-ai"
+      "professional-knowledge-standardization-ai",
+      "professional-implementation-step-quality-control"
     ],
     "finance": [
       "finance-ai-implementation-guide",
@@ -928,6 +929,12 @@
       "industry": "hospitality",
       "date": "2026-12-18",
       "file": "hospitality-knowledge-sharing-ai-manual.json"
+    },
+    {
+      "slug": "professional-implementation-step-quality-control",
+      "industry": "professional",
+      "date": "2026-12-19",
+      "file": "professional-implementation-step-quality-control.json"
     }
   ]
 }
