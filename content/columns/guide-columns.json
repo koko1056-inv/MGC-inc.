@@ -48,6 +48,11 @@
       "industry": "業種共通"
     },
     {
+      "slug": "finance-sales-enablement-customer-centric-ai",
+      "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト",
+      "industry": "金融・保険"
+    },
+    {
       "slug": "manufacturing-demand-forecasting-ai",
       "title": "製造業の需要予測AI｜過剰在庫と欠品を減らす「根拠ある生産計画」の立て方",
       "industry": "製造業"

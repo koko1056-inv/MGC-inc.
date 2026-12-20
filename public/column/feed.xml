@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト</title>
+      <link>https://mgc-global01.com/column/finance-sales-enablement-customer-centric-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/finance-sales-enablement-customer-centric-ai</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>金融・保険</category>
+      <description>金融・保険業界の営業現場でAIを活用し、顧客本位の提案（FD）を実現するための実務的な進め方を解説。情報の信頼性確保やコンプライアンス維持、担当者のリテラシー向上など、導入前に確認すべきチェックリストを網羅。</description>
+    </item>
     <item>
       <title>士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目</title>
       <link>https://mgc-global01.com/column/professional-implementation-step-quality-control</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
       <category>医療・介護</category>
       <description>医療・介護現場でのご家族への報告や問い合わせ対応にAIを導入し、スタッフの負担軽減と満足度向上を両立させる具体的な方法を解説。ケア記録の自動要約やAIチャットボットの活用、プライバシー保護の注意点まで実務目線でまとめました。</description>
-    </item>
-    <item>
-      <title>物流の安全管理をAIで強化する — 「事故の芽」を摘む現場作り</title>
-      <link>https://mgc-global01.com/column/logistics-safety-management-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/logistics-safety-management-ai</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <category>物流</category>
-      <description>物流業界の安全管理にAIを導入し、交通事故や倉庫内事故を未然に防ぐ現実的な手法。AIドラレコや監視カメラによるリスク検知、ドライバーの心理的抵抗の解消法、データに基づく安全教育の進め方まで、実務目線で詳しく解説します。</description>
     </item>
   </channel>
 </rss>
