@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 8,
+    "lastIndex": 9,
     "industries": [
       {
         "key": "manufacturing",
@@ -196,7 +196,8 @@
       "education-teacher-skill-upgrading-ai",
       "education-student-wellbeing-ai-monitoring",
       "education-learning-content-automation-checklist",
-      "education-school-affairs-dx-ai"
+      "education-school-affairs-dx-ai",
+      "education-ai-implementation-roadmap-safety"
     ],
     "hr": [
       "hr-reskilling-ai",
@@ -942,6 +943,12 @@
       "industry": "finance",
       "date": "2026-12-20",
       "file": "finance-sales-enablement-customer-centric-ai.json"
+    },
+    {
+      "slug": "education-ai-implementation-roadmap-safety",
+      "industry": "education",
+      "date": "2026-12-21",
+      "file": "education-ai-implementation-roadmap-safety.json"
     }
   ]
 }

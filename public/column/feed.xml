@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ</title>
+      <link>https://mgc-global01.com/column/education-ai-implementation-roadmap-safety</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/education-ai-implementation-roadmap-safety</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>教育</category>
+      <description>教育現場でのAI導入を安全かつ効果的に進めるためのロードマップを解説します。ガイドライン策定からPoC、本番運用までの手順をチェックリスト形式で整理。ITに詳しくない管理者でも実践できる実務的な視点を提供します。</description>
+    </item>
     <item>
       <title>金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト</title>
       <link>https://mgc-global01.com/column/finance-sales-enablement-customer-centric-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
       <category>飲食・ホテル</category>
       <description>飲食やホテル業界で課題となるサービス品質の属人化と食材・アメニティの廃棄ロス。AIを導入して現場の「勘」をデータ化し、標準化と効率化を両立する現実的な方法を解説します。清掃チェックから需要予測まで、実務に即した導入手順を紹介。</description>
-    </item>
-    <item>
-      <title>医療・介護での家族対応にAIを — 信頼を深めスタッフの負担を減らす</title>
-      <link>https://mgc-global01.com/column/healthcare-family-communication-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/healthcare-family-communication-ai</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <category>医療・介護</category>
-      <description>医療・介護現場でのご家族への報告や問い合わせ対応にAIを導入し、スタッフの負担軽減と満足度向上を両立させる具体的な方法を解説。ケア記録の自動要約やAIチャットボットの活用、プライバシー保護の注意点まで実務目線でまとめました。</description>
     </item>
   </channel>
 </rss>

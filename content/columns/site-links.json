@@ -58,16 +58,16 @@
     ],
     "hallucination": [
       {
+        "slug": "education-ai-implementation-roadmap-safety",
+        "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
+      },
+      {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       },
       {
         "slug": "professional-implementation-step-quality-control",
         "title": "士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目"
-      },
-      {
-        "slug": "hospitality-knowledge-sharing-ai-manual",
-        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
       }
     ],
     "crm": [
@@ -120,26 +120,26 @@
     ],
     "reskilling": [
       {
+        "slug": "education-ai-implementation-roadmap-safety",
+        "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
+      },
+      {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       },
       {
         "slug": "professional-implementation-step-quality-control",
         "title": "士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目"
-      },
-      {
-        "slug": "hospitality-knowledge-sharing-ai-manual",
-        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
       }
     ],
     "dx": [
       {
-        "slug": "public-disaster-response-ai-system",
-        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
+        "slug": "education-ai-implementation-roadmap-safety",
+        "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
       },
       {
-        "slug": "education-school-affairs-dx-ai",
-        "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
+        "slug": "public-disaster-response-ai-system",
+        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
       },
       {
         "slug": "healthcare-inventory-logistics-ai",
@@ -274,19 +274,23 @@
     ],
     "poc": [
       {
+        "slug": "education-ai-implementation-roadmap-safety",
+        "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
+      },
+      {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       },
       {
         "slug": "professional-implementation-step-quality-control",
         "title": "士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目"
-      },
-      {
-        "slug": "hospitality-knowledge-sharing-ai-manual",
-        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
       }
     ],
     "small-start": [
+      {
+        "slug": "education-ai-implementation-roadmap-safety",
+        "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
+      },
       {
         "slug": "healthcare-implementation-roadmap-steps",
         "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備"
@@ -294,10 +298,6 @@
       {
         "slug": "ai-cost-breakdown-initial-monthly-usage",
         "title": "AI導入費用の内訳の考え方 — 初期費用・月額費用・実費をどう見るか"
-      },
-      {
-        "slug": "public-resident-window-ai-automation",
-        "title": "自治体の窓口業務AI導入 — 住民利便性と職員の負担軽減を両立する"
       }
     ],
     "transcription": [
@@ -341,6 +341,14 @@
   },
   "latest": [
     {
+      "slug": "education-ai-implementation-roadmap-safety",
+      "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ",
+      "industry": "教育",
+      "date": "2026-12-21",
+      "image": "/assets/column/education-ai-implementation-roadmap-safety.webp",
+      "imageAlt": "教育機関におけるAI活用の段階的ステップを整理したイメージ図"
+    },
+    {
       "slug": "finance-sales-enablement-customer-centric-ai",
       "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト",
       "industry": "金融・保険",
@@ -355,14 +363,6 @@
       "date": "2026-12-19",
       "image": "/assets/column/professional-implementation-step-quality-control.webp",
       "imageAlt": "士業の専門家がAIを活用して業務フローを見直しているイメージ"
-    },
-    {
-      "slug": "hospitality-knowledge-sharing-ai-manual",
-      "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方",
-      "industry": "飲食・ホテル",
-      "date": "2026-12-18",
-      "image": "/assets/column/hospitality-knowledge-sharing-ai-manual.webp",
-      "imageAlt": "スタッフがタブレットでAIマニュアルを確認し、スムーズな接客を行う様子"
     }
   ]
 }
