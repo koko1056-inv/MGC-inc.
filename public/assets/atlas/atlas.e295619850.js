@@ -331,24 +331,24 @@ const globe = (() => {
   }
 
   // ---- camera ----
-  let W = 0, H = 0, dpr = 1, dist = 3.25, fitDist = 3.25, userZoomed = false, Q = new THREE.Quaternion(), dirty = true, lastTouch = 0, anim = null, hover = null, hoverNiche = null, hits = [], reserved = [], center = [0, 0], corridor = {w: 400, h: 400}, elastic = {x: 0, y: 0};
+  let W = 0, H = 0, dpr = 1, dist = 3.25, fitDist = 3.25, userZoomed = false, Q = new THREE.Quaternion(), dirty = true, lastTouch = 0, anim = null, hover = null, hoverNiche = null, hits = [], reserved = [], center = [0, 0], goal = [0, 0], corridor = {w: 400, h: 400}, elastic = {x: 0, y: 0};
   const DMIN = 1.12, DMAX = 6;
   function resize() { const r = host.getBoundingClientRect(); W = r.width; H = r.height; dpr = Math.min(2, devicePixelRatio || 1);
     renderer.setPixelRatio(dpr); renderer.setSize(W, H, false); ov.width = W*dpr; ov.height = H*dpr; octx.setTransform(dpr,0,0,dpr,0,0); layout(); }
   // Usable corridor = the map area not covered by floating panels / bottom sheets; the camera is offset to its centre.
   function layout() {
     const rect = el => { const e = document.querySelector(el); if (!e || e.hidden || !e.getClientRects().length || getComputedStyle(e).visibility === 'hidden') return null; const r = e.getBoundingClientRect(); return r.width && r.height ? {x: r.left, y: r.top, w: r.width, h: r.height} : null; };
-    reserved = ['#discover', '#panel', '.legend', '.mctl', '.brand', '.vswitch', '.zstack', '#chanceOv', '#tableOv', '#filterPop', '#focusBar', '#mSearch', '#countPill'].map(rect).filter(Boolean);
-    const L = rect('#discover'), R = rect('#panel'), F = rect('#focusBar');
+    reserved = ['#discover', '#panel', '.legend', '.mctl', '.brand', '.vswitch', '.zstack', '#chanceOv', '#tableOv', '#filterPop', '#focusBar', '#mSearch', '#countPill', '#spot'].map(rect).filter(Boolean);
+    const L = rect('#discover'), R = rect('#panel'), F = rect('#focusBar'), S = rect('#spot');
     let x0, x1, y0, y1;
-    if (W >= 761) { x0 = (L ? L.x + L.w : 0) + 24; x1 = (R ? R.x : W) - 24; y0 = (F ? F.y + F.h : 72) + 12; y1 = H - 84; }
-    else { const tops = [L, R].filter(r => r && r.y > H*.15).map(r => r.y); x0 = 12; x1 = W - 12; y0 = 64; y1 = Math.max(y0 + 120, (tops.length ? Math.min(...tops) : H) - 12); }
+    if (W >= 761) { x0 = (L ? L.x + L.w : 0) + 24; x1 = (R ? R.x : W) - 24; y0 = (F ? F.y + F.h : 72) + 12; y1 = S ? S.y - 12 : H - 84; }
+    else { const tops = [L, R, S].filter(r => r && r.y > H*.15).map(r => r.y); x0 = 12; x1 = W - 12; y0 = 64; y1 = Math.max(y0 + 120, (tops.length ? Math.min(...tops) : H) - 12); }
     if (HERO) { x0 = y0 = 26; x1 = W - 26; y1 = H - 62; }
     corridor = {w: Math.max(160, x1 - x0), h: Math.max(120, y1 - y0)}; const cx = (x0 + x1)/2, cy = (y0 + y1)/2;
     const vf = 36*D2R/2, fpx = H/(2*Math.tan(vf)), beta = Math.atan(Math.min(corridor.w, corridor.h)*.5/fpx);
     fitDist = Math.min(DMAX, Math.max(mobile ? 1.9 : 2.4, mobile ? 1/Math.sin(beta*1.06) : 1.1/Math.sin(beta))); if (!userZoomed && !focus) dist = fitDist;
     nicheFitCache = {}; if (focus) { focusLimits(focus); if (focus.sub != null) capToParent(focus); }
-    center = [cx, cy]; applyView(); }
+    goal = [cx, cy]; if (!focus && !userZoomed) center = goal.slice(); applyView(); }
   function applyView() { camera.aspect = W/Math.max(1, H); camera.setViewOffset(W, H, W/2 - center[0] - elastic.x, H/2 - center[1] - elastic.y, W, H); camera.updateProjectionMatrix(); dirty = true; }
   // Free trackball orientation in the world view: the world is a quaternion, so it can turn any way (no upright axis).
   const Z = new THREE.Vector3(0, 0, 1), Y = new THREE.Vector3(0, 1, 0);
@@ -372,18 +372,18 @@ const globe = (() => {
   function poseQ(F, t) { const {u, r} = frameAt(F, t), m = new THREE.Matrix4().makeBasis(r, u, t).transpose(); return new THREE.Quaternion().setFromRotationMatrix(m); }
   function focusLimits(F) {
     const sites3 = [...F.domain].map(c => new THREE.Vector3(...[0,0,0]).copy(V(sites[c])));
-    const cellR = Math.sqrt(4*Math.PI/N)*.6, ang = sites3.map(v => Math.acos(Math.min(1, v.dot(F.t0)))).sort((a, b) => a - b); let alpha = (ang[Math.floor(ang.length*.85)] ?? 0) + cellR;
+    const cellR = Math.sqrt(4*Math.PI/N)*.6, ang = sites3.map(v => Math.acos(Math.min(1, v.dot(F.c0 || F.t0)))).sort((a, b) => a - b); let alpha = (ang[Math.floor(ang.length*.85)] ?? 0) + cellR;
     alpha = Math.min(alpha, 80*D2R); const beta = Math.atan(Math.min(corridor.w, corridor.h)*.5/fpx()), rho = 1.07, g = Math.min(alpha, Math.PI/2 - beta);
     const Dfit = Math.max(DMIN + .04, rho*(Math.cos(g) + Math.sin(g)/Math.tan(beta)), rho/Math.cos(alpha) + .01);
-    F.lim = {fit: Dfit, min: DMIN, max: 1 + 1.15*(Dfit - 1), exit: 1 + 1.35*(Dfit - 1)}; return F.lim; }
+    F.lim = {fit: Dfit, min: Math.max(DMIN, 1 + .5*(Dfit - 1)), max: 1 + 1.15*(Dfit - 1), exit: 1 + 1.35*(Dfit - 1)}; return F.lim; }
   function makeFocus(niche, sub, opts = {}) {
     const domain = domainOf(niche, sub); if (!domain.size) return null;
     let t0 = V(sub != null ? T.provCent[niche+'|'+sub] : T.cent[niche]);
     if (!domain.has(cellOfV(t0))) { let best = null, bd = -2; domain.forEach(c => { const v = V(sites[c]), d = v.dot(t0); if (d > bd) { bd = d; best = v; } }); t0 = best; }
-    if (opts.t) t0 = opts.t.clone();
+    const c0 = t0.clone(); if (opts.t) t0 = opts.t.clone();
     let U0 = opts.u ? opts.u.clone() : Y.clone(); U0.sub(t0.clone().multiplyScalar(U0.dot(t0)));
     if (U0.length() < .15) { U0 = Y.clone().applyQuaternion(Q.clone().invert()); U0.sub(t0.clone().multiplyScalar(U0.dot(t0))); }
-    U0.normalize(); const F = {niche, sub, domain, t0, U0, t: t0.clone()}; focusLimits(F); if (sub != null) capToParent(F); return F; }
+    U0.normalize(); const F = {niche, sub, domain, t0, U0, c0, t: t0.clone()}; focusLimits(F); if (sub != null) capToParent(F); return F; }
   // a sub-niche lock always sits clearly inside its niche's zoom range, so entering/leaving it is a distinct step
   function capToParent(F) { const P = {niche: F.niche, domain: domainOf(F.niche, null), t0: V(T.cent[F.niche])}; focusLimits(P);
     const pf = P.lim.fit, fit = Math.min(F.lim.fit, 1 + .52*(pf - 1)); F.lim = {fit, min: DMIN, max: 1 + .8*(pf - 1), exit: 1 + .92*(pf - 1)}; }
@@ -394,25 +394,39 @@ const globe = (() => {
     if (F) { userZoomed = true; const tq = poseQ(F, F.t);
       if (how === 'fly' && !reduce) anim = {t0: performance.now(), ms, fq: Q.clone(), tq, fD: dist, tD: F.lim.fit, logd: true};
       else if (how === 'snap') { anim = {t0: performance.now(), ms: 220, fq: Q.clone(), tq, fD: dist, tD: Math.min(Math.max(dist, F.lim.min), F.lim.max), logd: true}; }
-      else { Q.copy(tq); if (how !== 'keep') dist = F.lim.fit; } }
+      else if (how !== 'hold') { Q.copy(tq); if (how !== 'keep') dist = F.lim.fit; } }
     if ((F?.niche ?? null) !== (prevNiche ?? null) || (F?.sub ?? null) !== (prevSub ?? null)) rebake();
     hooks.focus?.(F ? {niche: F.niche, sub: F.sub} : null); dirty = true; }
-  function enterFocus(niche, sub = null, how = 'fly') { if (!T || niche === UNTAGGED) return; const F = makeFocus(niche, sub, how === 'keep' ? {t: clampToDomain(curCenterV(), domainOf(niche, sub), niche, sub), u: curUp()} : {}); if (F) setFocus(F, how); }
+  function enterFocus(niche, sub = null, how = 'fly') { if (!T || niche === UNTAGGED) return;
+    if (how === 'keep') { const F = makeFocus(niche, null, {t: curCenterV(), u: curUp()}); if (F) setFocus(F, 'keep'); return; }
+    const list = dots.filter(d => d.niche === niche && (sub == null || d.region === niche + '|' + sub)); if (sub != null && list.length) return flyToWork(list[0].a);
+    const F = makeFocus(niche, null); if (F) setFocus(F, how); }
+  // fly to one work: its peak ends in the middle of the free map area, close enough to read its card
+  function flyToWork(a, ms = 520) { const d = dots.find(x => x.a === a); if (!d) return; halt(); const t = V(d.ll).normalize();
+    if (!focus || focus.niche !== d.niche) { const F = makeFocus(d.niche, null); if (!F) return; F.t = t; setFocus(F, 'hold'); }
+    focus.t = t; const D = Math.min(dist, 1 + .6*(focus.lim.fit - 1)); spotNow(a);
+    if (reduce) { dist = D; Q.copy(poseQ(focus, t)); dirty = true; return; }
+    anim = {t0: performance.now(), ms, fq: Q.clone(), tq: poseQ(focus, t), fD: dist, tD: Math.max(D, focus.lim.min), logd: true}; }
+  // a finger stops a running flight: carry on from what is on screen, not from where the flight was going
+  function halt() { fling = null; if (!anim) return; anim = null; if (focus) { focus.t0 = curCenterV(); focus.t = focus.t0.clone(); const u = curUp(); u.sub(focus.t0.clone().multiplyScalar(u.dot(focus.t0))); if (u.length() > .05) focus.U0 = u.normalize(); } }
+  // how far a view centre is outside the locked field (0 inside)
+  function outside(v) { if (focus.domain.has(cellOfV(v))) return 0; let bd = -2; focus.domain.forEach(c => { const d = V(sites[c]).dot(v); if (d > bd) bd = d; }); return Math.acos(Math.min(1, bd)); }
+  const SLACK = Math.sqrt(4*Math.PI/N)*1.2;
   function clampToDomain(v, domain, niche, sub) { if (domain.has(cellOfV(v))) return v; let best = null, bd = -2; domain.forEach(c => { const w = V(sites[c]), d = w.dot(v); if (d > bd) { bd = d; best = w; } }); return best || v; }
   function exitFocus(toWorld) { // one level up: sub-niche → niche, niche → world
     if (!focus) return;
     if (focus.sub != null && !toWorld) { const F = makeFocus(focus.niche, null, {t: focus.t, u: frameAt(focus, focus.t).u}); setFocus(F, dist > F.lim.max ? 'snap' : 'keep'); return; }
     focus = null; fling = null; elastic.x = elastic.y = 0; applyView(); rebake(); hooks.focus?.(null);
-    anim = {t0: performance.now(), ms: 280, fq: Q.clone(), tq: Q.clone(), fD: dist, tD: Math.max(dist, fitDist), logd: true}; userZoomed = false; dirty = true; }
+    anim = {t0: performance.now(), ms: 280, fq: Q.clone(), tq: Q.clone(), fD: dist, tD: fitDist, logd: true}; userZoomed = false; dirty = true; }
   // pan by screen pixels: land follows the pointer; blocked at the domain edge (slides along it), overflow → elastic
   function pan(dx, dy, allowElastic) {
     if (!focus) return {blocked: false};
     const a = Math.max(.02, dist - 1), k = a/fpx(); let rest = Math.hypot(dx, dy); if (!rest) return {blocked: false};
-    const n = Math.ceil(rest*k/.008), sx = dx/n, sy = dy/n; let blocked = false, ox = 0, oy = 0;
+    const n = Math.ceil(rest*k/.008), sx = dx/n, sy = dy/n; let blocked = false, ox = 0, oy = 0; const room = Math.max(SLACK, outside(focus.t) + 1e-4), ok = v => focus.domain.has(cellOfV(v)) || outside(v) <= room;
     for (let i = 0; i < n; i++) { const {u, r} = frameAt(focus, focus.t), step = r.clone().multiplyScalar(-sx*k).add(u.clone().multiplyScalar(sy*k));
-      let c = expMap(focus.t, step); if (focus.domain.has(cellOfV(c))) { focus.t = c; continue; }
+      let c = expMap(focus.t, step); if (ok(c)) { focus.t = c; continue; }
       const cx = expMap(focus.t, r.clone().multiplyScalar(-sx*k)), cy = expMap(focus.t, u.clone().multiplyScalar(sy*k));
-      if (focus.domain.has(cellOfV(cx))) { focus.t = cx; oy += sy; } else if (focus.domain.has(cellOfV(cy))) { focus.t = cy; ox += sx; } else { ox += sx; oy += sy; } blocked = true; }
+      if (ok(cx)) { focus.t = cx; oy += sy; } else if (ok(cy)) { focus.t = cy; ox += sx; } else { ox += sx; oy += sy; } blocked = true; }
     if (allowElastic && blocked) { elastic.rawX = (elastic.rawX || 0) + ox; elastic.rawY = (elastic.rawY || 0) + oy; const L = mobile ? 24 : 32, rb = v => Math.sign(v)*L*(1 - Math.exp(-Math.abs(v)/L)); elastic.x = rb(elastic.rawX); elastic.y = rb(elastic.rawY); applyView(); }
     Q.copy(poseQ(focus, focus.t)); dirty = true;
     if (blocked && (ox || oy)) pushEdge(ox, oy); else if (!blocked) push.mag *= .6;
@@ -450,12 +464,12 @@ const globe = (() => {
   const newGesture = () => { gesture = {id: gesture.id + 1, changed: false}; };
   function zoomFocus(f, px, py, latch = true) {
     const before = pickLL(px, py), nd = 1 + (dist - 1)*f;
-    if (nd > focus.lim.exit) { if (latch && gesture.changed) { dist = focus.lim.exit; Q.copy(poseQ(focus, focus.t)); dirty = true; return; } gesture.changed = true; return exitFocus(); }
-    if (focus.sub == null && f < 1 && before && !(latch && gesture.changed)) { const c = nearestCell(before), rk = T.region.get(c), ri = T.regionInfo[rk];
-      if (ri && T.nicheOwner.get(c) === focus.niche && (SUBS[focus.niche]?.length || 0) > 1) { const sd = domainOf(focus.niche, ri.idx), F = makeFocus(focus.niche, ri.idx, {t: clampToDomain(focus.t, sd), u: frameAt(focus, focus.t).u});
-        if (F && nd < F.lim.fit) { gesture.changed = true; setFocus(F, 'keep'); } } }
-    dist = Math.max(focus.lim.min, Math.min(focus.lim.exit, nd)); Q.copy(poseQ(focus, focus.t)); syncCam();
-    if (before) for (let i = 0; i < 2; i++) { const p = project(before, 0); if (!p) break; pan(px - p[0], py - p[1], false); syncCam(); }
+    if (f > 1 && nd > focus.lim.exit) { if (latch && gesture.changed) { dist = focus.lim.exit; Q.copy(poseQ(focus, focus.t)); dirty = true; return; } gesture.changed = true; return exitFocus(); }
+    dist = f > 1 ? Math.min(focus.lim.exit, nd) : Math.min(dist, Math.max(focus.lim.min, nd)); syncCam();
+    if (before) for (let i = 0; i < 3; i++) { // turn the globe until that land is back under the point, keeping the view upright
+      ndc.set(px/W*2 - 1, -(py/H)*2 + 1); ray.setFromCamera(ndc, camera); if (!ray.ray.intersectSphere(sph, hitP)) break;
+      const w = hitP.clone().normalize(), aW = V(before).applyQuaternion(Q); if (aW.dot(w) < .2) break;
+      const q2 = new THREE.Quaternion().setFromUnitVectors(aW, w).multiply(Q); focus.t = Z.clone().applyQuaternion(q2.invert()).normalize(); Q.copy(poseQ(focus, focus.t)); syncCam(); }
     dirty = true; }
   function syncCam() { world.quaternion.copy(Q); camera.position.set(0, 0, dist); camera.lookAt(0, 0, 0); world.updateMatrixWorld(); camera.updateMatrixWorld(); }
   const level = () => { if (!focus) return dist >= Math.min(2.8, fitDist*.86) ? 'world' : dist >= 1.8 ? 'niche' : dist >= 1.25 ? 'prov' : 'close';
@@ -579,7 +593,7 @@ const globe = (() => {
     for (const it of items) { const {w, h, ax, ay} = it; let spot = null;
       if (it.kind === 'name') { const b = {x: ax-w/2, y: ay-h/2, w, h}; if (free(b)) spot = b; }
       else { const pv = cardPrev.get(it.id); if (pv) { const [gap, dx, dy] = pv, x = dx > 0 ? ax + gap : dx < 0 ? ax - gap - w : ax - w/2, y = dy > 0 ? ay + gap : dy < 0 ? ay - gap - h : ay - h/2, b = {x, y, w, h}; if (free(b)) spot = {...b, pv}; }
-      if (!spot) for (const gap of [12, 30, 48]) { for (const [dx, dy] of DIRS) { const x = dx > 0 ? ax + gap : dx < 0 ? ax - gap - w : ax - w/2, y = dy > 0 ? ay + gap : dy < 0 ? ay - gap - h : ay - h/2, b = {x, y, w, h}; if (free(b)) { spot = {...b, pv: [gap, dx, dy]}; break; } } if (spot) break; } }
+      if (!spot) for (const gap of it.gaps || [12, 30, 48]) { for (const [dx, dy] of DIRS) { const x = dx > 0 ? ax + gap : dx < 0 ? ax - gap - w : ax - w/2, y = dy > 0 ? ay + gap : dy < 0 ? ay - gap - h : ay - h/2, b = {x, y, w, h}; if (free(b)) { spot = {...b, pv: [gap, dx, dy]}; break; } } if (spot) break; } }
       if (spot) { placed.push(spot); out.push({...it, ...spot}); if (spot.pv) cardPrev.set(it.id, spot.pv); } }
     return out;
   }
@@ -601,8 +615,7 @@ const globe = (() => {
     // focus vignette: a soft neutral edge inside the map corridor
     if (focus) { const g = octx.createRadialGradient(center[0], center[1], Math.min(W, H)*.35, center[0], center[1], Math.max(W, H)*.75); g.addColorStop(0, 'rgba(20,40,50,0)'); g.addColorStop(1, 'rgba(20,40,50,.06)'); octx.fillStyle = g; octx.fillRect(0, 0, W, H); }
     // inside a niche lock the sub-niche names sit on the land, large, like region names on a map
-    if (focus && lv === 'niche') { drawProvinceNames(focus.niche, 0, mobile ? 5 : 8); return; }
-    if (lv === 'prov' || lv === 'close') return drawPins(lv);
+    if (focus || lv === 'prov' || lv === 'close') return drawWorks();
     const items = [];
     if (lv === 'world') {
       for (const [k, ll] of Object.entries(T.cent)) { const p = project(ll); if (!p) continue; const list = (T.byNiche[k] || []).filter(a => !filtering || dotHit.has(a.k)); if (!list.length) continue;
@@ -634,44 +647,44 @@ const globe = (() => {
   function drawProvinceNames(niche, size, cap) {
     drawLabels(Object.keys(T.provCent).filter(rk => T.regionInfo[rk]?.niche === niche).map(rk => { const info = T.regionInfo[rk];
       return {id: 'p:'+rk, kind: 'prov', niche, sub: info.idx, title: info.label, size: 13, dot: seeds[niche]?.type, strong: info.idx === selSub, prio: (info.idx === selSub ? 1e9 : 0) + (probeHits['p:'+rk]?.length || 0)*1e7 + info.apps.length}; }), cap); }
-  let pinPrev = new Set();
-  function drawPins(lv) {
-    const S = mobile ? 30 : 36, cap = mobile ? 6 : (lv === 'close' ? 14 : 10), vis = [];
-    const visN = new Set(Object.keys(probeHits).filter(k => k.startsWith('n:')).map(k => k.slice(2))); // only niches actually on screen
-    for (const d of dots) { if (filtering && !d.hit) continue; if (!focus && !visN.has(d.niche)) continue; if (focus && (d.niche !== focus.niche || (focus.sub != null && d.region !== focus.niche+'|'+focus.sub))) continue; const p = project(d.ll, .001); if (!p || p[2] < .25 || p[0] < 0 || p[1] < 0 || p[0] > W || p[1] > H) continue; vis.push({d, x:p[0], y:p[1]}); }
-    vis.sort((a,b) => (pinPrev.has(b.d.a.k) - pinPrev.has(a.d.a.k)) || (b.d.niche === selected) - (a.d.niche === selected) || (b.d.a.rev||0) - (a.d.a.rev||0) || (b.d.a.rc||0) - (a.d.a.rc||0));
-    const pins = [], groups = [];
-    for (const v of vis) { if (reserved.some(r => v.x > r.x-20 && v.x < r.x+r.w+20 && v.y > r.y-20 && v.y < r.y+r.h+20)) continue; if (focus && (v.y < S + 70 || v.y > H - 20)) continue;
-      const near = pins.find(o => Math.abs(o.x - v.x) < (mobile ? 60 : 52) + (focus ? 40 : 0) && Math.abs(o.y - v.y) < S + (focus ? 30 : 14)); if (near) { near.more++; continue; }
-      if (pins.length >= cap) { const g = groups.find(o => Math.hypot(o.x - v.x, o.y - v.y) < 120); if (g) g.n++; else if (groups.length < (mobile ? 2 : 9)) groups.push({x: v.x, y: v.y, n: 1}); continue; }
-      pins.push({...v, more: 0}); }
-    pinPrev = new Set(pins.map(p => p.d.a.k));
-    for (const g of groups) { if (pins.some(p => Math.abs(p.x - g.x) < 40 && Math.abs(p.y - g.y) < 40)) continue; const label = mobile ? String(g.n) : '+'+g.n; octx.font = `650 11px ${NUM}`; const w = mobile ? 28 : octx.measureText(label).width + 16;
-      octx.fillStyle = colors.card; octx.globalAlpha = .92; rr(g.x - w/2, g.y - (mobile ? 14 : 11), w, mobile ? 28 : 22, mobile ? 14 : 11); octx.fill(); octx.globalAlpha = 1; octx.strokeStyle = colors.line; octx.lineWidth = 1; octx.stroke(); octx.fillStyle = colors['ink-2']; octx.textAlign = 'center'; octx.textBaseline = 'middle'; octx.fillText(label, g.x, g.y+.5);
-      hits.push({id:'g:'+g.x+','+g.y, kind:'group', x: g.x - w/2, y: g.y - 11, w, h: 22, ax: g.x, ay: g.y}); }
-    const ellip = (t, max) => { if (octx.measureText(t).width <= max) return t; while (t.length > 1 && octx.measureText(t + '…').width > max) t = t.slice(0, -1); return t + '…'; };
-    for (const p of pins) { const a = p.d.a, isH = hover?.id === 'app:'+a.k, x = p.x - S/2, y = p.y - S - 10, img = a.ic && MEDIA ? iconSheet(a.ic[0]) : null;
-      // contact mark + stem to the ground anchor
-      octx.fillStyle = 'rgba(24,52,59,.18)'; octx.beginPath(); octx.ellipse(p.x, p.y, 7, 3, 0, 0, 2*Math.PI); octx.fill();
-      octx.strokeStyle = 'rgba(24,52,59,.55)'; octx.lineWidth = 1.5; octx.beginPath(); octx.moveTo(p.x, p.y); octx.lineTo(p.x, y + S + 2); octx.stroke();
-      octx.save(); octx.shadowColor = 'rgba(24,52,59,.22)'; octx.shadowBlur = isH ? 12 : 8; octx.shadowOffsetY = 3; octx.fillStyle = '#FBFAF4'; rr(x-2, y-2, S+4, S+4, 11); octx.fill(); octx.restore();
-      if (img?.complete && img.naturalWidth) { const s = MEDIA.icon.size, cols = MEDIA.icon.cols, j = a.ic[1]; octx.save(); rr(x, y, S, S, 9); octx.clip(); octx.drawImage(img, (j%cols)*s, Math.floor(j/cols)*s, s, s, x, y, S, S); octx.restore(); }
-      else { octx.fillStyle = colors['dot-'+p.d.type]; rr(x, y, S, S, 9); octx.fill(); octx.fillStyle = '#fff'; octx.font = `600 13px ${JP}`; octx.textAlign = 'center'; octx.textBaseline = 'middle'; octx.fillText(a.n[0], x+S/2, y+S/2); }
-      if (isH) { octx.strokeStyle = colors['g-sel']; octx.lineWidth = 2; rr(x-3, y-3, S+6, S+6, 12); octx.stroke(); }
-      if (p.more && !mobile) { const label = '+'+p.more; octx.font = `600 11px ${NUM}`; const bw = Math.max(18, octx.measureText(label).width + 10); octx.fillStyle = '#1F4E52'; rr(x+S-bw*.5, y-8, bw, 18, 9); octx.fill(); octx.fillStyle = '#fff'; octx.textAlign = 'center'; octx.textBaseline = 'middle'; octx.fillText(label, x+S-bw*.5+bw/2, y+1); }
-      if (isH || (focus && !mobile)) { octx.font = `500 11px ${JP}`; const nm = ellip(a.n.replace(/\s*[:：\-–|｜].*$/, ''), 118), w = octx.measureText(nm).width + 14;
-        octx.save(); octx.shadowColor = 'rgba(24,52,59,.12)'; octx.shadowBlur = 4; octx.shadowOffsetY = 1; octx.fillStyle = 'rgba(255,255,255,.96)'; rr(p.x - w/2, y + S + 5, w, 20, 6); octx.fill(); octx.restore();
-        octx.fillStyle = '#203F43'; octx.textAlign = 'center'; octx.textBaseline = 'middle'; octx.fillText(nm, p.x, y + S + 15.5); }
-      hits.push({id:'app:'+a.k, kind:'app', a, x: x - 6, y: y - 6, w: S + 12, h: S + 12}); }
-    // province names stay as quiet map labels at this zoom
-    if (focus) { const saved = reserved; reserved = reserved.concat(pins.map(p => ({x: p.x - 70, y: p.y - S - 14, w: 140, h: S + 42}))); drawProvinceNames(focus.niche, 0, mobile ? 3 : 6); reserved = saved; return; }
-    const focusN = selected; const names = [];
-    octx.font = `600 12px ${JP}`;
-    for (const [rk, ll] of Object.entries(T.provCent)) { const info = T.regionInfo[rk]; if (focusN && info.niche !== focusN) continue; const p = project(ll); if (!p) continue; names.push({id:'p:'+rk, kind:'name', niche: info.niche, sub: info.idx, title: info.label, ax: p[0], ay: p[1] + 20, w: octx.measureText(info.label).width + 8, h: 18}); }
-    const pinRects = pins.map(p => ({x: p.x - S/2 - 4, y: p.y - S - 10, w: S + 8, h: S + 10}));
-    const saved = reserved; reserved = reserved.concat(pinRects); const shown = place(names).slice(0, focus ? 7 : 2); reserved = saved;
-    for (const c of shown) { name(c); hits.push({...c, kind:'prov'}); }
+  // Every work in view is a card: picture, title, what it is. It grows as you come closer. Tap: fly to it and open the popup.
+  const pics = {}; const picOf = a => { const u = a.p.heroS || a.p.hero; if (!u) return null; if (!pics[u]) { const im = new Image(); im.onload = () => { dirty = true; }; im.src = u; pics[u] = im; } return pics[u]; };
+  function lines(t, max, n) { const out = []; let cur = ''; for (const w of t.match(/[A-Za-z0-9.,'’&-]+\s?|\s|./g) || []) { if (cur && octx.measureText(cur + w).width > max) { out.push(cur.trim()); cur = w; if (out.length === n) break; } else cur += w; }
+    if (out.length < n) { if (cur.trim()) out.push(cur.trim()); } else { let l = out[n - 1]; while (l && octx.measureText(l + '…').width > max) l = l.slice(0, -1); out[n - 1] = l + '…'; } return out; }
+  // a work outside the view waits as a small card at the edge, on the side where it lies
+  function edgeSpot(ll) { const t = V(ll).normalize(), {u, r} = frameAt(focus, focus.t); let x = t.dot(r), y = -t.dot(u); const m = Math.hypot(x, y) || 1; x /= m; y /= m;
+    const hw = corridor.w/2 - 62, hh = corridor.h/2 - 42, k = Math.min(hw/Math.max(1e-3, Math.abs(x)), hh/Math.max(1e-3, Math.abs(y))); return [center[0] + x*k, center[1] + y*k, 1]; }
+  function drawWorks() {
+    const near = focus ? Math.min(1, Math.max(0, (focus.lim.fit - dist)/Math.max(.01, focus.lim.fit - focus.lim.min))) : 1;
+    const w = Math.round(mobile ? 132 + 44*near : 172 + 52*near), ih = Math.round(w*.56), fs = mobile ? 13 : 14, items = [];
+    const visN = new Set(Object.keys(probeHits).filter(k => k.startsWith('n:')).map(k => k.slice(2)));
+    for (const d of dots) { if (filtering && !d.hit) continue; if (focus ? d.niche !== focus.niche : !visN.has(d.niche)) continue; let q = project(d.ll, .001), off = false; if (!q || q[0] < 0 || q[1] < 60 || q[0] > W || q[1] > center[1] + corridor.h/2) { if (!focus) continue; q = edgeSpot(d.ll); off = true; }
+      octx.font = `700 ${fs}px ${JP}`; const tl = lines(a_name(d.a), w - 20, 2); octx.font = `400 ${fs - 2}px ${JP}`; const wl = lines(d.a.tag, w - 20, 2);
+      items.push({id: 'app:' + d.a.k, kind: 'app', a: d.a, d, off, ax: q[0], ay: q[1], w, h: ih + 14 + tl.length*(fs + 4) + wl.length*(fs + 2) + 6, tl, wl, m: Math.hypot(q[0] - center[0], q[1] - center[1])}); }
+    items.sort((x, y) => (y.a === spotA) - (x.a === spotA) || x.m - y.m);
+    const shown = place(items.filter(c => !c.off)), ids = new Set(shown.map(c => c.id));
+    // no room for the whole card: a small picture with its title, never nothing
+    const rest = items.filter(c => !ids.has(c.id)).map(c => { octx.font = `700 12px ${JP}`; const t = lines(a_name(c.a), 104, 1); return {...c, id: c.id + ':s', small: true, tl: t, w: 116, h: 72, gaps: c.off ? [0, 30, 70, 120, 180] : [12, 40, 80, 130, 190]}; });
+    const keep = reserved; reserved = reserved.concat(shown.map(c => ({x: c.x, y: c.y, w: c.w, h: c.h}))); const small = place(rest); reserved = keep;
+    const all = [...small, ...shown].reverse();
+    for (const c of all) { if (c.off) continue; leader({...c, kind: 'app'}); octx.fillStyle = colors['g-sel']; octx.beginPath(); octx.arc(c.ax, c.ay, 5, 0, 2*Math.PI); octx.fill(); octx.strokeStyle = '#fff'; octx.lineWidth = 2; octx.stroke(); }
+    for (const c of all) { const on = c.a === spotA || hover?.id === c.id, ph = c.small ? 46 : ih, im = picOf(c.a);
+      octx.save(); octx.shadowColor = 'rgba(10,10,15,.20)'; octx.shadowBlur = on ? 20 : 12; octx.shadowOffsetY = 4; octx.fillStyle = '#fff'; rr(c.x, c.y, c.w, c.h, 12); octx.fill(); octx.restore();
+      octx.save(); rr(c.x, c.y, c.w, c.h, 12); octx.clip(); octx.fillStyle = '#EEF1F6'; octx.fillRect(c.x, c.y, c.w, ph);
+      if (im?.complete && im.naturalWidth) { const k = Math.max(c.w/im.naturalWidth, ph/im.naturalHeight), sw = c.w/k, sh = ph/k; octx.drawImage(im, (im.naturalWidth - sw)/2, (im.naturalHeight - sh)/2, sw, sh, c.x, c.y, c.w, ph); }
+      octx.restore(); octx.lineWidth = on ? 2.5 : 1; octx.strokeStyle = on ? colors['g-sel'] : 'rgba(10,10,15,.14)'; rr(c.x + .5, c.y + .5, c.w - 1, c.h - 1, 12); octx.stroke();
+      octx.textAlign = 'left'; octx.textBaseline = 'alphabetic'; octx.fillStyle = colors.ink; let y = c.y + ph + (c.small ? 17 : fs + 8); octx.font = `700 ${c.small ? 12 : fs}px ${JP}`;
+      for (const l of c.tl) { octx.fillText(l, c.x + (c.small ? 6 : 10), y); y += fs + 4; }
+      if (!c.small) { octx.font = `400 ${fs - 2}px ${JP}`; octx.fillStyle = colors['ink-2']; for (const l of c.wl) { octx.fillText(l, c.x + 10, y); y += fs + 2; } }
+      hits.push({id: c.id, kind: 'app', a: c.a, x: c.x, y: c.y, w: c.w, h: c.h}); }
   }
+  const a_name = a => a.n;
+  // the work the popup shows: the one you tapped, otherwise the one nearest the middle of the map
+  let spotA = null, spotT = 0;
+  function spotNow(a) { if (a === spotA) return; spotA = a; dirty = true; hooks.spot?.(a); }
+  function spotNearest() { if (!focus) return spotNow(null); let best = null, bd = 1e9; const t = focus.t;
+    for (const d of dots) { if (d.niche !== focus.niche || (filtering && !d.hit)) continue; let m = Math.acos(Math.min(1, V(d.ll).normalize().dot(t))); if (d.a === spotA) m *= .8; if (m < bd) { bd = m; best = d.a; } }
+    spotNow(best); }
 
   // ---- loop & input ----
   let lastNow = 0, spring = null;
@@ -687,6 +700,8 @@ const globe = (() => {
       if (Math.abs(elastic.x) + Math.abs(elastic.y) < .3) { elastic.x = elastic.y = 0; spring = null; applyView(); } }
     if (onScreen && !reduce && !drag && !anim && !focus && !selected && level() === 'world' && now - lastTouch > IDLE_MS) rotateBy(Y, .0007);
     if (focus && now - locT > 200) { locT = now; const c = nearestCell(vToLL(focus.t)), ri = T.regionInfo[T.region.get(c)], lab = ri && ri.niche === focus.niche ? ri.label : ''; if (lab !== lastLoc) { lastLoc = lab; hooks.location?.(lab); } }
+    if (!pts.size && now - spotT > 120 && !anim) { spotT = now; spotNearest(); }
+    if (!pts.size && now - lastZoom > 260 && (Math.abs(goal[0] - center[0]) + Math.abs(goal[1] - center[1]) > .4)) { const e = reduce ? 1 : 1 - Math.exp(-dt/.09); center = [center[0] + (goal[0] - center[0])*e, center[1] + (goal[1] - center[1])*e]; applyView(); }
     if (!dirty) return; dirty = false;
     const zf = Math.min(1, Math.max(0, (2.2 - dist)/1.0)); terrainUniforms.uFine.value = 1; terrainUniforms.uBump.value = 1;
     terrainUniforms.uOctF.value = Math.min(mobile ? 4 : 6, 2.5 + Math.log2(Math.max(1, 2.4/Math.max(.05, dist - 1)))*1.4);
@@ -700,15 +715,16 @@ const globe = (() => {
   const hitAt = (x, y) => { for (let i = hits.length-1; i >= 0; i--) { const h = hits[i]; if (x >= h.x && x <= h.x+h.w && y >= h.y && y <= h.y+h.h) return h; } return null; };
   const surf = f => Math.max(DMIN, Math.min(DMAX, 1 + (dist - 1)*f));
   // world: entering a niche by zooming in over it locks onto it
-  function worldZoom(f, px, py, pinching = false) { userZoomed = true; const before = pickLL(px, py), nd = Math.max(DMIN, Math.min(DMAX, 1 + (dist - 1)*f));
+  function worldZoom(f, px, py, pinching = false) { userZoomed = true; const before = pickLL(px, py), nd = Math.max(DMIN, Math.min(Math.max(fitDist*1.15, f < 1 ? dist : 0), 1 + (dist - 1)*f));
     // lock onto the niche under the cursor once zooming reaches the distance at which that niche fills the view
     if (f < 1 && before && !gesture.changed) { const c = nearestCell(before), k = T?.nicheOwner.get(c); const lim = k && k !== UNTAGGED ? (nicheFitCache[k] ??= makeFocus(k, null)?.lim) : null; if (lim && nd < Math.min(lim.fit, fitDist*.95)) { gesture.changed = true; dist = nd; hooks.select?.(k, null); enterFocus(k, null, 'keep'); zoomFocus(1, px, py, false); return; } }
-    dist = nd; if (!pinching && before && f < 1) Q.slerp(turnToward(before), Math.min(.16, (1 - f)*.8)); dirty = true; }
+    dist = nd; if (!pinching && before) anchorTo(before, px, py); dirty = true; }
   // rotate the globe so the geographic point ll sits exactly under screen point (px,py)
   function anchorTo(ll, px, py) { syncCam(); ndc.set(px/W*2-1, -(py/H)*2+1); ray.setFromCamera(ndc, camera); if (!ray.ray.intersectSphere(sph, hitP)) return;
     const w = hitP.clone().normalize(), aW = V(ll).applyQuaternion(Q); if (aW.dot(w) < .2) return; Q.premultiply(new THREE.Quaternion().setFromUnitVectors(aW, w)); dirty = true; }
-  function zoomAtPoint(f, px, py) { touch(); anim = null; fling = null; if (focus) zoomFocus(f, px, py); else worldZoom(f, px, py); }
-  ov.addEventListener('pointerdown', e => { touch(); anim = null; fling = null; spring = null; resetPush(); ov.setPointerCapture(e.pointerId); pts.set(e.pointerId, pos(e)); moved = 0; tip.hidden = true; vel = [];
+  let lastZoom = 0;
+  function zoomAtPoint(f, px, py) { touch(); halt(); lastZoom = performance.now(); if (focus) zoomFocus(f, px, py); else worldZoom(f, px, py); }
+  ov.addEventListener('pointerdown', e => { touch(); halt(); spring = null; resetPush(); ov.setPointerCapture(e.pointerId); pts.set(e.pointerId, pos(e)); moved = 0; tip.hidden = true; vel = [];
     if (pts.size === 2) { newGesture(); const [a, b] = [...pts.values()]; pinch0 = Math.hypot(a[0]-b[0], a[1]-b[1]); d0 = dist; pinchMid = [(a[0]+b[0])/2, (a[1]+b[1])/2]; pinchLL = pickLL(...pinchMid); moved += 99; fling = null; }
     drag = {x: e.clientX, y: e.clientY}; ov.classList.add('dragging'); });
   ov.addEventListener('pointermove', e => { touch(); const p = pos(e); if (pts.has(e.pointerId)) pts.set(e.pointerId, p);
@@ -716,7 +732,7 @@ const globe = (() => {
       const [a, b] = [...pts.values()], d = Math.max(10, Math.hypot(a[0]-b[0], a[1]-b[1])), mid = [(a[0]+b[0])/2, (a[1]+b[1])/2];
       const target = 1 + (d0 - 1)*pinch0/d, f = (target - 1)/Math.max(.001, dist - 1);
       if (focus) { pan(mid[0] - pinchMid[0], mid[1] - pinchMid[1], false); if (Math.abs(f - 1) > .002) zoomAtPoint(f, mid[0], mid[1]); pinchMid = mid; if (!focus) { d0 = dist; pinch0 = d; pinchLL = pickLL(...mid); } return; }
-      touch(); anim = null; worldZoom(f, mid[0], mid[1], true); if (focus) { d0 = dist; pinch0 = d; pinchMid = mid; return; }
+      touch(); halt(); worldZoom(f, mid[0], mid[1], true); if (focus) { d0 = dist; pinch0 = d; pinchMid = mid; return; }
       if (pinchLL) anchorTo(pinchLL, mid[0], mid[1]); else pinchLL = pickLL(...mid);
       pinchMid = mid; return; }
     if (drag && pts.has(e.pointerId)) { const dx = e.clientX - drag.x, dy = e.clientY - drag.y; moved += Math.abs(dx) + Math.abs(dy);
@@ -748,28 +764,28 @@ const globe = (() => {
   let lastWheel = 0;
   if (!HERO) ov.addEventListener('wheel', e => { e.preventDefault(); const nowW = performance.now(); if (nowW - lastWheel > 220) newGesture(); lastWheel = nowW; const p = pos(e), unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? H : 1, dx = e.deltaX*unit, dy = Math.max(-120, Math.min(120, e.deltaY*unit));
     const looksLikeWheel = e.deltaMode !== 0 || (e.deltaX === 0 && Math.abs(e.deltaY) >= 40 && Number.isInteger(e.deltaY));
-    if (focus && !e.ctrlKey && !e.altKey && !looksLikeWheel) { touch(); anim = null; fling = null; pan(-dx, -dy, false); return; }
+    if (focus && !e.ctrlKey && !e.altKey && !looksLikeWheel) { touch(); halt(); pan(-dx, -dy, false); return; }
     zoomAtPoint(Math.exp(dy*(e.ctrlKey ? .006 : .0018)), p[0], p[1]); }, {passive: false});
   ov.addEventListener('keydown', e => { touch(); const k = {ArrowLeft:[1,0], ArrowRight:[-1,0], ArrowUp:[0,1], ArrowDown:[0,-1]}[e.key];
     if (k) { e.preventDefault(); if (focus) pan(k[0]*(e.shiftKey ? 80 : 40), k[1]*(e.shiftKey ? 80 : 40), false); else rotateBy(new THREE.Vector3(-k[1], -k[0], 0), .12*(dist-1)); }
     if (e.key === '+' || e.key === '=') zoomBtn(.8); if (e.key === '-') zoomBtn(1.25);
     if (e.key === 'Home') { if (focus) setFocus(makeFocus(focus.niche, focus.sub)); else api.reset(); } });
-  function zoomBtn(f) { touch(); newGesture(); if (focus) { const steps = 10; let i = 0; const g = Math.pow(f, 1/steps), tick = () => { if (!focus || i++ >= steps) return; zoomFocus(g, center[0], center[1]); requestAnimationFrame(tick); }; tick(); }
+  function zoomBtn(f) { touch(); halt(); newGesture(); if (focus) { const steps = 10; let i = 0; const g = Math.pow(f, 1/steps), tick = () => { if (!focus || i++ >= steps) return; zoomFocus(g, center[0], center[1]); requestAnimationFrame(tick); }; tick(); }
     else { userZoomed = true; anim = {t0: performance.now(), ms: 400, fq: Q.clone(), tq: Q.clone(), fD: dist, tD: surf(f), logd: true}; } }
   const zoomTo = d => { userZoomed = true; touch(); anim = {t0: performance.now(), ms: 400, fq: Q.clone(), tq: Q.clone(), fD: dist, tD: d, logd: true}; };
   function click(x, y) {
     hooks.tap?.();
     const now = performance.now(), dbl = now - lastClick.t < 280 && Math.hypot(x - lastClick.x, y - lastClick.y) < 24; lastClick = {t: dbl ? 0 : now, x, y};
     const h = hitAt(x, y);
-    if (h?.kind === 'app') return openApp(h.a);
+    if (h?.kind === 'app') { if (h.a === spotA && dist <= 1 + .66*(focus?.lim.fit - 1)) return openApp(h.a); return flyToWork(h.a); }
     if (h?.kind === 'group') { if (focus) { const st = 8; let i = 0; const tick = () => { if (i++ >= st || !focus) return; zoomFocus(Math.pow(.5, 1/st), h.ax, h.ay); requestAnimationFrame(tick); }; tick(); } else { const ll = pickLL(h.ax, h.ay); if (ll) lookAt(ll, 500, surf(.6)); } return; }
     if (h?.kind === 'niche') { hooks.select?.(h.niche, null); enterFocus(h.niche); return; }
     if (h?.kind === 'prov') { hooks.select?.(h.niche, h.sub); enterFocus(h.niche, h.sub); return; }
-    const at = nicheAt(x, y); if (!at || at.niche === UNTAGGED) return;
-    if (focus && at.niche !== focus.niche) { if (dbl) { hooks.select?.(at.niche, null); enterFocus(at.niche); } return; }
-    if (focus && dbl) { const st = 8; let i = 0; const tick = () => { if (i++ >= st || !focus) return; zoomFocus(Math.pow(.65, 1/st), x, y); requestAnimationFrame(tick); }; tick(); return; }
-    if (focus && at.info && focus.sub == null && (SUBS[at.niche]?.length || 0) > 1) { hooks.select?.(at.niche, at.info.idx); return; }
-    if (!focus) { hooks.select?.(at.niche, null); enterFocus(at.niche); }
+    const at = nicheAt(x, y), land = at && at.niche !== UNTAGGED;
+    if (!focus) { if (land) { hooks.select?.(at.niche, null); enterFocus(at.niche); } return; }
+    if (land && at.niche !== focus.niche) { hooks.select?.(at.niche, null); enterFocus(at.niche); return; }
+    if (dist <= focus.lim.min + .004) { let best = null, bd = 1e9; for (const d of dots) { const q = d.niche === focus.niche && project(d.ll); if (q && Math.hypot(q[0] - x, q[1] - y) < bd) { bd = Math.hypot(q[0] - x, q[1] - y); best = d.a; } } if (best) flyToWork(best); return; }
+    newGesture(); const g = gesture.id, st = 14; let i = 0; const tick = () => { if (i++ >= st || !focus || gesture.id !== g || pts.size) return; zoomFocus(Math.pow(.6, 1/st), x, y); requestAnimationFrame(tick); }; tick();
   }
   document.getElementById('zoomIn').onclick = () => zoomBtn(.8);
   document.getElementById('zoomOut').onclick = () => zoomBtn(1.25);
@@ -792,6 +808,9 @@ const globe = (() => {
     up() { exitFocus(); },
     world() { if (focus) exitFocus(true); },
     overview() { if (focus) setFocus(makeFocus(focus.niche, focus.sub)); },
+    work(a) { flyToWork(a); },
+    // for the automatic check: which land is at a screen point, and where that land is now
+    probe: {pick: (x, y) => pickLL(x, y), at(ll) { const v = V(ll).applyQuaternion(Q).multiplyScalar(1.004).project(camera); return [(v.x + 1)/2*W, (1 - v.y)/2*H]; }, state: () => ({dist, focus: focus?.niche ?? null, spot: spotA?.k ?? null, hits: hits.filter(h => h.kind === 'app').length})},
     focused() { return focus ? {niche: focus.niche, sub: focus.sub} : null; },
     on(name, fn) { hooks[name] = fn; },
     reset() { if (focus) exitFocus(true); userZoomed = false; touch(); anim = {t0: performance.now(), ms: 700, fq: Q.clone(), tq: Q.clone(), fD: dist, tD: fitDist, logd: true}; },
@@ -835,10 +854,10 @@ function selectCountry(key, sub = null, fromGlobe = false) {
   render(); globe.layout();
 }
 function clearSelection(fromGlobe = false) { if (!fromGlobe) globe.world(); state.sel = null; state.sub = null; globe.select(null); document.body.classList.remove('ins-open'); if (mq.matches) setDet('wpeek'); render(); globe.layout(); }
-function goUp() { const f = globe.focused(); if (f?.sub != null) { globe.up(); state.sub = null; globe.select(state.sel, null); render(); } else if (state.sel || f) clearSelection(); }
+function goUp() { const f = globe.focused(); if (state.sub != null) { globe.focus(state.sel, null); state.sub = null; globe.select(state.sel, null); render(); } else if (state.sel || f) clearSelection(); }
 globe.on('select', (k, sub) => { if (k !== state.sel || sub !== state.sub) selectCountry(k, sub, true); });
 globe.on('focus', f => { renderFocus(f); if (!f && state.sel && !mq.matches) { /* zoomed out to the world: keep the inspector, drop the province */ if (state.sub != null) { state.sub = null; globe.select(state.sel, null); render(); } }
-  if (f && f.niche !== state.sel) selectCountry(f.niche, f.sub, true); else if (f && f.sub !== state.sub) { state.sub = f.sub; globe.select(f.niche, f.sub); render(); } });
+  if (f && f.niche !== state.sel) selectCountry(f.niche, f.sub, true); });
 globe.on('location', lab => { $('#fbLoc').textContent = lab; });
 
 // ---- top bar: count pill ----
@@ -904,6 +923,16 @@ function renderFocus(f) {
   $('#fbPrev').onclick = () => step(-1); $('#fbNext').onclick = () => step(1);
 }
 $('#fbFit').onclick = () => globe.overview();
+
+// ---- popup: the work in front of you, big, with its picture, title and what it is ----
+globe.on('spot', a => { const el = $('#spot'); if (!a) { if (!el.hidden) { el.hidden = true; globe.layout(); } return; }
+  const p = a.p, img = p.hero || p.heroS, was = el.hidden, list = order(inCountry(p.country)), i = list.findIndex(x => x.k === a.k), n = list.length; el.hidden = false;
+  el.innerHTML = `<button class="sp-main" data-more aria-label="${esc(a.n)}">${img ? `<img src="${esc(img)}" alt="">` : ''}</button>
+    <div class="sp-t"><small class="sp-k">${esc(p.country.key)}${n > 1 ? ` <span class="num">${i + 1} / ${n}</span>` : ''}</small><h3>${esc(a.n)}</h3><p>${esc(a.tag)}</p>
+    <div class="sp-a">${openBtn(p, 'ap-get big')}<button class="sp-more" data-more>${LANG === 'ja' ? 'くわしく' : 'Details'}</button>${n > 1 ? `<span class="sp-nav"><button data-step="-1" aria-label="${LANG === 'ja' ? '前の作品' : 'Previous work'}">‹</button><button data-step="1" aria-label="${LANG === 'ja' ? '次の作品' : 'Next work'}">›</button></span>` : ''}</div></div>`;
+  el.querySelectorAll('[data-more]').forEach(b => b.onclick = () => openProject(a.k));
+  el.querySelectorAll('[data-step]').forEach(b => b.onclick = () => globe.work(list[(i + +b.dataset.step + n) % n]));
+  if (was) globe.layout(); });
 
 // ---- project page (modal) ----
 let pjReturn = null, pjList = [];
@@ -986,7 +1015,7 @@ function placeForLayout() {
   setDet(state.sel ? (det === 'wpeek' ? 'peek' : det) : 'wpeek');
 }
 function setDet(d) { det = d; const p = $('#panel'); p.dataset.det = mq.matches ? d : ''; document.body.classList.toggle('det-full', mq.matches && d === 'full');
-  document.documentElement.style.setProperty('--peekH', innerHeight < 700 ? '84px' : '112px');
+  document.documentElement.style.setProperty('--peekH', '84px');
   setTimeout(() => { document.documentElement.style.setProperty('--sheetTop', Math.round(innerHeight - p.getBoundingClientRect().top) + 'px'); globe.layout(); }, 260); }
 const openSearch = () => { document.body.classList.add('m-search'); };
 const closeSearch = () => { document.body.classList.remove('m-search'); $('#q').blur(); };
@@ -1007,7 +1036,7 @@ mq.addEventListener('change', placeForLayout);
 
 // ---- boot ----
 function render() { renderCount(); renderList(); renderPanel(); }
-globe.setApps(APPS);
+globe.setApps(APPS); window.atlasProbe = globe.probe;
 render(); placeForLayout();
 { const q = new URLSearchParams(location.search).get('p'); if (q && A_BY_ID.has(q)) { const p = A_BY_ID.get(q).p; selectCountry(p.country.key, p.provIdx); openProject(q); } }
 document.getElementById('bootMsg')?.remove();

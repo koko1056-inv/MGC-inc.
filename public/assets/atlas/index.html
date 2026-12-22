@@ -652,6 +652,27 @@ html:not(.hero) body{background-color:#FAFAFA;background-image:linear-gradient(r
 html.hero,html.hero body{background:transparent}
 html.hero #app > :not(.globe-box),html.hero #settingsSheet{display:none!important}
 html.hero .globe-ov{cursor:pointer;touch-action:auto}
+
+/* popup for the work in front of you */
+.spot{position:absolute;z-index:22;left:50%;bottom:92px;transform:translateX(-50%);width:min(560px,calc(100vw - 760px));min-width:420px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(10,10,15,.16);color:var(--ink);box-sizing:border-box}
+.spot[hidden]{display:none}
+body.view-list .spot,body.m-search .spot,body.m-settings .spot,body.det-full .spot,#panel[data-det="half"] ~ .spot{display:none}
+.sp-main{border:0;padding:0;background:#EEF1F6;border-radius:12px;overflow:hidden;cursor:pointer;min-height:130px}
+.sp-main img{display:block;width:100%;height:100%;object-fit:cover}
+.sp-t{min-width:0;display:flex;flex-direction:column}
+.sp-k{font:600 12px var(--jp);color:var(--ink-2)} .sp-k .num{margin-left:6px}
+.sp-t h3{margin:4px 0 4px;font:700 19px/1.35 var(--jp);color:var(--ink)}
+.sp-t p{margin:0 0 10px;font:400 14px/1.55 var(--jp);color:var(--ink-2)}
+.sp-a{display:flex;align-items:center;gap:8px;margin-top:auto}
+.sp-a .ap-get{white-space:nowrap}
+.sp-more{height:40px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:#fff;font:600 13px var(--jp);color:var(--ink);cursor:pointer;white-space:nowrap}
+.sp-nav{margin-left:auto;display:flex;gap:6px}
+.sp-nav button{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:#fff;font:400 20px/1 var(--jp);color:var(--ink);cursor:pointer}
+@media (max-width:760px){
+  .spot{position:fixed;z-index:39;left:12px;right:12px;bottom:calc(84px + var(--safe-b,0px) + 10px);transform:none;width:auto;min-width:0;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:10px}
+  .sp-main{min-height:124px} .sp-t h3{font-size:17px;margin:2px 0} .sp-t p{font-size:13px;line-height:1.45;margin-bottom:8px}
+  .sp-more{display:none} .sp-a .ap-get.big{height:44px;border-radius:22px;padding:0 18px} .sp-nav button{width:44px;height:44px}
+}
 </style>
 </head>
 <body>
@@ -677,6 +698,8 @@ html.hero .globe-ov{cursor:pointer;touch-action:auto}
   </aside>
 
   <aside class="panel surface" id="panel" aria-label="details"></aside>
+
+  <section class="spot" id="spot" hidden aria-live="polite"></section>
 
   <div class="focusbar" id="focusBar" hidden aria-live="polite">
     <div class="fb-card surface"><div class="fb-top">
@@ -721,6 +744,6 @@ html.hero .globe-ov{cursor:pointer;touch-action:auto}
 <script src="d3.min.f2094bbf61.js" defer></script>
 <script src="d3-geo-voronoi.min.ba431f489e.js" defer></script>
 <script src="three.min.9274bbcec8.js" defer></script>
-<script src="atlas.58b74552f0.js" defer></script>
+<script src="atlas.e295619850.js" defer></script>
 </body>
 </html>
