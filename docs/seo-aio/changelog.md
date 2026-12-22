@@ -635,3 +635,10 @@
   - 節「自治体で生成AIを導入する手順」と「自治体での生成AIの主な活用場面」を追加
   - FAQ を2問追加（ガイドラインに入れる項目、個人情報の扱い）
 - 加筆はすべて一般的な進め方の説明で、存在しない実績・数字は書いていない。fact-check で新たな金額・割合がないことを確認した（製造業の記事の割合は元の本文の例示）。4本とも dateModified は 11/23
+
+## 2026-12-23 TOKKA（自社プロダクト）の組み込み（ジェイデンさんの依頼）
+- 目的: 林業・木材・GXの補助金検索サイト「TOKKA」（https://tokka.mgc-global01.com）を、MOSHITEL と同じ形でサイトから見つけてもらう
+- 文言は TOKKA のサイトの内容だけで書いた。件数は毎日変わるので載せない。共通の定義は `productContent.ts`
+- トップ: MOSHITEL の欄の下に同じ形の欄。フッターとコラムのフッター: MOSHITEL の下に「TOKKA（補助金検索）」
+- 外部リンクは別タブで `utm_source=mgc-global01&utm_medium=referral`、置き場所は `utm_content`（home / footer / column-footer）。クリックは `tokka_cta` でも記録
+- 構造化データ: Service（@id `/#tokka`）をトップに、Organization の hasOfferCatalog にも追加。llms.txt と llms-full.txt にも記載

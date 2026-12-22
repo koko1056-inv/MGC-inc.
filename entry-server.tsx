@@ -9,7 +9,7 @@ import { journalPosts, journalPath, findJournalPost } from './journal';
 import { glossaryContent } from './glossaryContent';
 import { caseContent, CASE_DATES } from './caseContent';
 import { guideContent, GUIDE_DATES } from './guideContent';
-import { moshitel, MOSHITEL_URL } from './productContent';
+import { moshitel, MOSHITEL_URL, tokka, TOKKA_URL } from './productContent';
 // 英語版（/en/...）も事前描画するため、英語の文言をはじめから読み込んでおく（ブラウザでは i18n.ts が後から読む）
 import { en as enTranslations } from './translations.en';
 import { en as enService } from './serviceContent.en';
@@ -337,6 +337,21 @@ const jsonLdFor = (rawPath: string): object[] => {
       isRelatedTo: { '@type': 'Service', '@id': `${U(pathForView('ai-phone'))}#service`, name: serviceContent[L]['ai-phone'].navLabel },
     });
   }
+  if (view === 'home') {
+    out.push({
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      '@id': `${SITE_ORIGIN}/#tokka`,
+      name: tokka[L].name,
+      serviceType: T('補助金検索', 'Subsidy search'),
+      description: tokka[L].summary,
+      url: TOKKA_URL,
+      provider,
+      brand: { '@type': 'Brand', name: 'TOKKA' },
+      areaServed: { '@type': 'Country', name: 'Japan' },
+      availableChannel: { '@type': 'ServiceChannel', serviceUrl: TOKKA_URL, availableLanguage: 'ja' },
+    });
+  }
   if ((SERVICE_KEYS as string[]).includes(view)) {
     const page = serviceContent[L][view as keyof typeof serviceContent.ja];
     out.push({
@@ -429,6 +444,7 @@ export const siteJsonLdEn = (orgJa: Record<string, any>, siteJa: Record<string, 
       name: t.nav.works,
       itemListElement: [
         { '@type': 'Offer', itemOffered: { '@type': 'Service', '@id': `${SITE_ORIGIN}/#moshitel`, name: moshitel.en.name, description: moshitel.en.summary, url: MOSHITEL_URL } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', '@id': `${SITE_ORIGIN}/#tokka`, name: tokka.en.name, description: tokka.en.summary, url: TOKKA_URL } },
         svc('service_ai', '/works/ai-solutions'),
         svc('service_newbiz', '/works/ai-business-launch'),
         svc('service_training', '/training'),
@@ -511,6 +527,11 @@ export const llmsFull = (lang: Lang = 'ja'): string => {
     L.push(`- ${T('料金', 'Pricing')}: ${m.pricing}`);
     L.push(`- ${T('AI電話（音声AI）との関係', 'Relation to the AI phone service')}: ${m.relation.replace('このページの', '')}`);
     L.push(`- ${T('試し方', 'How to try')}: ${m.ctaSub}`);
+    L.push('');
+    const k = tokka[lang];
+    L.push(T(`## 自社プロダクト: ${k.name}（${TOKKA_URL}）`, `## Our product: ${k.name} (${TOKKA_URL})`));
+    L.push(`${k.tagline}${T('。', '. ')}${k.summary}`);
+    L.push(`- ${T('料金', 'Pricing')}: ${k.pricing}`);
     L.push('');
   }
   L.push(T(`## ${t.pricing.title}（${U('/pricing')}）`, `## ${t.pricing.title} (${U('/pricing')})`));
