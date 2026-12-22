@@ -1,4 +1,5 @@
 import React, { useEffect, useLayoutEffect, useRef, useState, ReactNode } from 'react';
+import { AtlasFrame } from './AtlasFrame';
 import { ArrowRight, Globe, Zap, Layers, X, Send, Menu, Anchor, Check, Heart, MapPin, Calendar, User, Sparkles, Plus, Minus, ChevronRight } from 'lucide-react';
 
 import { translations, Lang } from './translations';
@@ -23,7 +24,7 @@ export const LanguageContext = React.createContext<{ lang: Lang; setLang: (l: La
 export const useLanguage = () => React.useContext(LanguageContext);
 // --- Types & Interfaces ---
 
-export type ViewState = 'home' | 'works' | 'training' | 'diagnosis' | 'mission' | 'partners' | 'company' | 'career' | 'contact' | 'blog' | 'cases' | 'notfound' | 'privacy-policy' | 'terms-of-service' | 'journal' | 'glossary' | 'case' | 'guides' | 'guide' | 'pricing' | BizView | ServiceKey;
+export type ViewState = 'home' | 'works' | 'training' | 'diagnosis' | 'mission' | 'partners' | 'company' | 'career' | 'contact' | 'blog' | 'cases' | 'notfound' | 'privacy-policy' | 'terms-of-service' | 'journal' | 'glossary' | 'case' | 'guides' | 'guide' | 'pricing' | 'atlas' | BizView | ServiceKey;
 
 // AI診断の表示切り替え。false の間は、サイト内の導線をすべて隠す。
 // ページ自体（/diagnosis）は残るため、true に戻せば元の状態に復帰する。
@@ -51,6 +52,7 @@ const PAGE_META: Record<Lang, Partial<Record<string, { title: string; descriptio
     'terms-of-service': { title: 'サイト利用規約 - ＭＧＣ株式会社', description: 'ＭＧＣ株式会社ウェブサイト（mgc-global01.com）の利用規約。著作権、禁止事項、AI活用診断の結果の位置づけ、免責事項、外部リンク、個人情報の取扱い、準拠法・管轄（京都地方裁判所）について定めています。' },
     thanks: { title: '送信完了 - ＭＧＣ株式会社', description: 'お問い合わせを受け付けました。内容を確認し、1営業日以内にメールでご返信します。' },
     notfound: { title: 'ページが見つかりません - ＭＧＣ株式会社', description: 'お探しのページは移動したか、削除された可能性があります。' },
+    atlas: { title: 'つくったもの｜その場で使えるデモ - ＭＧＣ株式会社', description: 'MGCがつくったシミュレーター、音声AI、3Dの体験を、ひとつの地球に並べました。施工の3D再生、空気の流れ、店舗の図面、AI電話受付などを、登録なしでその場で試せます。' },
     cases: { title: '導入事例｜AI導入の進め方と実例 - ＭＧＣ株式会社', description: 'MGCが実際に進めている案件の課題・打ち手・設計の要点。コールセンターの催促架電を音声AIで自動化した事例、海外メーカーの発掘をAIで自動化し1ヶ月で商談10件につながった事例、建設機械の現場で音声AIが技術情報を引き当てる事例を紹介します。' },
   },
   en: {
@@ -73,6 +75,7 @@ const PAGE_META: Record<Lang, Partial<Record<string, { title: string; descriptio
     'terms-of-service': { title: 'Terms of Use - MGC Inc.', description: 'Terms of use for the MGC Inc. website (mgc-global01.com): copyright, prohibited conduct, the status of AI diagnosis results, disclaimer, external links, personal information, and governing law and jurisdiction (Kyoto District Court).' },
     thanks: { title: 'Message sent - MGC Inc.', description: 'We received your message and will reply within one business day.' },
     notfound: { title: 'Page not found - MGC Inc.', description: 'The page you are looking for may have moved or no longer exists.' },
+    atlas: { title: 'Things we made | Demos you can try now - MGC Inc.', description: 'Simulators, voice AI and 3D experiences made by MGC, laid out on one globe. Try building simulation, air flow, shop floor plans and AI phone reception without signing up.' },
     cases: { title: 'Case studies | How AI projects actually run - MGC Inc.', description: 'How MGC runs real projects: voice AI in a call centre, automated overseas supplier outreach, and field troubleshooting by voice.' },
   },
 };
@@ -106,7 +109,7 @@ const applyMeta = (m: { title: string; description: string; url: string; image: 
 
 // ビューとクリーンURLの対応。ハッシュ（#works 等）は互換のため引き続き受け付ける。
 export const PATH_TO_VIEW: Record<string, ViewState> = {
-  '/works': 'works', '/training': 'training', '/diagnosis': 'diagnosis', '/cases': 'cases',
+  '/works': 'works', '/training': 'training', '/diagnosis': 'diagnosis', '/cases': 'cases', '/atlas': 'atlas',
   '/mission': 'mission', '/company': 'company', '/career': 'career', '/contact': 'contact', '/blog': 'blog',
   '/privacy-policy': 'privacy-policy', '/terms-of-service': 'terms-of-service', '/glossary': 'glossary', '/guide': 'guides', '/pricing': 'pricing',
   '/works/ai-solutions': 'biz-ai', '/works/ai-business-launch': 'biz-newbiz', '/works/cross-border': 'biz-crossborder',
@@ -474,6 +477,20 @@ const PainPoints: React.FC<{ onGo: (view: ViewState) => void }> = ({ onGo }) => 
         ))}
       </ul>
     </div>
+  );
+};
+
+// つくったもの（/atlas）。ヘッダーの下いっぱいに地球を表示する
+const AtlasView: React.FC<{ headerH: number }> = ({ headerH }) => {
+  const { t, lang } = useLanguage();
+  return (
+    <section style={{ paddingTop: headerH }}>
+      <h1 className="sr-only">{t.nav.atlas}</h1>
+      <p className="sr-only">{t.atlas.lead}</p>
+      <div className="w-full min-h-[560px]" style={{ height: `calc(100dvh - ${headerH}px)` }}>
+        <AtlasFrame lang={lang} title={t.nav.atlas} />
+      </div>
+    </section>
   );
 };
 
@@ -4835,6 +4852,7 @@ const App: React.FC<{ initialPath?: string }> = ({ initialPath }) => {
       title: t.footer.groups.insights,
       links: [
         { id: 'cases', label: t.nav.cases },
+        { id: 'atlas', label: t.nav.atlas },
         { href: '/column', label: t.nav.column },
         { id: 'guides', label: lang === 'ja' ? '比較・選び方ガイド' : 'Comparison guides' },
         { id: 'glossary', label: lang === 'ja' ? '用語集' : 'Glossary' },
@@ -4867,6 +4885,7 @@ const App: React.FC<{ initialPath?: string }> = ({ initialPath }) => {
       { id: 'biz-newbiz', label: t.nav.newBiz },
       { id: 'training', label: t.nav.training },
       { id: 'biz-crossborder', label: t.nav.crossBorder },
+      { id: 'atlas', label: t.nav.atlas },
     ] },
     { id: 'cases', label: t.nav.cases },
     { href: '/column', label: t.nav.column },
@@ -5054,6 +5073,7 @@ const App: React.FC<{ initialPath?: string }> = ({ initialPath }) => {
         {view === 'training' && <TrainingView onNavigatePath={navigatePath} />}
         {isServiceKey(view) && <ServiceView serviceKey={view} onNavigate={navigate} />}
         {view === 'cases' && <CasesView />}
+        {view === 'atlas' && <AtlasView headerH={headerH} />}
         {view === 'diagnosis' && <DiagnosisView />}
         {view === 'blog' && <BlogView onNavigate={navigate} onNavigatePath={navigatePath} />}
         {view === 'journal' && <JournalPostView slug={path.split('/').pop() ?? ''} onNavigate={navigate} onNavigatePath={navigatePath} />}
@@ -5074,7 +5094,7 @@ const App: React.FC<{ initialPath?: string }> = ({ initialPath }) => {
       </main>
 
       {/* Floating CTA — visible on every page except contact itself */}
-      {view !== 'contact' && view !== 'home' && (
+      {view !== 'contact' && view !== 'home' && view !== 'atlas' && (
         <NavLink
           href={pathForView('contact')} onGo={() => navigate('contact')}
           aria-label={t.floatingCta.label}

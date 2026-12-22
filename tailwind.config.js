@@ -5,6 +5,7 @@ export default {
   content: [
     './index.html',
     './App.tsx',
+    './AtlasFrame.tsx',
     './index.tsx',
     './translations.ts',
     './serviceContent.ts',
