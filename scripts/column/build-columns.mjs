@@ -319,7 +319,7 @@ const header = (current = '') => `<header class="site-header"><div class="inner"
 const FOOTER = `<footer class="site-footer">
 <div class="cols">
 <div class="brand-col"><strong>${esc(site.brandFull)}</strong><p>AIとテクノロジーで、日本と世界をつなぐ。</p><p>${esc(site.address || '')}</p></div>
-<div><h2>事業・サービス</h2><ul><li><a href="/works">事業内容</a></li><li><a href="/works/ai-solutions">AIソリューション</a></li><li><a href="/service/ai-sales">AI営業</a></li><li><a href="/service/ai-phone">AI電話</a></li><li><a href="https://moshitel.mgc-global01.com/5?utm_source=mgc-global01&amp;utm_medium=referral&amp;utm_content=column-footer" target="_blank" rel="noopener">MOSHITEL（AI電話受付）</a></li><li><a href="/service/salesforce-ai">Salesforce AI</a></li><li><a href="/works/ai-business-launch">AI事業立ち上げ支援</a></li><li><a href="/training">研修</a></li><li><a href="/works/cross-border">クロスボーダー</a></li><li><a href="/pricing">料金の考え方</a></li></ul></div>
+<div><h2>事業・サービス</h2><ul><li><a href="/works">事業内容</a></li><li><a href="/works/ai-solutions">AIソリューション</a></li><li><a href="/service/ai-sales">AI営業</a></li><li><a href="/service/ai-phone">AI電話</a></li><li><a href="https://moshitel.mgc-global01.com/5?utm_source=mgc-global01&amp;utm_medium=referral&amp;utm_content=column-footer" target="_blank" rel="noopener">MOSHITEL（AI電話受付）</a></li><li><a href="https://tokka.mgc-global01.com/?utm_source=mgc-global01&amp;utm_medium=referral&amp;utm_content=column-footer" target="_blank" rel="noopener">TOKKA（補助金検索）</a></li><li><a href="/service/salesforce-ai">Salesforce AI</a></li><li><a href="/works/ai-business-launch">AI事業立ち上げ支援</a></li><li><a href="/training">研修</a></li><li><a href="/works/cross-border">クロスボーダー</a></li><li><a href="/pricing">料金の考え方</a></li></ul></div>
 <div><h2>実績・ナレッジ</h2><ul><li><a href="/cases">導入事例</a></li><li><a href="/column">コラム</a></li><li><a href="/guide">比較・選び方ガイド</a></li><li><a href="/glossary">用語集</a></li><li><a href="/blog">お知らせ・ジャーナル</a></li>${SHOW_DIAGNOSIS ? '<li><a href="/diagnosis">AI活用診断</a></li>' : ''}</ul></div>
 <div><h2>会社情報</h2><ul><li><a href="/mission">会社理念</a></li><li><a href="/company">会社概要</a></li><li><a href="/career">採用情報</a></li><li><a href="/contact">お問い合わせ</a></li></ul></div>
 </div>
@@ -996,6 +996,7 @@ function updateLlmsTxt() {
   L.push(`- 期間は？ → パイロット運用（PoC）2〜4週間、本番運用1〜3ヶ月が目安（スコープにより変わる）。「まず1業務から」のスモールスタートを推奨（[AI導入は何から始めるか](${B}/guide/ai-adoption-where-to-start)）`);
   L.push(`- 相談・見積もりは有料？ → 初回相談・お見積もりまで無料。30分のオンライン相談から（[お問い合わせ](${B}/contact)）`);
   L.push('- 京都以外の企業も相談できる？ → できる。本社は京都市上京区。研修は通学（対面）とオンライン（同時双方向）に対応');
+  L.push('- 林業・木材・GXの補助金を探すには？ → 自社プロダクトの補助金検索「TOKKA」（https://tokka.mgc-global01.com）。国、都道府県、市町村の公式ページの情報を、地域とやりたいことから無料で探せる。新しい制度と締切はメールで知らせる');
   L.push('- 中小企業・お店向けのサービスはある？ → 自社プロダクトのAI電話受付「MOSHITEL（モシテル）」（https://moshitel.mgc-global01.com）。営業時間外や接客中で出られない電話にAIが24時間応対し、用件を要約して知らせる。料金は個別見積もり、無料・登録不要で試せる');
   L.push(`- Salesforceのライセンスは買える？ → MGCはライセンスを再販していない。標準AI機能を使う場合はSalesforceと直接契約（[比較ガイド](${B}/guide/salesforce-standard-ai-vs-custom)）`);
   L.push('');

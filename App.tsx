@@ -11,7 +11,7 @@ import { journalPosts, JOURNAL_SLUGS, journalPath, findJournalPost } from './jou
 import { loadLang } from './i18n';
 import { glossaryContent } from './glossaryContent';
 import { guideContent, GUIDE_SLUGS, GUIDE_DATES } from './guideContent';
-import { moshitel, moshitelUrl } from './productContent';
+import { moshitel, moshitelUrl, tokka, tokkaUrl } from './productContent';
 // ガイドごとの関連コラム（scripts/column/build-columns.mjs が生成）
 import guideColumns from './content/columns/guide-columns.json';
 // 用語→コラム、トップの最新コラム（build-columns.mjs が生成）
@@ -679,6 +679,27 @@ const HomeView: React.FC<{ onNavigate?: (view: ViewState) => void }> = ({ onNavi
           >
             {lang === 'ja' ? 'AI電話のページで詳しく' : 'Learn more'}
           </NavLink>
+        </div>
+      </div>
+    </Reveal>
+
+    {/* 補助金検索サイト（TOKKA）。MOSHITEL と同じ形で並べる */}
+    <Reveal>
+      <div className="mt-6 rounded-[2rem] border border-gray-200 bg-white p-8 md:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div className="max-w-3xl">
+          <span className="text-accent font-bold tracking-[0.2em] text-xs uppercase">{moshitel[lang].kicker}</span>
+          <h3 className="text-2xl font-bold tracking-tight text-offblack mt-2">
+            {tokka[lang].name}<span className="block mt-1 sm:inline sm:mt-0 sm:ml-3 text-base font-bold text-gray-500">{tokka[lang].tagline}</span>
+          </h3>
+          <p className="text-sm md:text-base text-gray-600 leading-[1.9] mt-3">{tokka[lang].homeDesc}</p>
+        </div>
+        <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3 sm:items-center lg:items-stretch xl:items-center shrink-0">
+          <a
+            href={tokkaUrl('home')} target="_blank" rel="noopener" onClick={() => track('tokka_cta', { from: 'home' })}
+            className="group inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-[#2D6CDF] text-white font-bold text-sm md:text-base whitespace-nowrap hover:opacity-90 transition-opacity"
+          >
+            {tokka[lang].cta}<ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+          </a>
         </div>
       </div>
     </Reveal>
@@ -4842,6 +4863,7 @@ const App: React.FC<{ initialPath?: string }> = ({ initialPath }) => {
         { id: 'biz-ai', label: t.nav.aiSolutions },
         ...SERVICE_KEYS.map((k) => ({ id: k as ViewState, label: serviceContent[lang][k].navLabel, indent: true })),
         { href: moshitelUrl('footer'), label: moshitel[lang].footerLabel, indent: true },
+        { href: tokkaUrl('footer'), label: tokka[lang].footerLabel, indent: true },
         { id: 'biz-newbiz', label: t.nav.newBiz },
         { id: 'training', label: t.nav.training },
         { id: 'biz-crossborder', label: t.nav.crossBorder },

@@ -74,3 +74,30 @@ export const moshitel: Record<Lang, ProductContent> = {
     summary: 'AI phone reception for small businesses and shops: answers calls 24 hours a day when staff cannot pick up, takes down bookings and inquiries, and sends summaries. Free to try without sign-up; pricing quoted individually.',
   },
 };
+
+// 補助金検索サイト TOKKA（https://tokka.mgc-global01.com）。文言は TOKKA のサイトに載っている内容だけで書く。件数は毎日変わるので書かない。
+export const TOKKA_URL = 'https://tokka.mgc-global01.com';
+export const tokkaUrl = (placement: string) => `${TOKKA_URL}/?utm_source=mgc-global01&utm_medium=referral&utm_content=${encodeURIComponent(placement)}`;
+
+export type TokkaContent = { name: string; tagline: string; homeDesc: string; cta: string; footerLabel: string; pricing: string; summary: string };
+
+export const tokka: Record<Lang, TokkaContent> = {
+  ja: {
+    name: 'TOKKA',
+    tagline: '林業・木材・GXの補助金検索',
+    homeDesc: '国、都道府県、市町村のページに分かれている補助金を、地域とやりたいことから探せます。新しい制度と締切はメールでお知らせします。検索もお知らせも無料です。',
+    cta: '補助金を探す',
+    footerLabel: 'TOKKA（補助金検索）',
+    pricing: '検索とお知らせは無料。お客様への提案に使う会社向けの有料プラン（月4,980円・税込）がある。',
+    summary: '林業、木材・木造、GX（省エネ・再エネ）で使える補助金を、地域とやりたいことから探せる無料の検索サイト。国、都道府県、市町村の公式ページの情報をまとめ、制度ごとに公式ページと確認日を載せている。新しい制度と締切のメールのお知らせ、ChatGPTやClaudeからの検索にも対応。',
+  },
+  en: {
+    name: 'TOKKA',
+    tagline: 'Subsidy search for forestry, wood and green energy',
+    homeDesc: 'Find Japanese subsidies that are spread over national, prefectural and municipal pages, by region and by what you want to do. New programmes and deadlines arrive by email. Search and alerts are free. (The site is in Japanese.)',
+    cta: 'Search subsidies',
+    footerLabel: 'TOKKA (subsidy search)',
+    pricing: 'Search and alerts are free. A paid plan (4,980 yen a month, tax included) is for companies that use subsidy information in proposals to their customers.',
+    summary: 'A free search site for Japanese subsidies in forestry, wood and wooden buildings, and green energy, by region and purpose. It gathers information from official national, prefectural and municipal pages, with a link and the date checked for each programme. Email alerts and search from ChatGPT or Claude are also available.',
+  },
+};
