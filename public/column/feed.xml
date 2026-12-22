@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り</title>
+      <link>https://mgc-global01.com/column/hr-candidate-nurturing-ai-automation</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/hr-candidate-nurturing-ai-automation</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>人材・採用</category>
+      <description>採用競争が激化する中、候補者への丁寧なフォローが重要です。AIを活用した採用広報記事の作成や、タレントプールへのパーソナライズされた連絡を自動化し、候補者体験を向上させる実務的なステップを解説します。</description>
+    </item>
     <item>
       <title>教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ</title>
       <link>https://mgc-global01.com/column/education-ai-implementation-roadmap-safety</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
       <category>士業（会計・法務）</category>
       <description>士業（会計・法務）におけるAI導入の現実的な進め方を解説。単なる定型業務の自動化を超え、膨大な判例や法令の調査、リスク検知、クライアント対応にどうAIを組み込むか。専門家としての判断力を最大化するための「人AI共生」の設計図を提示します。</description>
-    </item>
-    <item>
-      <title>飲食・ホテルの「品質のバラツキ」と「廃棄」をAIで解決する — 現場の勘をデータに変える具体策</title>
-      <link>https://mgc-global01.com/column/hospitality-quality-standardization-and-waste-reduction</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/hospitality-quality-standardization-and-waste-reduction</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <category>飲食・ホテル</category>
-      <description>飲食やホテル業界で課題となるサービス品質の属人化と食材・アメニティの廃棄ロス。AIを導入して現場の「勘」をデータ化し、標準化と効率化を両立する現実的な方法を解説します。清掃チェックから需要予測まで、実務に即した導入手順を紹介。</description>
     </item>
   </channel>
 </rss>

@@ -120,16 +120,16 @@
     ],
     "reskilling": [
       {
+        "slug": "hr-candidate-nurturing-ai-automation",
+        "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り"
+      },
+      {
         "slug": "education-ai-implementation-roadmap-safety",
         "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
       },
       {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
-      },
-      {
-        "slug": "professional-implementation-step-quality-control",
-        "title": "士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目"
       }
     ],
     "dx": [
@@ -218,8 +218,8 @@
     ],
     "personalization": [
       {
-        "slug": "hr-candidate-experience-communication-ai",
-        "title": "候補者体験を高めるAI活用 — 「選ばれる企業」になるためのコミュニケーション設計"
+        "slug": "hr-candidate-nurturing-ai-automation",
+        "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り"
       },
       {
         "slug": "education-learning-content-automation-checklist",
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "hr-candidate-nurturing-ai-automation",
+        "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り"
+      },
+      {
         "slug": "education-ai-implementation-roadmap-safety",
         "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
       },
       {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
-      },
-      {
-        "slug": "professional-implementation-step-quality-control",
-        "title": "士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目"
       }
     ],
     "small-start": [
@@ -302,16 +302,16 @@
     ],
     "transcription": [
       {
+        "slug": "hr-candidate-nurturing-ai-automation",
+        "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り"
+      },
+      {
         "slug": "education-school-affairs-dx-ai",
         "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
       },
       {
         "slug": "public-ai-internal-document-optimization",
         "title": "自治体のAI導入、何から手をつける？ — 内部事務の効率化と「職員の判断」を両立する"
-      },
-      {
-        "slug": "real-estate-internal-knowledge-sharing-ai",
-        "title": "不動産営業の「属人化」をAIで解消する — 熟練の知恵を全社で共有・活用する仕組み"
       }
     ],
     "ai-governance": [
@@ -341,6 +341,14 @@
   },
   "latest": [
     {
+      "slug": "hr-candidate-nurturing-ai-automation",
+      "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り",
+      "industry": "人材・採用",
+      "date": "2026-12-22",
+      "image": "/assets/column/hr-candidate-nurturing-ai-automation.webp",
+      "imageAlt": "採用担当者がAIツールを使って候補者とのコミュニケーションを最適化しているイメージ"
+    },
+    {
       "slug": "education-ai-implementation-roadmap-safety",
       "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ",
       "industry": "教育",
@@ -355,14 +363,6 @@
       "date": "2026-12-20",
       "image": "/assets/column/finance-sales-enablement-customer-centric-ai.webp",
       "imageAlt": "金融営業の担当者がAIのサポートを受けて顧客に最適なライフプランを提案している様子"
-    },
-    {
-      "slug": "professional-implementation-step-quality-control",
-      "title": "士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目",
-      "industry": "士業（会計・法務）",
-      "date": "2026-12-19",
-      "image": "/assets/column/professional-implementation-step-quality-control.webp",
-      "imageAlt": "士業の専門家がAIを活用して業務フローを見直しているイメージ"
     }
   ]
 }
