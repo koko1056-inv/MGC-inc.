@@ -20,7 +20,7 @@ const TX = {
     viewGlobe: '地球', viewList: '一覧', reset: '世界へ戻る', fit: '全体を見る', fbHint: 'ドラッグで分野内を移動 · ズームアウトで戻る', crumbWorld: '世界',
     introTitle: 'つくったもの', introBody: '大陸が分野、山がひとつひとつの作品です。気になる場所を押すと近づきます。「使えます」の作品は、その場で触れます。',
     stats: ['作品', 'その場で使える'], flagships: 'まず触ってほしいもの', domains: '分野', open: '詳しく見る', projects: '作品',
-    how: '使い方・動き', wow: '何がすごいか', built: 'どう作ったか', gallery: '画面', stack: '使った技術', client: '', period: '期間', by: '制作', kindL: '種類',
+    how: '使い方・動き', built: 'どう作ったか', gallery: '画面', stack: '使った技術', client: '', period: '期間', by: '制作', kindL: '種類',
     explain: n => `動画（約${n < 90 ? n + '秒' : Math.round(n / 60) + '分'}・ナレーション付き）`, clip: '実際の動き', openLink: '開く ↗', nolink: '',
     prev: '← 前', next: '次 →', close: '閉じる', all: 'すべて', inDomain: (d) => d, loading: '地形と国境を作成中…',
     langBtn: 'EN', theme: 'テーマ', settings: '表示設定（種類・言語・テーマ）', search2: '探す', classic: '従来の一覧ページ', sound: '音を出す', listAll: 'すべての作品',
@@ -37,7 +37,7 @@ const TX = {
     viewGlobe: 'Globe', viewList: 'List', reset: 'Back to world', fit: 'Fit domain', fbHint: 'Drag to move inside the domain · zoom out to leave', crumbWorld: 'World',
     introTitle: 'Things we made', introBody: 'Each continent is a field and each peak is one piece of work. Select a place to move closer. Anything marked “Try it” works right here.',
     stats: ['Works', 'Ready to try'], flagships: 'Start with these', domains: 'Domains', open: 'Open', projects: 'Projects',
-    how: 'How it works', wow: 'What is impressive', built: 'How we built it', gallery: 'Screens', stack: 'Technologies', client: '', period: 'Period', by: 'Made by', kindL: 'Type',
+    how: 'How it works', built: 'How we built it', gallery: 'Screens', stack: 'Technologies', client: '', period: 'Period', by: 'Made by', kindL: 'Type',
     explain: n => `Video (about ${n < 90 ? n + ' s' : Math.round(n / 60) + ' min'}, narration in Japanese)`, clip: 'Real motion', openLink: 'Open ↗', nolink: '',
     prev: '← Previous', next: 'Next →', close: 'Close', all: 'All', inDomain: (d) => `Projects in ${d}`, loading: 'Building terrain and borders…',
     langBtn: '日本語', theme: 'Theme', settings: 'Display (type, language, theme)', search2: 'Search', classic: 'Classic list page', sound: 'Sound on', listAll: 'All projects',
@@ -959,7 +959,7 @@ function openProject(id, fromSearch = false) {
       <div class="pj-pills">${kindPill(p)}${rarePill(p)}</div>
       <dl class="pj-meta">${meta.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
       <p class="pj-desc">${esc(t.description)}</p>
-      ${t.wow?.length ? `<section class="ap-sec pj-wow"><h3>${tx.wow}</h3><ul>${t.wow.map(s => `<li>${esc(s)}</li>`).join('')}</ul></section>` : ''}
+      ${t.wow?.length ? `<section class="ap-sec pj-wow"><ul>${t.wow.map(s => `<li>${esc(s)}</li>`).join('')}</ul></section>` : ''}
       ${t.howItWorks?.length ? `<section class="ap-sec"><h3>${tx.how}</h3><ol class="pj-how">${t.howItWorks.map(s => `<li>${esc(s)}</li>`).join('')}</ol></section>` : ''}
       ${t.built?.length ? `<section class="ap-sec"><h3>${tx.built}</h3><ol class="pj-how">${t.built.map(s => `<li>${esc(s)}</li>`).join('')}</ol></section>` : ''}
       ${p.stack?.length ? `<section class="ap-sec"><h3>${tx.stack}</h3><div class="pj-stack">${p.stack.map(s => `<span class="chip">${esc(s)}</span>`).join('')}</div></section>` : ''}
