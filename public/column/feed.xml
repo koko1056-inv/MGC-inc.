@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点</title>
+      <link>https://mgc-global01.com/column/public-local-knowledge-ai-consultation</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/public-local-knowledge-ai-consultation</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>自治体・公共</category>
+      <description>自治体におけるAI導入を成功させるための実務的なチェックリストを公開。例規集やマニュアルのナレッジ化、個人情報の保護、現場の負担軽減など、IT専門職ではない管理者や現場担当者が確認すべき5つのポイントを専門家が詳しく解説します。</description>
+    </item>
     <item>
       <title>採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り</title>
       <link>https://mgc-global01.com/column/hr-candidate-nurturing-ai-automation</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
       <category>金融・保険</category>
       <description>金融機関の不正検知・AML（マネロン対策）にAIを導入する現実的な進め方。従来のルールベースの限界を突破し、膨大な誤検知を減らして「真のリスク」を特定する手法、実務での役割分担、導入のステップを解説します。</description>
-    </item>
-    <item>
-      <title>士業のAI活用は「作業」から「伴走」へ — 専門知を拡張する実務の再設計</title>
-      <link>https://mgc-global01.com/column/professional-strategic-ai-partner</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/professional-strategic-ai-partner</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <category>士業（会計・法務）</category>
-      <description>士業（会計・法務）におけるAI導入の現実的な進め方を解説。単なる定型業務の自動化を超え、膨大な判例や法令の調査、リスク検知、クライアント対応にどうAIを組み込むか。専門家としての判断力を最大化するための「人AI共生」の設計図を提示します。</description>
     </item>
   </channel>
 </rss>

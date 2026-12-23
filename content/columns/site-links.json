@@ -44,19 +44,23 @@
     ],
     "rag": [
       {
+        "slug": "public-local-knowledge-ai-consultation",
+        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
+      },
+      {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       },
       {
         "slug": "professional-knowledge-standardization-ai",
         "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
-      },
-      {
-        "slug": "construction-risk-compliance-ai",
-        "title": "建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する"
       }
     ],
     "hallucination": [
+      {
+        "slug": "public-local-knowledge-ai-consultation",
+        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
+      },
       {
         "slug": "education-ai-implementation-roadmap-safety",
         "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
@@ -64,10 +68,6 @@
       {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
-      },
-      {
-        "slug": "professional-implementation-step-quality-control",
-        "title": "士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目"
       }
     ],
     "crm": [
@@ -120,26 +120,26 @@
     ],
     "reskilling": [
       {
+        "slug": "public-local-knowledge-ai-consultation",
+        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
+      },
+      {
         "slug": "hr-candidate-nurturing-ai-automation",
         "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り"
       },
       {
         "slug": "education-ai-implementation-roadmap-safety",
         "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
-      },
-      {
-        "slug": "finance-sales-enablement-customer-centric-ai",
-        "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       }
     ],
     "dx": [
       {
-        "slug": "education-ai-implementation-roadmap-safety",
-        "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
+        "slug": "public-local-knowledge-ai-consultation",
+        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
       },
       {
-        "slug": "public-disaster-response-ai-system",
-        "title": "自治体の災害対応AI活用 — 迅速な情報収集と住民支援の両立"
+        "slug": "education-ai-implementation-roadmap-safety",
+        "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
       },
       {
         "slug": "healthcare-inventory-logistics-ai",
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "public-local-knowledge-ai-consultation",
+        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
+      },
+      {
         "slug": "hr-candidate-nurturing-ai-automation",
         "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り"
       },
       {
         "slug": "education-ai-implementation-roadmap-safety",
         "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
-      },
-      {
-        "slug": "finance-sales-enablement-customer-centric-ai",
-        "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       }
     ],
     "small-start": [
@@ -341,6 +341,14 @@
   },
   "latest": [
     {
+      "slug": "public-local-knowledge-ai-consultation",
+      "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点",
+      "industry": "自治体・公共",
+      "date": "2026-12-23",
+      "image": "/assets/column/public-local-knowledge-ai-consultation.webp",
+      "imageAlt": "自治体職員がタブレットを使いながら住民と対話し、背後でAIがナレッジベースから情報を検索しているイメージ"
+    },
+    {
       "slug": "hr-candidate-nurturing-ai-automation",
       "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り",
       "industry": "人材・採用",
@@ -355,14 +363,6 @@
       "date": "2026-12-21",
       "image": "/assets/column/education-ai-implementation-roadmap-safety.webp",
       "imageAlt": "教育機関におけるAI活用の段階的ステップを整理したイメージ図"
-    },
-    {
-      "slug": "finance-sales-enablement-customer-centric-ai",
-      "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト",
-      "industry": "金融・保険",
-      "date": "2026-12-20",
-      "image": "/assets/column/finance-sales-enablement-customer-centric-ai.webp",
-      "imageAlt": "金融営業の担当者がAIのサポートを受けて顧客に最適なライフプランを提案している様子"
     }
   ]
 }
