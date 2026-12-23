@@ -2,7 +2,7 @@
 import type { Translation } from './translations';
 
 export const en: Translation = {
-  atlas: { lead: 'Simulators, voice AI and 3D experiences made by MGC, laid out on one globe. Anything marked “Try it” works right away.', enter: 'Try what we made' },
+  atlas: { lead: 'Simulators, voice AI and 3D experiences made by MGC, laid out on one globe. Anything marked “Try it” works right away.', enter: 'Open the technology map' },
   nav: {
     works: 'Business',
     services: 'Services',
@@ -13,7 +13,7 @@ export const en: Translation = {
     companyGroup: 'Company',
     diagnosis: 'AI Diagnosis',
     cases: 'Case Studies',
-    atlas: 'Things we made',
+    atlas: 'Technology map',
     training: 'Training',
     column: 'Column',
     blog: 'News & Journal',

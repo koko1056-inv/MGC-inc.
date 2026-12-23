@@ -1,7 +1,7 @@
 export type Lang = 'ja' | 'en';
 
 const ja = {
-  atlas: { lead: 'MGCがつくったシミュレーター、音声AI、3Dの体験を、ひとつの地球に並べました。「使えます」の作品は、その場で触れます。', enter: 'つくったものを触ってみる' },
+  atlas: { lead: 'MGCがつくったシミュレーター、音声AI、3Dの体験を、ひとつの地球に並べました。「使えます」の作品は、その場で触れます。', enter: '技術マップを見る' },
   nav: {
     works: '事業内容',
     services: 'サービス',
@@ -12,7 +12,7 @@ const ja = {
     companyGroup: '会社情報',
     diagnosis: 'AI診断',
     cases: '導入事例',
-    atlas: 'つくったもの',
+    atlas: '技術マップ',
     training: '研修',
     column: 'コラム',
     blog: 'お知らせ・ジャーナル',
