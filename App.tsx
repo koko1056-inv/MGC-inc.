@@ -52,7 +52,7 @@ const PAGE_META: Record<Lang, Partial<Record<string, { title: string; descriptio
     'terms-of-service': { title: 'サイト利用規約 - ＭＧＣ株式会社', description: 'ＭＧＣ株式会社ウェブサイト（mgc-global01.com）の利用規約。著作権、禁止事項、AI活用診断の結果の位置づけ、免責事項、外部リンク、個人情報の取扱い、準拠法・管轄（京都地方裁判所）について定めています。' },
     thanks: { title: '送信完了 - ＭＧＣ株式会社', description: 'お問い合わせを受け付けました。内容を確認し、1営業日以内にメールでご返信します。' },
     notfound: { title: 'ページが見つかりません - ＭＧＣ株式会社', description: 'お探しのページは移動したか、削除された可能性があります。' },
-    atlas: { title: 'つくったもの｜その場で使えるデモ - ＭＧＣ株式会社', description: 'MGCがつくったシミュレーター、音声AI、3Dの体験を、ひとつの地球に並べました。施工の3D再生、空気の流れ、店舗の図面、AI電話受付などを、登録なしでその場で試せます。' },
+    atlas: { title: '技術マップ｜その場で使えるデモ - ＭＧＣ株式会社', description: 'MGCがつくったシミュレーター、音声AI、3Dの体験を、ひとつの地球に並べました。施工の3D再生、空気の流れ、店舗の図面、AI電話受付などを、登録なしでその場で試せます。' },
     cases: { title: '導入事例｜AI導入の進め方と実例 - ＭＧＣ株式会社', description: 'MGCが実際に進めている案件の課題・打ち手・設計の要点。コールセンターの催促架電を音声AIで自動化した事例、海外メーカーの発掘をAIで自動化し1ヶ月で商談10件につながった事例、建設機械の現場で音声AIが技術情報を引き当てる事例を紹介します。' },
   },
   en: {
@@ -75,7 +75,7 @@ const PAGE_META: Record<Lang, Partial<Record<string, { title: string; descriptio
     'terms-of-service': { title: 'Terms of Use - MGC Inc.', description: 'Terms of use for the MGC Inc. website (mgc-global01.com): copyright, prohibited conduct, the status of AI diagnosis results, disclaimer, external links, personal information, and governing law and jurisdiction (Kyoto District Court).' },
     thanks: { title: 'Message sent - MGC Inc.', description: 'We received your message and will reply within one business day.' },
     notfound: { title: 'Page not found - MGC Inc.', description: 'The page you are looking for may have moved or no longer exists.' },
-    atlas: { title: 'Things we made | Demos you can try now - MGC Inc.', description: 'Simulators, voice AI and 3D experiences made by MGC, laid out on one globe. Try building simulation, air flow, shop floor plans and AI phone reception without signing up.' },
+    atlas: { title: 'Technology map | Demos you can try now - MGC Inc.', description: 'Simulators, voice AI and 3D experiences made by MGC, laid out on one globe. Try building simulation, air flow, shop floor plans and AI phone reception without signing up.' },
     cases: { title: 'Case studies | How AI projects actually run - MGC Inc.', description: 'How MGC runs real projects: voice AI in a call centre, automated overseas supplier outreach, and field troubleshooting by voice.' },
   },
 };
@@ -480,7 +480,7 @@ const PainPoints: React.FC<{ onGo: (view: ViewState) => void }> = ({ onGo }) => 
   );
 };
 
-// つくったもの（/atlas）。ヘッダーの下いっぱいに地球を表示する
+// 技術マップ（/atlas）。ヘッダーの下いっぱいに地球を表示する
 const AtlasView: React.FC<{ headerH: number }> = ({ headerH }) => {
   const { t, lang } = useLanguage();
   return (

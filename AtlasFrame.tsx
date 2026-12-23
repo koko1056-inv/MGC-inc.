@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 
-// 「つくったもの」の地球。/assets/atlas/ に置いた同一オリジンの静的ファイルを iframe で表示する。
+// 「技術マップ」の地球。/assets/atlas/ に置いた同一オリジンの静的ファイルを iframe で表示する。
 // 本体は mgc-atlas-public リポジトリで作り、ビルド結果だけを public/assets/atlas/ に入れる。
 const SRC = '/assets/atlas/index.html';
 
