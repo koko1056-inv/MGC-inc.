@@ -522,7 +522,7 @@ fieldset.q legend small{display:block;font:400 11px/16px var(--jp);color:var(--m
 .sh .nic{width:20px;height:20px;border-width:1.5px;border-radius:6px}
 .pcard{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:start;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:8px;text-align:left;color:var(--ink);transition:border-color .15s,transform .15s}
 .pcard:hover{border-color:color-mix(in srgb,var(--opp) 55%,var(--line));transform:translateY(-1px)}
-.pc-img{position:relative;width:104px;aspect-ratio:16/10;border-radius:9px;background:var(--tile) center/cover no-repeat}
+.pc-img{position:relative;width:104px;aspect-ratio:16/9;border-radius:9px;background:var(--tile) center/cover no-repeat}
 .pc-img .play{position:absolute;right:5px;bottom:5px;width:20px;height:20px;border-radius:50%;background:#000a;color:#fff;font:normal 9px/20px var(--num);text-align:center}
 .pc-t{display:grid;gap:3px;min-width:0}
 .pc-t b{font:700 13px/18px var(--jp);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -657,11 +657,11 @@ html.hero #app > :not(.globe-box),html.hero #settingsSheet{display:none!importan
 html.hero .globe-ov{cursor:pointer;touch-action:auto}
 
 /* popup for the work in front of you */
-.spot{position:absolute;z-index:22;left:50%;bottom:92px;transform:translateX(-50%);width:min(560px,calc(100vw - 760px));min-width:420px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(10,10,15,.16);color:var(--ink);box-sizing:border-box}
+.spot{position:absolute;z-index:22;left:50%;bottom:92px;transform:translateX(-50%);width:min(560px,calc(100vw - 760px));min-width:420px;display:grid;grid-template-columns:224px minmax(0,1fr);gap:16px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(10,10,15,.16);color:var(--ink);box-sizing:border-box}
 .spot[hidden]{display:none}
 body.view-list .spot,body.m-search .spot,body.m-settings .spot,body.det-full .spot,#panel[data-det="half"] ~ .spot{display:none}
-.sp-main{border:0;padding:0;background:#EEF1F6;border-radius:12px;overflow:hidden;cursor:pointer;min-height:130px}
-.sp-main img{display:block;width:100%;height:100%;object-fit:cover}
+.sp-main{border:0;padding:0;background:#EEF1F6;border-radius:12px;overflow:hidden;cursor:pointer;align-self:center;aspect-ratio:16/9}
+.sp-main img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 .sp-t{min-width:0;display:flex;flex-direction:column}
 .sp-k{font:600 12px var(--jp);color:var(--ink-2)} .sp-k .num{margin-left:6px}
 .sp-t h3{margin:4px 0 4px;font:700 19px/1.35 var(--jp);color:var(--ink)}
@@ -672,8 +672,8 @@ body.view-list .spot,body.m-search .spot,body.m-settings .spot,body.det-full .sp
 .sp-nav{margin-left:auto;display:flex;gap:6px}
 .sp-nav button{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:#fff;font:400 20px/1 var(--jp);color:var(--ink);cursor:pointer}
 @media (max-width:760px){
-  .spot{position:fixed;z-index:39;left:12px;right:12px;bottom:calc(84px + var(--safe-b,0px) + 10px);transform:none;width:auto;min-width:0;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:10px}
-  .sp-main{min-height:124px} .sp-t h3{font-size:17px;margin:2px 0} .sp-t p{font-size:13px;line-height:1.45;margin-bottom:8px}
+  .spot{position:fixed;z-index:39;left:12px;right:12px;bottom:calc(84px + var(--safe-b,0px) + 10px);transform:none;width:auto;min-width:0;grid-template-columns:136px minmax(0,1fr);gap:12px;padding:10px}
+  .sp-t h3{font-size:17px;margin:2px 0} .sp-t p{font-size:13px;line-height:1.45;margin-bottom:8px}
   .sp-more{display:none} .sp-a .ap-get.big{height:44px;border-radius:22px;padding:0 18px} .sp-nav button{width:44px;height:44px}
 }
 </style>
@@ -747,6 +747,6 @@ body.view-list .spot,body.m-search .spot,body.m-settings .spot,body.det-full .sp
 <script src="d3.min.f2094bbf61.js" defer></script>
 <script src="d3-geo-voronoi.min.ba431f489e.js" defer></script>
 <script src="three.min.9274bbcec8.js" defer></script>
-<script src="atlas.30c90a14e1.js" defer></script>
+<script src="atlas.2835eea4d9.js" defer></script>
 </body>
 </html>
