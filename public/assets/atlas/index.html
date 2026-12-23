@@ -657,7 +657,7 @@ html.hero #app > :not(.globe-box),html.hero #settingsSheet{display:none!importan
 html.hero .globe-ov{cursor:pointer;touch-action:auto}
 
 /* popup for the work in front of you */
-.spot{position:absolute;z-index:22;left:50%;bottom:92px;transform:translateX(-50%);width:min(560px,calc(100vw - 760px));min-width:420px;display:grid;grid-template-columns:224px minmax(0,1fr);gap:16px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(10,10,15,.16);color:var(--ink);box-sizing:border-box}
+.spot{position:absolute;z-index:22;left:50%;bottom:92px;transform:translateX(-50%);width:min(560px,calc(100vw - 760px));min-width:420px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:16px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(10,10,15,.16);color:var(--ink);box-sizing:border-box}
 .spot[hidden]{display:none}
 body.view-list .spot,body.m-search .spot,body.m-settings .spot,body.det-full .spot,#panel[data-det="half"] ~ .spot{display:none}
 .sp-main{border:0;padding:0;background:#EEF1F6;border-radius:12px;overflow:hidden;cursor:pointer;align-self:center;aspect-ratio:16/9}
@@ -666,16 +666,18 @@ body.view-list .spot,body.m-search .spot,body.m-settings .spot,body.det-full .sp
 .sp-k{font:600 12px var(--jp);color:var(--ink-2)} .sp-k .num{margin-left:6px}
 .sp-t h3{margin:4px 0 4px;font:700 19px/1.35 var(--jp);color:var(--ink)}
 .sp-t p{margin:0 0 10px;font:400 14px/1.55 var(--jp);color:var(--ink-2)}
-.sp-a{display:flex;align-items:center;gap:8px;margin-top:auto}
+.sp-a{display:flex;align-items:center;gap:6px;margin-top:auto}
 .sp-a .ap-get{white-space:nowrap}
-.sp-more{height:40px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:#fff;font:600 13px var(--jp);color:var(--ink);cursor:pointer;white-space:nowrap}
-.sp-nav{margin-left:auto;display:flex;gap:6px}
-.sp-nav button{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:#fff;font:400 20px/1 var(--jp);color:var(--ink);cursor:pointer}
+.sp-more{height:40px;padding:0 12px;border:1px solid var(--line);border-radius:20px;background:#fff;font:600 13px var(--jp);color:var(--ink);cursor:pointer;white-space:nowrap}
+.sp-nav{margin-left:auto;display:flex;gap:4px}
+.sp-nav button{flex:none;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:#fff;font:400 20px/1 var(--jp);color:var(--ink);cursor:pointer}
+@media (min-width:761px) and (max-width:1330px){.spot{grid-template-columns:128px minmax(0,1fr)} .spot .sp-more{display:none}}
 @media (max-width:760px){
-  .spot{position:fixed;z-index:39;left:12px;right:12px;bottom:calc(84px + var(--safe-b,0px) + 10px);transform:none;width:auto;min-width:0;grid-template-columns:136px minmax(0,1fr);gap:12px;padding:10px}
+  .spot{position:fixed;z-index:39;left:12px;right:12px;bottom:calc(84px + var(--safe-b,0px) + 10px);transform:none;width:auto;min-width:0;grid-template-columns:min(136px,27vw) minmax(0,1fr);gap:12px;padding:10px}
   .sp-t h3{font-size:17px;margin:2px 0} .sp-t p{font-size:13px;line-height:1.45;margin-bottom:8px}
-  .sp-more{display:none} .sp-a .ap-get.big{height:44px;border-radius:22px;padding:0 18px} .sp-nav button{width:44px;height:44px}
+  .sp-more{display:none} .sp-a .ap-get.big{height:44px;border-radius:22px;padding:0 14px} .sp-nav button{width:40px;height:44px;border-radius:20px}
 }
+@media (max-width:380px){.spot{grid-template-columns:20vw minmax(0,1fr)}}
 </style>
 </head>
 <body>
