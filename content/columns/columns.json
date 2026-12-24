@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 11,
+    "lastIndex": 0,
     "industries": [
       {
         "key": "manufacturing",
@@ -89,7 +89,8 @@
       "manufacturing-knowledge-management-ai",
       "manufacturing-inventory-optimization-ai",
       "manufacturing-logistics-shipping-ai",
-      "manufacturing-sop-automation-ai"
+      "manufacturing-sop-automation-ai",
+      "manufacturing-quality-analysis-ai"
     ],
     "construction": [
       "construction-site-efficiency-ai",
@@ -963,6 +964,12 @@
       "industry": "public",
       "date": "2026-12-23",
       "file": "public-local-knowledge-ai-consultation.json"
+    },
+    {
+      "slug": "manufacturing-quality-analysis-ai",
+      "industry": "manufacturing",
+      "date": "2026-12-24",
+      "file": "manufacturing-quality-analysis-ai.json"
     }
   ]
 }

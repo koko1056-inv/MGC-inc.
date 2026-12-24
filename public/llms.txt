@@ -3,7 +3,7 @@
 > 京都の会社。企業のAI活用を、業務の棚卸し・要件整理から、AIの開発・導入・定着、そして同業他社へ届ける事業化まで一貫して支援する。事業はAIソリューション、AI事業立ち上げ支援、研修（AI活用リスキリング研修）、クロスボーダー（海外企業の日本参入・日本企業の海外進出）の4つ。自社プロダクトとして、中小企業・店舗向けのAI電話受付「MOSHITEL（モシテル）」（https://moshitel.mgc-global01.com）を提供している。ビジョンは「AIとテクノロジーで、日本と世界をつなぐ」。
 
 サイト全文（サービス・事業・研修・事例・ガイド・用語集の本文）: https://mgc-global01.com/llms-full.txt
-最終更新: 2026-12-23
+最終更新: 2026-12-24
 
 English version: https://mgc-global01.com/en （本体サイトの英語版。各ページは /en/... に同じ構成で用意。コラムは日本語のみ）
 
@@ -77,6 +77,7 @@ Full text in English: https://mgc-global01.com/llms-full-en.txt
 業界別に「どの業務にどうAIを使い、どこは人が判断するか」を実務目線で解説する記事。執筆は代表取締役 松尾 心夢。
 新着のRSSフィード: https://mgc-global01.com/column/feed.xml
 業界別の一覧: [製造業](https://mgc-global01.com/column/industry/manufacturing) ／ [建設業](https://mgc-global01.com/column/industry/construction) ／ [不動産](https://mgc-global01.com/column/industry/real-estate) ／ [小売・EC](https://mgc-global01.com/column/industry/retail) ／ [物流](https://mgc-global01.com/column/industry/logistics) ／ [医療・介護](https://mgc-global01.com/column/industry/healthcare) ／ [飲食・ホテル](https://mgc-global01.com/column/industry/hospitality) ／ [士業（会計・法務）](https://mgc-global01.com/column/industry/professional) ／ [金融・保険](https://mgc-global01.com/column/industry/finance) ／ [教育](https://mgc-global01.com/column/industry/education) ／ [人材・採用](https://mgc-global01.com/column/industry/hr) ／ [自治体・公共](https://mgc-global01.com/column/industry/public) ／ [業種共通](https://mgc-global01.com/column/industry/general)
+- [製造現場の品質分析AI導入 — 熟練工の勘をデータで可視化する](https://mgc-global01.com/column/manufacturing-quality-analysis-ai): ［製造業］製造現場での品質不良の原因特定にAIを導入する際の進め方を解説。データ収集の基準や、熟練工の知見をどう組み込むかなど、導入前に確認すべきポイントをまとめました。歩留まり改善に向けた現実的な第一歩を提案します。
 - [自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点](https://mgc-global01.com/column/public-local-knowledge-ai-consultation): ［自治体・公共］自治体におけるAI導入を成功させるための実務的なチェックリストを公開。例規集やマニュアルのナレッジ化、個人情報の保護、現場の負担軽減など、IT専門職ではない管理者や現場担当者が確認すべき5つのポイントを専門家が詳しく解説します。
 - [採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り](https://mgc-global01.com/column/hr-candidate-nurturing-ai-automation): ［人材・採用］採用競争が激化する中、候補者への丁寧なフォローが重要です。AIを活用した採用広報記事の作成や、タレントプールへのパーソナライズされた連絡を自動化し、候補者体験を向上させる実務的なステップを解説します。
 - [教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ](https://mgc-global01.com/column/education-ai-implementation-roadmap-safety): ［教育］教育現場でのAI導入を安全かつ効果的に進めるためのロードマップを解説します。ガイドライン策定からPoC、本番運用までの手順をチェックリスト形式で整理。ITに詳しくない管理者でも実践できる実務的な視点を提供します。

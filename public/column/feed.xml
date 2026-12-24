@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>製造現場の品質分析AI導入 — 熟練工の勘をデータで可視化する</title>
+      <link>https://mgc-global01.com/column/manufacturing-quality-analysis-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/manufacturing-quality-analysis-ai</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>製造業</category>
+      <description>製造現場での品質不良の原因特定にAIを導入する際の進め方を解説。データ収集の基準や、熟練工の知見をどう組み込むかなど、導入前に確認すべきポイントをまとめました。歩留まり改善に向けた現実的な第一歩を提案します。</description>
+    </item>
     <item>
       <title>自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点</title>
       <link>https://mgc-global01.com/column/public-local-knowledge-ai-consultation</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
       <category>業種共通</category>
       <description>法人向けのAI研修を選ぶときに確認したい項目をチェックリストにまとめました。対象と前提、内容、形式と時間、費用の示し方、研修のあとの支援まで。比べる前に自社で決めておくことも解説します。</description>
-    </item>
-    <item>
-      <title>金融不正検知にAIをどう組み込むか — 誤検知の山を減らし「真のリスク」に注力する</title>
-      <link>https://mgc-global01.com/column/finance-fraud-detection-operational-resilience</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/finance-fraud-detection-operational-resilience</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <category>金融・保険</category>
-      <description>金融機関の不正検知・AML（マネロン対策）にAIを導入する現実的な進め方。従来のルールベースの限界を突破し、膨大な誤検知を減らして「真のリスク」を特定する手法、実務での役割分担、導入のステップを解説します。</description>
     </item>
   </channel>
 </rss>
