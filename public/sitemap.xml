@@ -219,9 +219,9 @@
     <image:image><image:loc>https://mgc-global01.com/assets/blog_methodology.webp</image:loc></image:image>
   </url>
   <!-- COLUMNS:START -->
-  <url><loc>https://mgc-global01.com/column</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgc-global01.com/column</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/manufacturing</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mgc-global01.com/column/industry/construction</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mgc-global01.com/column/industry/construction</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/real-estate</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/retail</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/logistics</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -233,6 +233,7 @@
   <url><loc>https://mgc-global01.com/column/industry/hr</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/public</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/general</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mgc-global01.com/column/construction-work-style-reform-ai</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/construction-work-style-reform-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/manufacturing-quality-analysis-ai</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/manufacturing-quality-analysis-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/public-local-knowledge-ai-consultation</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/public-local-knowledge-ai-consultation.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/hr-candidate-nurturing-ai-automation</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/hr-candidate-nurturing-ai-automation.webp</image:loc></image:image></url>
