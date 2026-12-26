@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 1,
+    "lastIndex": 2,
     "industries": [
       {
         "key": "manufacturing",
@@ -114,7 +114,8 @@
       "real-estate-listing-content-creation-ai",
       "real-estate-renovation-proposal-ai",
       "real-estate-explanation-important-matters-ai",
-      "real-estate-sales-talk-analysis-ai"
+      "real-estate-sales-talk-analysis-ai",
+      "real-estate-land-acquisition-assessment-ai"
     ],
     "retail": [
       "retail-demand-forecasting-inventory",
@@ -977,6 +978,12 @@
       "industry": "construction",
       "date": "2026-12-25",
       "file": "construction-work-style-reform-ai.json"
+    },
+    {
+      "slug": "real-estate-land-acquisition-assessment-ai",
+      "industry": "real-estate",
+      "date": "2026-12-26",
+      "file": "real-estate-land-acquisition-assessment-ai.json"
     }
   ]
 }
