@@ -5,7 +5,7 @@
   <!-- サイトの各ページ。lastmod は内容を更新した日（scripts/prerender.mjs が載せ漏れを検査する） -->
   <url>
     <loc>https://mgc-global01.com/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -34,13 +34,13 @@
   </url>
   <url>
     <loc>https://mgc-global01.com/service/ai-sales</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://mgc-global01.com/assets/service/ai-sales.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mgc-global01.com/service/ai-phone</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://mgc-global01.com/assets/service/ai-phone.webp</image:loc></image:image>
   </url>
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://mgc-global01.com/training</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://mgc-global01.com/company</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -220,15 +220,15 @@
   </url>
   <!-- COLUMNS:START -->
   <url><loc>https://mgc-global01.com/column</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://mgc-global01.com/column/industry/manufacturing</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mgc-global01.com/column/industry/manufacturing</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/construction</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/real-estate</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/retail</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/logistics</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mgc-global01.com/column/industry/healthcare</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mgc-global01.com/column/industry/healthcare</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/hospitality</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/professional</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mgc-global01.com/column/industry/finance</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mgc-global01.com/column/industry/finance</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/education</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/hr</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mgc-global01.com/column/industry/public</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -239,13 +239,13 @@
   <url><loc>https://mgc-global01.com/column/public-local-knowledge-ai-consultation</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/public-local-knowledge-ai-consultation.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/hr-candidate-nurturing-ai-automation</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/hr-candidate-nurturing-ai-automation.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/education-ai-implementation-roadmap-safety</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/education-ai-implementation-roadmap-safety.webp</image:loc></image:image></url>
-  <url><loc>https://mgc-global01.com/column/finance-sales-enablement-customer-centric-ai</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/finance-sales-enablement-customer-centric-ai.webp</image:loc></image:image></url>
+  <url><loc>https://mgc-global01.com/column/finance-sales-enablement-customer-centric-ai</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/finance-sales-enablement-customer-centric-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/professional-implementation-step-quality-control</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/professional-implementation-step-quality-control.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/hospitality-knowledge-sharing-ai-manual</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/hospitality-knowledge-sharing-ai-manual.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/healthcare-implementation-roadmap-steps</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/healthcare-implementation-roadmap-steps.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/logistics-delivery-tracking-inquiry-ai</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/logistics-delivery-tracking-inquiry-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/retail-ec-ai-content-management</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/retail-ec-ai-content-management.webp</image:loc></image:image></url>
-  <url><loc>https://mgc-global01.com/column/real-estate-sales-talk-analysis-ai</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/real-estate-sales-talk-analysis-ai.webp</image:loc></image:image></url>
+  <url><loc>https://mgc-global01.com/column/real-estate-sales-talk-analysis-ai</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/real-estate-sales-talk-analysis-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/construction-maintenance-inspection-ai</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/construction-maintenance-inspection-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/manufacturing-sop-automation-ai</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/manufacturing-sop-automation-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/public-disaster-response-ai-system</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/public-disaster-response-ai-system.webp</image:loc></image:image></url>
@@ -295,7 +295,7 @@
   <url><loc>https://mgc-global01.com/column/healthcare-multilingual-staff-training-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/healthcare-multilingual-staff-training-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/logistics-expert-skill-digitalization-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/logistics-expert-skill-digitalization-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/retail-omo-customer-journey-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/retail-omo-customer-journey-ai.webp</image:loc></image:image></url>
-  <url><loc>https://mgc-global01.com/column/real-estate-internal-knowledge-sharing-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/real-estate-internal-knowledge-sharing-ai.webp</image:loc></image:image></url>
+  <url><loc>https://mgc-global01.com/column/real-estate-internal-knowledge-sharing-ai</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/real-estate-internal-knowledge-sharing-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/construction-logistics-material-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/construction-logistics-material-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/manufacturing-process-optimization-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/manufacturing-process-optimization-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/public-resident-window-ai-automation</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/public-resident-window-ai-automation.webp</image:loc></image:image></url>
@@ -304,7 +304,7 @@
   <url><loc>https://mgc-global01.com/column/finance-personalized-proposal-governance</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/finance-personalized-proposal-governance.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/professional-high-value-advisory-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/professional-high-value-advisory-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/hospitality-customer-feedback-analysis</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/hospitality-customer-feedback-analysis.webp</image:loc></image:image></url>
-  <url><loc>https://mgc-global01.com/column/healthcare-monitoring-sensing-ai</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/healthcare-monitoring-sensing-ai.webp</image:loc></image:image></url>
+  <url><loc>https://mgc-global01.com/column/healthcare-monitoring-sensing-ai</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/healthcare-monitoring-sensing-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/logistics-last-mile-route-optimization</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/logistics-last-mile-route-optimization.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/retail-customer-support-hybrid-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/retail-customer-support-hybrid-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/real-estate-property-maintenance-inspection-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/real-estate-property-maintenance-inspection-ai.webp</image:loc></image:image></url>
@@ -321,7 +321,7 @@
   <url><loc>https://mgc-global01.com/column/retail-store-operation-staff-ai</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/retail-store-operation-staff-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/real-estate-contract-document-ai</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/real-estate-contract-document-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/construction-document-ai-automation</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/construction-document-ai-automation.webp</image:loc></image:image></url>
-  <url><loc>https://mgc-global01.com/column/manufacturing-skill-transfer-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/manufacturing-skill-transfer-ai.webp</image:loc></image:image></url>
+  <url><loc>https://mgc-global01.com/column/manufacturing-skill-transfer-ai</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/manufacturing-skill-transfer-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/public-local-government-ai-practical-guide</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/public-local-government-ai-practical-guide.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/hr-ai-matching-optimization</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/hr-ai-matching-optimization.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/education-feedback-and-curriculum-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/education-feedback-and-curriculum-ai.webp</image:loc></image:image></url>
@@ -354,7 +354,7 @@
   <url><loc>https://mgc-global01.com/column/hospitality-service-automation</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/hospitality-service-automation.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/hr-reskilling-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/hr-reskilling-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/healthcare-documentation-efficiency-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/healthcare-documentation-efficiency-ai.webp</image:loc></image:image></url>
-  <url><loc>https://mgc-global01.com/column/real-estate-inquiry-response-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/real-estate-inquiry-response-ai.webp</image:loc></image:image></url>
+  <url><loc>https://mgc-global01.com/column/real-estate-inquiry-response-ai</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/real-estate-inquiry-response-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/retail-demand-forecasting-inventory</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/retail-demand-forecasting-inventory.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/logistics-dispatch-planning-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/logistics-dispatch-planning-ai.webp</image:loc></image:image></url>
   <url><loc>https://mgc-global01.com/column/professional-accounting-ai</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://mgc-global01.com/assets/column/professional-accounting-ai.webp</image:loc></image:image></url>

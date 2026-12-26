@@ -33,7 +33,7 @@ export const SHOW_DIAGNOSIS = false;
 // ビューごとの title / description。cases とサービス3本は各ビュー側で設定する。
 const PAGE_META: Record<Lang, Partial<Record<string, { title: string; description: string }>>> = {
   ja: {
-    home: { title: 'ＭＧＣ株式会社（MGC Inc.）| AIとテクノロジーで、日本と世界をつなぐ', description: 'ＭＧＣ株式会社は、AIソリューション・AI事業立ち上げ支援・AI活用研修・クロスボーダー事業を展開する京都の会社。業務の棚卸しから開発・定着、事業化まで一気通貫で支援します。店舗向けAI電話受付「MOSHITEL」も提供。初回相談は無料。' },
+    home: { title: 'ＭＧＣ株式会社（MGC Inc.）| AIとテクノロジーで、日本と世界をつなぐ', description: 'ＭＧＣ株式会社（MGC Inc.・エムジーシー）の公式サイト。京都市上京区を拠点に、AIソリューション・AI事業立ち上げ支援・AI活用研修・クロスボーダー事業を展開。代表者・所在地・法人番号を公開しています。初回相談無料。店舗向けAI電話受付「MOSHITEL」も提供。' },
     works: { title: '事業内容｜AIソリューション・AI事業立ち上げ支援・研修・クロスボーダー - ＭＧＣ株式会社', description: 'AIコンサルティング・開発・運用を一気通貫で提供するAIソリューション、導入実績を同業他社向けの商材に変えるAI事業立ち上げ支援、AI活用の実践型研修、海外企業の日本総代理店・日本企業の海外進出を支援するクロスボーダー事業。' },
     training: { title: 'AI研修（AI活用リスキリング研修）｜1名398,000円・20時間・助成金申請サポート - ＭＧＣ株式会社', description: 'ITに詳しくない経営者・従業員向けの実践型AI研修（OFF-JT）。受講料は1名398,000円（税込）・標準20時間、対面とオンライン（同時双方向）に対応。助成金の活用は申請をサポートします（研修受講者は無料、受給できるかは要件によります）。' },
     mission: { title: '会社理念｜AIとテクノロジーで、日本と世界をつなぐ - ＭＧＣ株式会社', description: 'ＭＧＣ株式会社の会社理念。ビジョン「AIとテクノロジーで、日本と世界をつなぐ」と、まずAIネイティブにやってみるという考え方、バリュー（楽観主義・誠実さ・思考の枠を超える）、続いていく取り組みを選ぶ姿勢を掲載しています。' },
@@ -1650,6 +1650,37 @@ const CompanyView: React.FC<{ onNavigate?: (view: ViewState) => void }> = ({ onN
               </ul>
             </div>
           </Reveal>
+          {/* 当社かどうかを確かめるための公式情報（日本語のみ。事実のみを書く） */}
+          {lang === 'ja' && (
+            <Reveal>
+              <div className="mt-6 rounded-2xl bg-white border border-gray-200 p-6 md:p-8">
+                <h3 className="text-lg md:text-xl font-bold text-offblack">当社の公式情報と、確認の窓口</h3>
+                <p className="mt-3 text-base text-gray-700 leading-relaxed">社名に「MGC」を含む企業はほかにもあります。ＭＧＣ株式会社（京都市上京区）かどうかは、法人番号と所在地でご確認ください。</p>
+                <dl className="mt-4 grid grid-cols-1 gap-y-3 text-base text-gray-700 leading-relaxed">
+                  {[
+                    ['公式サイト', 'https://mgc-global01.com/（このサイト）'],
+                    ['法人番号', '4130001081155'],
+                    ['所在地', '〒602-8107 京都府京都市上京区西辰巳町111 アビタシオンオンズアン106'],
+                    ['代表者', '代表取締役 松尾 心夢'],
+                    ['お問い合わせ', 'contact@mgc-global01.com／お問い合わせフォーム'],
+                  ].map(([k, v]) => (
+                    <div key={k} className="flex flex-col md:flex-row gap-1 md:gap-6">
+                      <dt className="md:w-32 flex-shrink-0 text-sm font-bold text-[#2D6CDF] pt-0.5">{k}</dt>
+                      <dd className="flex-1 break-words">{v}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="mt-4 text-base text-gray-700 leading-relaxed">当社を名乗る連絡やご請求に心当たりがない場合は、上記の窓口までお問い合わせください。料金の考え方は公開しています。</p>
+                <div className="flex flex-wrap gap-x-6 gap-y-2 mt-4">
+                  <a href="/contact" className="font-bold text-[#2D6CDF] underline underline-offset-4">お問い合わせ</a>
+                  <a href="/pricing" className="font-bold text-[#2D6CDF] underline underline-offset-4">料金の考え方</a>
+                  <a href="/mission" className="font-bold text-[#2D6CDF] underline underline-offset-4">会社理念</a>
+                  <a href="/privacy-policy" className="font-bold text-[#2D6CDF] underline underline-offset-4">プライバシーポリシー</a>
+                  <a href="/terms-of-service" className="font-bold text-[#2D6CDF] underline underline-offset-4">利用規約</a>
+                </div>
+              </div>
+            </Reveal>
+          )}
         </section>
 
         {/* 沿革 */}
@@ -2319,6 +2350,21 @@ const ContactView: React.FC<{ onNavigate?: (view: ViewState) => void; initialSen
 };
 
 
+// 研修ページの「助成金の活用を検討するときの確認事項」（日本語のみ）。
+// 特定の助成金の名前・助成率・金額は書かない。要件は助成金の種類と年度で変わり、受給できるかどうかは要件による
+const TRAINING_SUBSIDY_JA = {
+  eyebrow: 'Subsidy',
+  heading: '助成金の活用を検討するときの確認事項',
+  lead: '研修受講者は、助成金の申請サポートを無料でご利用いただけます（受給できるかどうかは要件によります）。要件は助成金の種類や年度によって変わるため、最新の内容は厚生労働省や都道府県労働局の案内でご確認ください。次の点を先に確認しておくと、ご相談がスムーズです。',
+  items: [
+    { title: '研修を始める前の手続き', desc: '助成金によっては、研修を始める前に計画の届出などが必要です。日程を決める前にご相談ください。' },
+    { title: '対象となる受講者', desc: '受講する方の雇用形態や立場（雇用保険の加入状況など）が、助成金の対象に当てはまるかを確認します。' },
+    { title: '研修の形式と時間', desc: '本研修は標準20時間のOFF-JTで、通学（対面）とオンライン（同時双方向）に対応しています。要件に合う形式かを確認します。' },
+    { title: '申請に必要な書類', desc: '受講料の支払いや受講の記録など、申請で求められる書類をそろえられるかを確認します。' },
+  ],
+  note: '受給できるかどうかは要件によります。受給を前提にせず、日程と予算を組んでおくことをおすすめします。',
+};
+
 const TrainingView: React.FC<{ onNavigatePath: (to: string) => void }> = ({ onNavigatePath }) => {
   const { t, lang } = useLanguage();
   const tr = t.training;
@@ -2551,6 +2597,28 @@ const TrainingView: React.FC<{ onNavigatePath: (to: string) => void }> = ({ onNa
           </div>
         </section>
 
+        {/* 助成金の活用を検討するときの確認事項（日本語のみ。特定の助成金名・助成率・金額は書かない。受給の可否は要件による） */}
+        {lang === 'ja' && (
+          <section className="px-6 md:px-12 mt-20 md:mt-28">
+            <div className="max-w-screen-xl mx-auto">
+              <Reveal><Head eyebrow={TRAINING_SUBSIDY_JA.eyebrow} title={TRAINING_SUBSIDY_JA.heading} /></Reveal>
+              <Reveal><p className="max-w-3xl text-base md:text-lg text-gray-700 leading-[1.9] mb-8">{TRAINING_SUBSIDY_JA.lead}</p></Reveal>
+              <ol className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
+                {TRAINING_SUBSIDY_JA.items.map((item, i) => (
+                  <Reveal key={i} delay={i * 60}>
+                    <li className="rounded-2xl bg-white border border-gray-200 border-t-4 border-t-[#2D6CDF] p-5 md:p-6 h-full">
+                      <span className="text-[#2D6CDF] font-bold tracking-widest text-sm">{String(i + 1).padStart(2, '0')}</span>
+                      <h3 className="text-base md:text-lg font-bold mt-2 leading-[1.6]">{item.title}</h3>
+                      <p className="text-sm md:text-[15px] text-gray-600 mt-2 leading-[1.8]">{item.desc}</p>
+                    </li>
+                  </Reveal>
+                ))}
+              </ol>
+              <Reveal><p className="text-sm text-gray-500 leading-[1.9] mt-6">{TRAINING_SUBSIDY_JA.note}</p></Reveal>
+            </div>
+          </section>
+        )}
+
         {/* Contact / Apply */}
         {/* よくある質問（受講料・時間・形式など。FAQPage の構造化データと同じ内容） */}
         <section className="px-6 md:px-12 mt-20 md:mt-28">
@@ -2570,8 +2638,16 @@ const TrainingView: React.FC<{ onNavigatePath: (to: string) => void }> = ({ onNa
           <RelatedReading
             title={lang === 'ja' ? 'あわせて読みたい' : 'Related reading'}
             items={[
-              ...columnReading(lang, [{ slug: 'ai-training-selection-checklist', title: '法人向けAI研修の選び方チェックリスト — 「受けて終わり」にしないための確認項目' }]),
+              ...columnReading(lang, [
+                { slug: 'ai-training-selection-checklist', title: '法人向けAI研修の選び方チェックリスト — 「受けて終わり」にしないための確認項目' },
+                { slug: 'hr-reskilling-ai', title: 'リスキリングをAI活用につなげる — 「研修を受けさせる」で終わらせない設計' },
+              ]),
               ...guideReading(lang, ['ai-adoption-where-to-start']),
+              ...(lang === 'ja' ? [
+                { href: '/pricing', label: '料金の考え方 — 研修・AIソリューションの費用の構成と目安', kind: '料金' },
+                { href: '/glossary#reskilling', label: 'リスキリングとは（用語集）', kind: '用語集' },
+                { href: '/glossary#off-jt', label: 'OFF-JTとは（用語集）', kind: '用語集' },
+              ] : []),
             ]}
           />
         </div></div>
