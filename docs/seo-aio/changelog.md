@@ -642,3 +642,27 @@
 - トップ: MOSHITEL の欄の下に同じ形の欄。フッターとコラムのフッター: MOSHITEL の下に「TOKKA（補助金検索）」
 - 外部リンクは別タブで `utm_source=mgc-global01&utm_medium=referral`、置き場所は `utm_content`（home / footer / column-footer）。クリックは `tokka_cta` でも記録
 - 構造化データ: Service（@id `/#tokka`）をトップに、Organization の hasOfferCatalog にも追加。llms.txt と llms-full.txt にも記載
+
+## 2026-12-26 GSC 実測（#147・#148 の約1ヶ月後）に基づく追加改善 PR③: CTR引き上げ・1ページ目突破
+- 【1】/service/ai-sales（「アポ獲得 ai」18.7位・「アポ取り ai」15.8位、0クリック）
+  - description の先頭を「まず1つのセグメントから小さく試せる／初回相談（30分）無料」に
+  - 節「テレアポ代行・営業代行との違い」（比較表6項目）と「導入の流れ — まず小さく試す」（4ステップ）を追加
+  - FAQ を3問追加（アポ取り自動化で何が変わるか、導入の流れ、無料相談の準備）。定義文に「アポ獲得AI」を追記
+  - 関連コラムに2本追加。営業系コラム4本から /service/ai-sales へのリンクを追加（反響対応・属人化・金融の営業支援・営業トーク解析）
+  - 営業トーク解析のコラムで、/service/ai-sales を「商談解析に特化した支援」と書いていた誤りを、実際の内容（前工程の自動化）に修正
+- 【2】/service/ai-phone（8.7位・CTR 0.7%）: title を「AI電話（音声AI）｜MOSHITELで無料デモ・導入事例・料金目安」に。description の先頭を MOSHITEL の無料デモ（登録不要）に。ヒーローに「MOSHITELで無料デモ」
+- 【3】上位表示・0クリックのコラム3本の title・description を検索意図に合わせ、商材ページへのリンクを追加
+  - manufacturing-skill-transfer-ai: 「技術承継・技能伝承」「暗黙知を形式知に」を前に。建設機械メーカーの音声AI事例・AI電話・研修へのリンク
+  - real-estate-internal-knowledge-sharing-ai: 「属人化をAIで解消」「ノウハウ共有と新人育成」を前に。AI営業・Salesforce AI・研修へのリンク
+  - healthcare-monitoring-sensing-ai: 「見守りAI・見守りセンサーの選び方」を前に。AI導入ガイド・無料相談へのリンク
+- 【4】/training（平均順位 6.1→55.0）: canonical・robots（index, follow）・hreflang・/training/ と /training.html の 308 は本番で問題なし
+  - 節「助成金の活用を検討するときの確認事項」（4項目、日本語のみ）を追加。特定の助成金名・助成率・金額は書かず、要件は厚労省・労働局の案内で確認と明記
+  - 「コース例」→「コースとカリキュラム」、テーマ欄を「カリキュラム（主なテーマ）」に。リードとバッジに「法人向けAI研修」
+  - FAQ を3問追加（助成金はいつ相談するか、要件の確認先、カリキュラム）。FAQPage は13問に
+  - 関連リンクにリスキリングのコラム・料金・用語集（リスキリング、OFF-JT）を追加
+- 【5】指名・評判クエリ（「株式会社mgc」「mgc 詐欺」）
+  - トップの description を「公式サイト／京都市上京区／代表者・所在地・法人番号を公開」を前に
+  - /company に「当社の公式情報と、確認の窓口」（公式サイト・法人番号・所在地・代表者・問い合わせ先、心当たりのない連絡の確認先、料金・規約へのリンク）を追加（日本語のみ）
+  - Organization の contactPoint に電話番号（研修ページで公開済みの番号）を追加
+- 料金・表記の方針は変えていない（研修 1名398,000円・20時間、伴走は個別見積もり、助成金申請サポートは受講者無料・要件次第、PoC 100〜300万円、専門チーム）。存在しない事例・数字は書いていない
+- sitemap の lastmod（/・/service/ai-sales・/service/ai-phone・/training・/company）と、変更したコラム6本の dateModified を 12/26 に

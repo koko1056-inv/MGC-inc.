@@ -2,7 +2,7 @@
   "slug": "real-estate-inquiry-response-ai",
   "industry": "real-estate",
   "date": "2026-07-25",
-  "dateModified": "2026-11-03",
+  "dateModified": "2026-12-26",
   "title": "不動産仲介の反響対応をAIで効率化する — 24時間対応と初期ヒアリングの仕組み化",
   "seoTitle": "不動産仲介の反響対応AI活用｜24時間対応と初期ヒアリングの自動化 - MGCコラム",
   "description": "不動産仲介・売買での問い合わせ（反響）対応にAIを導入する現実的な進め方。夜間対応や希望条件のヒアリングを自動化しつつ、来店・内見獲得につなげる「人とAIの分担」を解説します。",
@@ -135,6 +135,11 @@
           "href": "/works/ai-solutions",
           "label": "AIソリューション",
           "desc": "業務へのAIの組み込みを、PoCから本番運用まで進める支援"
+        },
+        {
+          "href": "/service/ai-sales",
+          "label": "AI営業（アポ取り・アポ獲得の自動化）",
+          "desc": "リスト作成から初回接触・返信対応・日程調整まで、商談にたどり着くまでの前工程をAIが担う。まず1つのセグメントから小さく試せる"
         },
         {
           "href": "/pricing",

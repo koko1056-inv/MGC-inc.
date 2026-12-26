@@ -2,16 +2,16 @@
   "glossary": {
     "generative-ai": [
       {
+        "slug": "manufacturing-skill-transfer-ai",
+        "title": "製造業の技術承継をAIで加速する — 熟練工の「勘とコツ」を資産に変える"
+      },
+      {
+        "slug": "real-estate-inquiry-response-ai",
+        "title": "不動産仲介の反響対応をAIで効率化する — 24時間対応と初期ヒアリングの仕組み化"
+      },
+      {
         "slug": "construction-work-style-reform-ai",
         "title": "建設業の働き方改革をAIで進める — 現場の時間を生み出すための導入手順"
-      },
-      {
-        "slug": "professional-implementation-step-quality-control",
-        "title": "士業のAI導入ステップ — 専門家の知見を最大限に活かすための確認項目"
-      },
-      {
-        "slug": "hospitality-knowledge-sharing-ai-manual",
-        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
       }
     ],
     "llm": [
@@ -44,33 +44,37 @@
     ],
     "rag": [
       {
-        "slug": "public-local-knowledge-ai-consultation",
-        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
-      },
-      {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       },
       {
-        "slug": "professional-knowledge-standardization-ai",
-        "title": "士業のAI活用 — 相談対応の標準化とナレッジ共有の進め方"
+        "slug": "real-estate-internal-knowledge-sharing-ai",
+        "title": "不動産営業の「属人化」をAIで解消する — 熟練の知恵を全社で共有・活用する仕組み"
+      },
+      {
+        "slug": "public-local-knowledge-ai-consultation",
+        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
       }
     ],
     "hallucination": [
       {
-        "slug": "public-local-knowledge-ai-consultation",
-        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
-      },
-      {
-        "slug": "education-ai-implementation-roadmap-safety",
-        "title": "教育機関のAI導入ロードマップ — 安全に成果を出すための5つのステップ"
-      },
-      {
         "slug": "finance-sales-enablement-customer-centric-ai",
         "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
+      },
+      {
+        "slug": "real-estate-inquiry-response-ai",
+        "title": "不動産仲介の反響対応をAIで効率化する — 24時間対応と初期ヒアリングの仕組み化"
+      },
+      {
+        "slug": "public-local-knowledge-ai-consultation",
+        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
       }
     ],
     "crm": [
+      {
+        "slug": "real-estate-internal-knowledge-sharing-ai",
+        "title": "不動産営業の「属人化」をAIで解消する — 熟練の知恵を全社で共有・活用する仕組み"
+      },
       {
         "slug": "ai-cost-breakdown-initial-monthly-usage",
         "title": "AI導入費用の内訳の考え方 — 初期費用・月額費用・実費をどう見るか"
@@ -78,10 +82,6 @@
       {
         "slug": "hospitality-personalized-guest-service-ai",
         "title": "飲食・ホテルの「おもてなし」をAIで標準化する — 顧客体験を高めるデータ活用術"
-      },
-      {
-        "slug": "hr-career-counseling-ai-support",
-        "title": "キャリア面談にAIをどう活かすか — 面談の質を平準化し「対話」に集中する"
       }
     ],
     "sfa": [
@@ -106,16 +106,16 @@
     ],
     "off-jt": [
       {
+        "slug": "real-estate-internal-knowledge-sharing-ai",
+        "title": "不動産営業の「属人化」をAIで解消する — 熟練の知恵を全社で共有・活用する仕組み"
+      },
+      {
+        "slug": "manufacturing-skill-transfer-ai",
+        "title": "製造業の技術承継をAIで加速する — 熟練工の「勘とコツ」を資産に変える"
+      },
+      {
         "slug": "public-ai-efficiency-governance",
         "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立"
-      },
-      {
-        "slug": "hr-talent-management-retention-ai",
-        "title": "人材の流出を防ぎ活躍を促すAI活用 — 経験と勘に頼らないタレントマネジメント"
-      },
-      {
-        "slug": "ai-cost-breakdown-initial-monthly-usage",
-        "title": "AI導入費用の内訳の考え方 — 初期費用・月額費用・実費をどう見るか"
       }
     ],
     "reskilling": [
@@ -124,12 +124,12 @@
         "title": "不動産の用地仕入れ・開発におけるAI活用 — 検討のスピードと精度を両立させる"
       },
       {
-        "slug": "construction-work-style-reform-ai",
-        "title": "建設業の働き方改革をAIで進める — 現場の時間を生み出すための導入手順"
+        "slug": "finance-sales-enablement-customer-centric-ai",
+        "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       },
       {
-        "slug": "public-local-knowledge-ai-consultation",
-        "title": "自治体ナレッジのAI活用 — 住民相談と内部業務を効率化する5つの視点"
+        "slug": "manufacturing-skill-transfer-ai",
+        "title": "製造業の技術承継をAIで加速する — 熟練工の「勘とコツ」を資産に変える"
       }
     ],
     "dx": [
@@ -236,12 +236,12 @@
         "title": "不動産の用地仕入れ・開発におけるAI活用 — 検討のスピードと精度を両立させる"
       },
       {
-        "slug": "construction-work-style-reform-ai",
-        "title": "建設業の働き方改革をAIで進める — 現場の時間を生み出すための導入手順"
+        "slug": "manufacturing-skill-transfer-ai",
+        "title": "製造業の技術承継をAIで加速する — 熟練工の「勘とコツ」を資産に変える"
       },
       {
-        "slug": "manufacturing-sop-automation-ai",
-        "title": "製造現場の標準作業書をAIで整備する — 現場の「動き」を正しく残すための確認項目"
+        "slug": "construction-work-style-reform-ai",
+        "title": "建設業の働き方改革をAIで進める — 現場の時間を生み出すための導入手順"
       }
     ],
     "siloed-expertise": [
@@ -278,12 +278,12 @@
         "title": "不動産の用地仕入れ・開発におけるAI活用 — 検討のスピードと精度を両立させる"
       },
       {
-        "slug": "construction-work-style-reform-ai",
-        "title": "建設業の働き方改革をAIで進める — 現場の時間を生み出すための導入手順"
+        "slug": "finance-sales-enablement-customer-centric-ai",
+        "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト"
       },
       {
-        "slug": "manufacturing-quality-analysis-ai",
-        "title": "製造現場の品質分析AI導入 — 熟練工の勘をデータで可視化する"
+        "slug": "healthcare-monitoring-sensing-ai",
+        "title": "医療・介護の「見守りAI」活用 — センサーとAIで現場の負担を減らす方法"
       }
     ],
     "small-start": [
@@ -302,16 +302,16 @@
     ],
     "transcription": [
       {
+        "slug": "real-estate-internal-knowledge-sharing-ai",
+        "title": "不動産営業の「属人化」をAIで解消する — 熟練の知恵を全社で共有・活用する仕組み"
+      },
+      {
         "slug": "hr-candidate-nurturing-ai-automation",
         "title": "採用広報と候補者フォローのAI自動化 — 優秀な層を逃さないための仕組み作り"
       },
       {
         "slug": "education-school-affairs-dx-ai",
         "title": "教育現場のAI活用 — 先生が「教えること」に専念するための環境作り"
-      },
-      {
-        "slug": "public-ai-internal-document-optimization",
-        "title": "自治体のAI導入、何から手をつける？ — 内部事務の効率化と「職員の判断」を両立する"
       }
     ],
     "ai-governance": [
@@ -336,6 +336,12 @@
       {
         "slug": "professional-high-value-advisory-ai",
         "title": "士業のAI活用術：単純作業を自動化し「顧問業務の価値」を高める方法"
+      }
+    ],
+    "telemarketing-outsourcing": [
+      {
+        "slug": "real-estate-sales-talk-analysis-ai",
+        "title": "不動産仲介の営業力強化 — 顧客対応のAI解析で成約率を底上げする"
       }
     ]
   },

@@ -43,14 +43,14 @@
       "industry": "人材・採用"
     },
     {
-      "slug": "ai-cost-breakdown-initial-monthly-usage",
-      "title": "AI導入費用の内訳の考え方 — 初期費用・月額費用・実費をどう見るか",
-      "industry": "業種共通"
-    },
-    {
       "slug": "finance-sales-enablement-customer-centric-ai",
       "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト",
       "industry": "金融・保険"
+    },
+    {
+      "slug": "ai-cost-breakdown-initial-monthly-usage",
+      "title": "AI導入費用の内訳の考え方 — 初期費用・月額費用・実費をどう見るか",
+      "industry": "業種共通"
     },
     {
       "slug": "manufacturing-demand-forecasting-ai",
@@ -87,6 +87,16 @@
       "industry": "人材・採用"
     },
     {
+      "slug": "real-estate-internal-knowledge-sharing-ai",
+      "title": "不動産営業の「属人化」をAIで解消する — 熟練の知恵を全社で共有・活用する仕組み",
+      "industry": "不動産"
+    },
+    {
+      "slug": "finance-sales-enablement-customer-centric-ai",
+      "title": "金融・保険のAI営業支援 — 顧客本位の提案を実現するチェックリスト",
+      "industry": "金融・保険"
+    },
+    {
       "slug": "public-ai-efficiency-governance",
       "title": "自治体DXを加速させるAI活用の実務 — 業務効率化とガバナンスの両立",
       "industry": "自治体・公共"
@@ -95,16 +105,6 @@
       "slug": "education-personalized-learning-support",
       "title": "教育現場でのAI活用 — 先生の時間を「子どもと向き合う時間」へ変える",
       "industry": "教育"
-    },
-    {
-      "slug": "professional-ai-legal-accounting-transformation",
-      "title": "士業のAI活用：専門判断を支える「守りと攻め」の導入プロセス",
-      "industry": "士業（会計・法務）"
-    },
-    {
-      "slug": "healthcare-implementation-roadmap-steps",
-      "title": "医療・介護現場のAI導入ロードマップ — 失敗しないための手順と準備",
-      "industry": "医療・介護"
     }
   ]
 }
