@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 2,
+    "lastIndex": 3,
     "industries": [
       {
         "key": "manufacturing",
@@ -127,7 +127,8 @@
       "retail-dynamic-pricing-markdown-optimization",
       "retail-ai-md-merchandising-trends",
       "retail-vmd-shelf-optimization-ai",
-      "retail-ec-ai-content-management"
+      "retail-ec-ai-content-management",
+      "retail-ai-sales-training-standardization"
     ],
     "logistics": [
       "logistics-dispatch-planning-ai",
@@ -984,6 +985,12 @@
       "industry": "real-estate",
       "date": "2026-12-26",
       "file": "real-estate-land-acquisition-assessment-ai.json"
+    },
+    {
+      "slug": "retail-ai-sales-training-standardization",
+      "industry": "retail",
+      "date": "2026-12-27",
+      "file": "retail-ai-sales-training-standardization.json"
     }
   ]
 }

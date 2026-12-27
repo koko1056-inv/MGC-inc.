@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AIによる接客スキルの標準化 — ベテランの知恵を全店で共有するために</title>
+      <link>https://mgc-global01.com/column/retail-ai-sales-training-standardization</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/retail-ai-sales-training-standardization</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>小売・EC</category>
+      <description>小売業における接客スキルの属人化を解消し、AIを活用して教育を標準化する方法を解説します。ベテランのノウハウを抽出し、全スタッフの接客レベルを底上げするための4つのチェックリストと導入の進め方をご紹介します。</description>
+    </item>
     <item>
       <title>不動産の用地仕入れ・開発におけるAI活用 — 検討のスピードと精度を両立させる</title>
       <link>https://mgc-global01.com/column/real-estate-land-acquisition-assessment-ai</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
       <category>人材・採用</category>
       <description>社内人材のスキルを可視化し、最適な配置や内部登用を促進するためのAI活用法を解説。スキルマップの自動作成から、キャリアパス提示の自動化まで、実務的な導入ステップと確認項目をまとめました。</description>
-    </item>
-    <item>
-      <title>AIによる教材作成・更新の効率化 — 質の高い学習コンテンツを継続的に届けるための確認項目</title>
-      <link>https://mgc-global01.com/column/education-learning-content-automation-checklist</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/education-learning-content-automation-checklist</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <category>教育</category>
-      <description>教材作成や更新に追われる教育現場の負担をAIで軽減する方法を解説。既存資料のAI化、最新情報の取り込み、多言語対応など、導入前に確認すべき5つの観点をチェックリスト形式で紹介します。</description>
     </item>
   </channel>
 </rss>
