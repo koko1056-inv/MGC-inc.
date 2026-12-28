@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>物流サプライチェーンのリスク管理 — 止まらない物流を実現するAI活用</title>
+      <link>https://mgc-global01.com/column/logistics-supply-chain-risk-management-ai</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/logistics-supply-chain-risk-management-ai</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>物流</category>
+      <description>物流の安定稼働を脅かす遅延や欠品リスクをAIで管理する方法を解説。データの即時性や代替手段の可視化など、現場で使えるAI活用のチェックリストを公開します。リスクを予測し、早期に対策を打つための現実的な進め方が分かります。</description>
+    </item>
     <item>
       <title>AIによる接客スキルの標準化 — ベテランの知恵を全店で共有するために</title>
       <link>https://mgc-global01.com/column/retail-ai-sales-training-standardization</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
       <category>自治体・公共</category>
       <description>自治体におけるAI活用の新たな視点として、業務の属人化解消と知見継承に焦点を当てた解説記事です。職員の異動や退職に伴うノウハウ流出を防ぎ、業務継続性を高めるためのAI導入ステップと確認項目を、現場目線のチェックリスト形式で紹介します。</description>
-    </item>
-    <item>
-      <title>内部登用を活性化するAIスキルマップの作り方 — 社内人材の最適配置を実現する</title>
-      <link>https://mgc-global01.com/column/hr-internal-mobility-ai-skills</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/hr-internal-mobility-ai-skills</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <category>人材・採用</category>
-      <description>社内人材のスキルを可視化し、最適な配置や内部登用を促進するためのAI活用法を解説。スキルマップの自動作成から、キャリアパス提示の自動化まで、実務的な導入ステップと確認項目をまとめました。</description>
     </item>
   </channel>
 </rss>

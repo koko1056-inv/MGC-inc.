@@ -246,16 +246,16 @@
     ],
     "siloed-expertise": [
       {
+        "slug": "logistics-supply-chain-risk-management-ai",
+        "title": "物流サプライチェーンのリスク管理 — 止まらない物流を実現するAI活用"
+      },
+      {
         "slug": "real-estate-land-acquisition-assessment-ai",
         "title": "不動産の用地仕入れ・開発におけるAI活用 — 検討のスピードと精度を両立させる"
       },
       {
         "slug": "construction-work-style-reform-ai",
         "title": "建設業の働き方改革をAIで進める — 現場の時間を生み出すための導入手順"
-      },
-      {
-        "slug": "hospitality-knowledge-sharing-ai-manual",
-        "title": "飲食・ホテルの接客ナレッジ共有 — 属人化を防ぐAIマニュアルの作り方"
       }
     ],
     "anonymization": [
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "logistics-supply-chain-risk-management-ai",
+        "title": "物流サプライチェーンのリスク管理 — 止まらない物流を実現するAI活用"
+      },
+      {
         "slug": "retail-ai-sales-training-standardization",
         "title": "AIによる接客スキルの標準化 — ベテランの知恵を全店で共有するために"
       },
       {
         "slug": "real-estate-land-acquisition-assessment-ai",
         "title": "不動産の用地仕入れ・開発におけるAI活用 — 検討のスピードと精度を両立させる"
-      },
-      {
-        "slug": "construction-work-style-reform-ai",
-        "title": "建設業の働き方改革をAIで進める — 現場の時間を生み出すための導入手順"
       }
     ],
     "small-start": [
@@ -341,6 +341,14 @@
   },
   "latest": [
     {
+      "slug": "logistics-supply-chain-risk-management-ai",
+      "title": "物流サプライチェーンのリスク管理 — 止まらない物流を実現するAI活用",
+      "industry": "物流",
+      "date": "2026-12-28",
+      "image": "/assets/column/logistics-supply-chain-risk-management-ai.webp",
+      "imageAlt": "物流網の地図とリスクを示すアラートアイコン、それらを分析するAIのイメージ"
+    },
+    {
       "slug": "retail-ai-sales-training-standardization",
       "title": "AIによる接客スキルの標準化 — ベテランの知恵を全店で共有するために",
       "industry": "小売・EC",
@@ -355,14 +363,6 @@
       "date": "2026-12-26",
       "image": "/assets/column/real-estate-land-acquisition-assessment-ai.webp",
       "imageAlt": "地図データと建築シミュレーションを分析するAIのイメージ"
-    },
-    {
-      "slug": "construction-work-style-reform-ai",
-      "title": "建設業の働き方改革をAIで進める — 現場の時間を生み出すための導入手順",
-      "industry": "建設業",
-      "date": "2026-12-25",
-      "image": "/assets/column/construction-work-style-reform-ai.webp",
-      "imageAlt": "建設現場でタブレットを操作しながらAIを活用する現場監督のイメージ"
     }
   ]
 }

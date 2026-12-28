@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 3,
+    "lastIndex": 4,
     "industries": [
       {
         "key": "manufacturing",
@@ -140,7 +140,8 @@
       "logistics-loading-optimization-ai",
       "logistics-safety-management-ai",
       "logistics-back-office-automation-ai",
-      "logistics-delivery-tracking-inquiry-ai"
+      "logistics-delivery-tracking-inquiry-ai",
+      "logistics-supply-chain-risk-management-ai"
     ],
     "healthcare": [
       "healthcare-documentation-efficiency-ai",
@@ -991,6 +992,12 @@
       "industry": "retail",
       "date": "2026-12-27",
       "file": "retail-ai-sales-training-standardization.json"
+    },
+    {
+      "slug": "logistics-supply-chain-risk-management-ai",
+      "industry": "logistics",
+      "date": "2026-12-28",
+      "file": "logistics-supply-chain-risk-management-ai.json"
     }
   ]
 }
