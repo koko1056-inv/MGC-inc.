@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>飲食・ホテルの新人教育をAIで効率化する — 熟練の技を現場に定着させる確認項目</title>
+      <link>https://mgc-global01.com/column/hospitality-ai-onboarding-efficiency</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/hospitality-ai-onboarding-efficiency</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>飲食・ホテル</category>
+      <description>飲食・ホテル業界の課題である新人教育の効率化と技術承継。AIを活用してベテランのノウハウを現場に定着させ、教育負担を軽減するための具体的な進め方を解説します。</description>
+    </item>
     <item>
       <title>医療・介護のAI導入を成功させる標準化 — 現場の負担を減らすための5つの観点</title>
       <link>https://mgc-global01.com/column/healthcare-ai-operation-standardization</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <category>建設業</category>
       <description>建設業界で負担が増しているリスク管理と法令遵守。下請法、労働安全、契約書確認など、現場監督が抱える「守り」の業務をAIでどう効率化し、ミスを防ぐか。導入前に整理すべきポイントと、実務での活用手順を具体的に解説します。</description>
-    </item>
-    <item>
-      <title>製造業の物流・出荷管理へのAI活用 — 配送効率の向上とコストの最適化</title>
-      <link>https://mgc-global01.com/column/manufacturing-logistics-shipping-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/manufacturing-logistics-shipping-ai</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>製造業</category>
-      <description>製造業の出荷・物流業務におけるAI活用の進め方を解説。物流コスト増や人手不足に対応するため、配車計画の自動化や積載率向上をどう進めるべきか、導入前に確認すべき5つの観点を実務目線でまとめました。</description>
     </item>
   </channel>
 </rss>

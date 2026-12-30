@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 5,
+    "lastIndex": 6,
     "industries": [
       {
         "key": "manufacturing",
@@ -166,7 +166,8 @@
       "hospitality-shift-optimization-and-labor-management",
       "hospitality-quality-standardization-and-waste-reduction",
       "hospitality-inventory-and-procurement-optimization",
-      "hospitality-knowledge-sharing-ai-manual"
+      "hospitality-knowledge-sharing-ai-manual",
+      "hospitality-ai-onboarding-efficiency"
     ],
     "professional": [
       "professional-accounting-ai",
@@ -1005,6 +1006,12 @@
       "industry": "healthcare",
       "date": "2026-12-29",
       "file": "healthcare-ai-operation-standardization.json"
+    },
+    {
+      "slug": "hospitality-ai-onboarding-efficiency",
+      "industry": "hospitality",
+      "date": "2026-12-30",
+      "file": "hospitality-ai-onboarding-efficiency.json"
     }
   ]
 }
