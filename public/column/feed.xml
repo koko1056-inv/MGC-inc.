@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>士業のAI導入における品質管理 — 専門家の知見を「組織の基準」に変える方法</title>
+      <link>https://mgc-global01.com/column/professional-risk-mitigation-quality-standards</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/professional-risk-mitigation-quality-standards</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>士業（会計・法務）</category>
+      <description>士業の現場でAIを導入する際、最も重要なのは品質の担保です。専門家個人の経験に頼らず、AIを組織の共通基準として活用するための具体的なステップを解説します。リスク管理と業務効率化を両立させるためのチェックポイントをまとめました。</description>
+    </item>
     <item>
       <title>飲食・ホテルの新人教育をAIで効率化する — 熟練の技を現場に定着させる確認項目</title>
       <link>https://mgc-global01.com/column/hospitality-ai-onboarding-efficiency</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category>不動産</category>
       <description>不動産取引の要である重要事項説明（重説）のAI活用について解説します。膨大な調査資料からの項目抽出や、法令改正・特約のチェックなど、AIに任せるべき範囲と、宅地建物取引士が判断すべき境界線を整理。実務目線での導入ステップを紹介します。</description>
-    </item>
-    <item>
-      <title>建設業のリスク管理・法令遵守へのAI活用 — 現場の「守り」を自動化する</title>
-      <link>https://mgc-global01.com/column/construction-risk-compliance-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/construction-risk-compliance-ai</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>建設業</category>
-      <description>建設業界で負担が増しているリスク管理と法令遵守。下請法、労働安全、契約書確認など、現場監督が抱える「守り」の業務をAIでどう効率化し、ミスを防ぐか。導入前に整理すべきポイントと、実務での活用手順を具体的に解説します。</description>
     </item>
   </channel>
 </rss>

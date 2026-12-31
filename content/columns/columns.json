@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 6,
+    "lastIndex": 7,
     "industries": [
       {
         "key": "manufacturing",
@@ -180,7 +180,8 @@
       "professional-risk-management-knowledge-digitization",
       "professional-strategic-ai-partner",
       "professional-knowledge-standardization-ai",
-      "professional-implementation-step-quality-control"
+      "professional-implementation-step-quality-control",
+      "professional-risk-mitigation-quality-standards"
     ],
     "finance": [
       "finance-ai-implementation-guide",
@@ -1012,6 +1013,12 @@
       "industry": "hospitality",
       "date": "2026-12-30",
       "file": "hospitality-ai-onboarding-efficiency.json"
+    },
+    {
+      "slug": "professional-risk-mitigation-quality-standards",
+      "industry": "professional",
+      "date": "2026-12-31",
+      "file": "professional-risk-mitigation-quality-standards.json"
     }
   ]
 }
