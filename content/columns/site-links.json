@@ -120,16 +120,16 @@
     ],
     "reskilling": [
       {
+        "slug": "finance-underwriting-claim-assessment-ai-transparency",
+        "title": "金融審査と保険査定のAI活用 — 透明性と公平性を確保する進め方"
+      },
+      {
         "slug": "professional-risk-mitigation-quality-standards",
         "title": "士業のAI導入における品質管理 — 専門家の知見を「組織の基準」に変える方法"
       },
       {
         "slug": "hospitality-ai-onboarding-efficiency",
         "title": "飲食・ホテルの新人教育をAIで効率化する — 熟練の技を現場に定着させる確認項目"
-      },
-      {
-        "slug": "healthcare-ai-operation-standardization",
-        "title": "医療・介護のAI導入を成功させる標準化 — 現場の負担を減らすための5つの観点"
       }
     ],
     "dx": [
@@ -274,16 +274,16 @@
     ],
     "poc": [
       {
+        "slug": "finance-underwriting-claim-assessment-ai-transparency",
+        "title": "金融審査と保険査定のAI活用 — 透明性と公平性を確保する進め方"
+      },
+      {
         "slug": "professional-risk-mitigation-quality-standards",
         "title": "士業のAI導入における品質管理 — 専門家の知見を「組織の基準」に変える方法"
       },
       {
         "slug": "hospitality-ai-onboarding-efficiency",
         "title": "飲食・ホテルの新人教育をAIで効率化する — 熟練の技を現場に定着させる確認項目"
-      },
-      {
-        "slug": "healthcare-ai-operation-standardization",
-        "title": "医療・介護のAI導入を成功させる標準化 — 現場の負担を減らすための5つの観点"
       }
     ],
     "small-start": [
@@ -341,6 +341,14 @@
   },
   "latest": [
     {
+      "slug": "finance-underwriting-claim-assessment-ai-transparency",
+      "title": "金融審査と保険査定のAI活用 — 透明性と公平性を確保する進め方",
+      "industry": "金融・保険",
+      "date": "2027-01-01",
+      "image": "/assets/column/finance-underwriting-claim-assessment-ai-transparency.webp",
+      "imageAlt": "金融審査のデータと公平性を象徴する天秤のイメージ"
+    },
+    {
       "slug": "professional-risk-mitigation-quality-standards",
       "title": "士業のAI導入における品質管理 — 専門家の知見を「組織の基準」に変える方法",
       "industry": "士業（会計・法務）",
@@ -355,14 +363,6 @@
       "date": "2026-12-30",
       "image": "/assets/column/hospitality-ai-onboarding-efficiency.webp",
       "imageAlt": "飲食店の厨房でタブレットを使いながら研修を受ける新人スタッフとAIのイメージ"
-    },
-    {
-      "slug": "healthcare-ai-operation-standardization",
-      "title": "医療・介護のAI導入を成功させる標準化 — 現場の負担を減らすための5つの観点",
-      "industry": "医療・介護",
-      "date": "2026-12-29",
-      "image": "/assets/column/healthcare-ai-operation-standardization.webp",
-      "imageAlt": "医療・介護現場でのデジタル端末活用とスタッフの打ち合わせ風景"
     }
   ]
 }

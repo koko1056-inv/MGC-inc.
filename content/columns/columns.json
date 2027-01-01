@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 7,
+    "lastIndex": 8,
     "industries": [
       {
         "key": "manufacturing",
@@ -193,7 +193,8 @@
       "finance-knowledge-management-compliance-ai",
       "finance-fraud-detection-operational-resilience",
       "finance-security-data-governance-ai",
-      "finance-sales-enablement-customer-centric-ai"
+      "finance-sales-enablement-customer-centric-ai",
+      "finance-underwriting-claim-assessment-ai-transparency"
     ],
     "education": [
       "education-personalized-learning-support",
@@ -1019,6 +1020,12 @@
       "industry": "professional",
       "date": "2026-12-31",
       "file": "professional-risk-mitigation-quality-standards.json"
+    },
+    {
+      "slug": "finance-underwriting-claim-assessment-ai-transparency",
+      "industry": "finance",
+      "date": "2027-01-01",
+      "file": "finance-underwriting-claim-assessment-ai-transparency.json"
     }
   ]
 }

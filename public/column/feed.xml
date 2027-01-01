@@ -6,7 +6,15 @@
     <atom:link href="https://mgc-global01.com/column/feed.xml" rel="self" type="application/rss+xml"/>
     <description>業界別に、AIの現実的な活用方法を実務目線で解説するＭＧＣ株式会社のコラム。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>金融審査と保険査定のAI活用 — 透明性と公平性を確保する進め方</title>
+      <link>https://mgc-global01.com/column/finance-underwriting-claim-assessment-ai-transparency</link>
+      <guid isPermaLink="true">https://mgc-global01.com/column/finance-underwriting-claim-assessment-ai-transparency</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>金融・保険</category>
+      <description>金融の融資審査や保険の支払い査定にAIを導入する際、判断の根拠を説明可能にするための要点を解説します。公平性の担保やデータの精度管理など、実務担当者が押さえるべきチェックリストを実務目線でまとめました。</description>
+    </item>
     <item>
       <title>士業のAI導入における品質管理 — 専門家の知見を「組織の基準」に変える方法</title>
       <link>https://mgc-global01.com/column/professional-risk-mitigation-quality-standards</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>小売・EC</category>
       <description>小売業の売上を左右するVMD（ビジュアルマーチャンダイジング）や棚割にAIを導入する際のポイントを解説。経験則に頼らない売場作り、陳列の自動解析、欠品検知など、現場での活用手順と確認すべき項目を実務目線でまとめました。</description>
-    </item>
-    <item>
-      <title>不動産の重要事項説明におけるAI活用 — ミス防止と作成の効率化</title>
-      <link>https://mgc-global01.com/column/real-estate-explanation-important-matters-ai</link>
-      <guid isPermaLink="true">https://mgc-global01.com/column/real-estate-explanation-important-matters-ai</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>不動産</category>
-      <description>不動産取引の要である重要事項説明（重説）のAI活用について解説します。膨大な調査資料からの項目抽出や、法令改正・特約のチェックなど、AIに任せるべき範囲と、宅地建物取引士が判断すべき境界線を整理。実務目線での導入ステップを紹介します。</description>
     </item>
   </channel>
 </rss>

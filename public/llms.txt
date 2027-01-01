@@ -3,7 +3,7 @@
 > 京都の会社。企業のAI活用を、業務の棚卸し・要件整理から、AIの開発・導入・定着、そして同業他社へ届ける事業化まで一貫して支援する。事業はAIソリューション、AI事業立ち上げ支援、研修（AI活用リスキリング研修）、クロスボーダー（海外企業の日本参入・日本企業の海外進出）の4つ。自社プロダクトとして、中小企業・店舗向けのAI電話受付「MOSHITEL（モシテル）」（https://moshitel.mgc-global01.com）を提供している。ビジョンは「AIとテクノロジーで、日本と世界をつなぐ」。
 
 サイト全文（サービス・事業・研修・事例・ガイド・用語集の本文）: https://mgc-global01.com/llms-full.txt
-最終更新: 2026-12-31
+最終更新: 2027-01-01
 
 English version: https://mgc-global01.com/en （本体サイトの英語版。各ページは /en/... に同じ構成で用意。コラムは日本語のみ）
 
@@ -77,6 +77,7 @@ Full text in English: https://mgc-global01.com/llms-full-en.txt
 業界別に「どの業務にどうAIを使い、どこは人が判断するか」を実務目線で解説する記事。執筆は代表取締役 松尾 心夢。
 新着のRSSフィード: https://mgc-global01.com/column/feed.xml
 業界別の一覧: [製造業](https://mgc-global01.com/column/industry/manufacturing) ／ [建設業](https://mgc-global01.com/column/industry/construction) ／ [不動産](https://mgc-global01.com/column/industry/real-estate) ／ [小売・EC](https://mgc-global01.com/column/industry/retail) ／ [物流](https://mgc-global01.com/column/industry/logistics) ／ [医療・介護](https://mgc-global01.com/column/industry/healthcare) ／ [飲食・ホテル](https://mgc-global01.com/column/industry/hospitality) ／ [士業（会計・法務）](https://mgc-global01.com/column/industry/professional) ／ [金融・保険](https://mgc-global01.com/column/industry/finance) ／ [教育](https://mgc-global01.com/column/industry/education) ／ [人材・採用](https://mgc-global01.com/column/industry/hr) ／ [自治体・公共](https://mgc-global01.com/column/industry/public) ／ [業種共通](https://mgc-global01.com/column/industry/general)
+- [金融審査と保険査定のAI活用 — 透明性と公平性を確保する進め方](https://mgc-global01.com/column/finance-underwriting-claim-assessment-ai-transparency): ［金融・保険］金融の融資審査や保険の支払い査定にAIを導入する際、判断の根拠を説明可能にするための要点を解説します。公平性の担保やデータの精度管理など、実務担当者が押さえるべきチェックリストを実務目線でまとめました。
 - [士業のAI導入における品質管理 — 専門家の知見を「組織の基準」に変える方法](https://mgc-global01.com/column/professional-risk-mitigation-quality-standards): ［士業（会計・法務）］士業の現場でAIを導入する際、最も重要なのは品質の担保です。専門家個人の経験に頼らず、AIを組織の共通基準として活用するための具体的なステップを解説します。リスク管理と業務効率化を両立させるためのチェックポイントをまとめました。
 - [飲食・ホテルの新人教育をAIで効率化する — 熟練の技を現場に定着させる確認項目](https://mgc-global01.com/column/hospitality-ai-onboarding-efficiency): ［飲食・ホテル］飲食・ホテル業界の課題である新人教育の効率化と技術承継。AIを活用してベテランのノウハウを現場に定着させ、教育負担を軽減するための具体的な進め方を解説します。
 - [医療・介護のAI導入を成功させる標準化 — 現場の負担を減らすための5つの観点](https://mgc-global01.com/column/healthcare-ai-operation-standardization): ［医療・介護］医療・介護現場でAIを導入する際、重要になるのが「業務の標準化」です。記録や判断の基準が人によってバラバラでは、AIの真価は発揮されません。導入前に確認すべき5つのチェックリストと、現場に負担をかけない進め方を解説します。
