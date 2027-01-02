@@ -7,7 +7,7 @@
   },
   "rotation": {
     "note": "日次で industries を順番に回す。lastIndex は最後に公開した業種の添字。次回は (lastIndex+1)%12 の業種で、usedTopics に無いテーマを選ぶ。",
-    "lastIndex": 8,
+    "lastIndex": 9,
     "industries": [
       {
         "key": "manufacturing",
@@ -206,7 +206,8 @@
       "education-student-wellbeing-ai-monitoring",
       "education-learning-content-automation-checklist",
       "education-school-affairs-dx-ai",
-      "education-ai-implementation-roadmap-safety"
+      "education-ai-implementation-roadmap-safety",
+      "education-guideline-and-evaluation-standard"
     ],
     "hr": [
       "hr-reskilling-ai",
@@ -1026,6 +1027,12 @@
       "industry": "finance",
       "date": "2027-01-01",
       "file": "finance-underwriting-claim-assessment-ai-transparency.json"
+    },
+    {
+      "slug": "education-guideline-and-evaluation-standard",
+      "industry": "education",
+      "date": "2027-01-02",
+      "file": "education-guideline-and-evaluation-standard.json"
     }
   ]
 }
